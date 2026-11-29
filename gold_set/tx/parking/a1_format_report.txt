@@ -1,0 +1,32 @@
+Format check (stage 1): gold_set/tx/parking/a0_freeform.json
+60 rules, 9 vocab terms, corpus: tx
+
+FAIL  8. Lowercase vocab terms (6)
+    - PARK-NPSS-09: 'stop' is the vocab term STOP in lowercase: "…SS the vehicle is required to stop because of mechanical breakdo…"
+      Triage: fixed. STOP's defined meaning is meant, so the term is capitalized in "unless" and the
+      statement: "required to stop because" -> "required to STOP because".
+    - PARK-NPS-04: 'stop' is the vocab term STOP in lowercase: "…roach to any flashing signal, stop sign, yield sign or other tra…"
+      Triage: fixed. The sign is named for the act that STOP defines, so the term is capitalized in
+      "when" and the statement: "stop sign" -> "STOP sign".
+    - PARK-HWY-01: 'park' is the vocab term PARK in lowercase: "…istrict AND it is possible to park off the road, the DRIVER MUST…"
+      Triage: fixed. PARK's defined meaning is meant, so the term is capitalized in "when" and the
+      statement: "possible to park off" -> "possible to PARK off".
+    - PARK-PAR-01: 'stop' is the vocab term STOP in lowercase: "… for the car, then signal and stop even with the front of the ca…"
+      Triage: fixed. STOP's defined meaning is meant, so the term is capitalized in "action" and the
+      statement: "signal and stop even" -> "signal and STOP even".
+    - PARK-PAR-05: 'park' is the vocab term PARK in lowercase: "…-way traffic, the DRIVER MUST park with the vehicle's right-hand…"
+      Triage: fixed. PARK's defined meaning is meant, so the term is capitalized in "action" and the
+      statement: "MUST park with" -> "MUST PARK with".
+    - PARK-LEAVE-03: 'drivers' is the vocab term DRIVER in lowercase: "…R MUST signal to notify other drivers."
+      Triage: fixed. The plural of DRIVER is written in capitals in "action" and the statement: "other
+      drivers" -> "other DRIVERS".
+ok    1. Schema; 2. Statement matches fields; 3. Ids and numbering; 4. Force and modal; 5. Evidence; 6. Vague terms; 7. Vocabulary
+
+6 error(s)
+
+The ruling is the one triaged in a0_freeform_report.md ("For a1"). PARK, STOP and STAND stay vocabulary terms,
+and no --allow-lowercase is used. Other forms of the verbs (parked, parking, stopped, stopping,
+standing) stay lowercase, in their ordinary sense.
+
+Fixes applied to a1_format.json (started as an exact copy of a0_freeform.json).
+Re-run on a1_format.json: all 8 checks pass, no format errors (60 rules, 9 vocab terms).
