@@ -324,7 +324,7 @@ Adding a model on one of these APIs takes only a new preset: copy one and change
 
 **Keys** go in `.env` at the repository root, one `NAME=value` per line. Git ignores the file. `ANTHROPIC_API_KEY` is needed for Claude, `OPENAI_API_KEY` for the OpenAI API, `OPENROUTER_API_KEY` for OpenRouter; local presets need no key. Instead of an Anthropic key, `ant auth login` also works.
 
-**Local models.** Start the server with `python tools/models.py serve local/qwen3.8-27b`, wait until it reports `Application startup complete`, then run with that preset. The `serve` line of each local preset shows how many GPUs it uses. Stop the server (Ctrl-C) when you are done, because the GPUs are shared. The presets of the benchmark's local models decode greedily and empty vLLM's image cache before every request, so that a fixed prompt gives the same answer; the comments in `models.yaml` explain each setting, and [`extraction_outputs/README.md`](extraction_outputs/README.md) records the runs made with them.
+**Local models.** Start the server with `python tools/models.py serve local/qwen3.8-27b`, wait until it reports `Application startup complete`, then run with that preset. The `serve` line of each local preset shows how many GPUs it uses. Stop the server (Ctrl-C) when you are done, because the GPUs are shared. The presets of the benchmark's local models sample with the model card's settings and seed 0, and empty vLLM's image cache before every request, so that a fixed prompt gives the same answer; the comments in `models.yaml` explain each setting, and [`extraction_outputs/README.md`](extraction_outputs/README.md) records the runs made with them.
 
 ## Runs
 
@@ -340,7 +340,7 @@ A run writes `runs/<time>-<preset>-<handbook>/`:
 
 Runs are not committed (`runs/` is in `.gitignore`). To keep a run, copy it somewhere tracked, or add it with `git add -f`.
 
-Answers saved with `--save-to extraction_outputs` are committed, with their `.meta.json`, in [`extraction_outputs/`](extraction_outputs/), by vendor, model and thinking mode. Its [README](extraction_outputs/README.md) records the candidate model runs on Ontario overtaking.
+Answers saved with `--save-to extraction_outputs` are committed, with their `.meta.json`, in [`extraction_outputs/`](extraction_outputs/), by vendor, model and thinking mode. Its [README](extraction_outputs/README.md) records the candidate model runs on Ontario overtaking and on Texas overtaking, turning and parking.
 
 ## Repository layout
 
@@ -354,7 +354,7 @@ Answers saved with `--save-to extraction_outputs` are committed, with their `.me
 | `scrapers/` | The scripts that made `handbooks/` |
 | `tests/` | Tests for `pytest` |
 | `legacy/` | Earlier material: the first Ontario passing rules (`ontario_passing_rules.yaml`, `Ontario passing rules.md`) that `formal-rules` follows, and the prompts the team gave Claude (`prompt.md`) |
-| `extraction_outputs/` | Model answers saved with `--save-to`, by vendor, model and thinking mode. Its [README](extraction_outputs/README.md) records the candidate model runs on Ontario overtaking |
+| `extraction_outputs/` | Model answers saved with `--save-to`, by vendor, model and thinking mode. Its [README](extraction_outputs/README.md) records the candidate model runs on Ontario overtaking and on Texas overtaking, turning and parking |
 | `runs/`, `build/` | Run results and built messages; not committed |
 
 The earlier rule pipeline (rule language, census, rules database, extraction prompts and runs, the Qwen trial, review pages, and the first PDF-based Ontario rules) is kept on the branch [`archive/rule-pipeline`](https://github.com/hennyg888/Drive-Rule-Extraction-Bench/tree/archive/rule-pipeline).

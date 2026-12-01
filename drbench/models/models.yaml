@@ -144,15 +144,15 @@ openrouter/claude-haiku-5.5:           # the same Claude model through OpenRoute
 # Start the server first (python tools/models.py serve <preset>, or the command below), one model at a time.
 # Weights are in ~/hf; vLLM is in ~/qwen-trial/.venv.
 #
-# The benchmark candidates (Qwen3.8-27B, Gemma 4 31B, Muse Glimmer 30B, MiniCPM-V 4.7, GLM-4.6V-Flash) are
-# all set the same way:
+# The benchmark candidates (Qwen3.8-27B, Gemma 4 31B, Muse Glimmer 30B, GLM-4.6V-Flash) are all set
+# the same way:
 # - the full-precision weights (BF16, no quantized build), pinned to one Hugging Face revision;
 # - the prompt and message that Claude gets;
-# - greedy decoding (temperature 0) in place of the model card's sampling settings, so that a fixed
-#   prompt gives the same answer on every run. One exception: Gemma's thinking mode loops under
-#   greedy decoding, so it uses its card's sampling with a fixed seed (see below);
-# - one preset per thinking mode, named by `mode`. A -nothink preset uses the server of the preset
-#   above it.
+# - the model card's sampling settings with seed 0, so that a fixed prompt gives the same answer on
+#   every run. Where seed 0 gave no usable answer, the next seeds were tried with --set seed=<n>
+#   until one did (extraction_outputs/README.md lists these runs);
+# - one preset per thinking mode, named by `mode`. A -nothink or -low preset uses the server of the
+#   preset above it.
 #
 # Temperature 0 alone did not give the same answer twice (Qwen3.8-27B, MTO: two runs of the same
 # request differed from the 150th output token on, 65 and 68 rules). vLLM keeps image embeddings from
@@ -165,14 +165,23 @@ openrouter/claude-haiku-5.5:           # the same Claude model through OpenRoute
 # VLLM_BATCH_INVARIANT=1, does not support Qwen3.8's linear-attention layers in vLLM 0.32.
 
 # Qwen3.8-27B. A whole handbook is about 132K input tokens (MTO), so the context is the model's
-# full 262,144. Thinking is on by default, at the model's default effort (xhigh).
+# full 262,144. Thinking is on by default, at the model's default effort (xhigh). The card's sampling
+# with thinking is temperature 1.0, top_p 0.95, top_k 20, min_p 0; without thinking, temperature 0.7,
+# top_p 0.8, top_k 20, min_p 0, presence_penalty 1.5.
 local/qwen3.8-27b:
   provider: openai
   base_url: http://localhost:8000/v1
   model: qwen/qwen3.8-27b
   mode: thinking-xhigh
-  params: {max_tokens: 100000, temperature: 0}
+  params:
+    max_tokens: 100000
+    temperature: 1.0
+    top_p: 0.95
+    seed: 0
+    extra_body: {top_k: 20, min_p: 0}
   reset: [reset_encoder_cache]
+  timeout: 14400      # a long answer can take over an hour; the default 3600 s resent it
+  max_retries: 0      # a resent request skips the cache reset, so fail instead
   serve: >-
     CUDA_VISIBLE_DEVICES=0,1,2,3 HF_HOME=~/hf VLLM_SERVER_DEV_MODE=1 vllm serve Qwen/Qwen3.8-27B
     --revision 37561816e66b5b9153b1b64c10968c18c1e6f4a0 --served-model-name qwen/qwen3.8-27b
@@ -185,23 +194,27 @@ local/qwen3.8-27b-nothink:
   base_url: http://localhost:8000/v1
   model: qwen/qwen3.8-27b
   mode: no-thinking
-  params: {max_tokens: 32000, temperature: 0, extra_body: {chat_template_kwargs: {enable_thinking: false}}}
+  params:
+    max_tokens: 32000
+    temperature: 0.7
+    top_p: 0.8
+    presence_penalty: 1.5
+    seed: 0
+    extra_body: {top_k: 20, min_p: 0, chat_template_kwargs: {enable_thinking: false}}
   reset: [reset_encoder_cache]
+  timeout: 14400      # a long answer can take over an hour; the default 3600 s resent it
+  max_retries: 0      # a resent request skips the cache reset, so fail instead
 
 # Gemma 4 31B (the instruction-tuned weights). Thinking is off unless the chat template is given
 # enable_thinking; it has no levels. Every image is 280 tokens, so MTO is 180,754 input tokens. The
 # context is 240,000, not the model's 262,144, which needs more key-value cache than these GPUs have
 # left beside the weights (6.15 GiB per GPU; 5.8 GiB is free); that leaves 58,000 tokens of output.
-# With thinking on and greedy decoding the model looped: after about 200 lines of reasoning it
-# repeated one block of "double check" lines 32 times, until the output limit, and gave no answer.
-# So the thinking preset samples with the model card's settings (temperature 1.0, top_p 0.95,
-# top_k 64) and seed 0, which gave the same tokens on repeated runs; its mode name says so. The
-# no-thinking preset is greedy like the others.
+# The card's sampling, for both modes: temperature 1.0, top_p 0.95, top_k 64.
 local/gemma-4-31b-it:
   provider: openai
   base_url: http://localhost:8000/v1
   model: google/gemma-4-31b-it
-  mode: thinking-sampled-seed0
+  mode: thinking
   params:
     max_tokens: 58000
     temperature: 1.0
@@ -221,22 +234,37 @@ local/gemma-4-31b-it-nothink:
   base_url: http://localhost:8000/v1
   model: google/gemma-4-31b-it
   mode: no-thinking
-  params: {max_tokens: 32000, temperature: 0, extra_body: {chat_template_kwargs: {enable_thinking: false}}}
+  params:
+    max_tokens: 32000
+    temperature: 1.0
+    top_p: 0.95
+    seed: 0
+    extra_body: {top_k: 64, chat_template_kwargs: {enable_thinking: false}}
   reset: [reset_encoder_cache]
+  timeout: 14400      # a long answer can take over an hour; the default 3600 s resent it
+  max_retries: 0      # a resent request skips the cache reset, so fail instead
 
 # Muse Glimmer 30B. Reasoning strength (low, medium, high, xhigh) is a chat-template setting; the
 # template's own default is high. MTO is 114,242 input tokens. The model's stated context is 131,072
 # ("131,072+" on its card), and the MTO input and high-reasoning output together are 132,096, so the
 # server is started with max_position_embeddings raised to 196,608. Nothing in the model is tied to
 # 131,072: its full-attention layers use no position encoding and the other layers a 2,048-token
-# sliding window. Users report it working this way up to 512K; Meta documents only 131,072.
+# sliding window. Users report it working this way up to 512K; Meta documents only 131,072. The card's
+# sampling: temperature 1.0, top_p 0.95, top_k 64.
 local/muse-glimmer-30b:
   provider: openai
   base_url: http://localhost:8000/v1
   model: meta/muse-glimmer-30b
   mode: reasoning-high
-  params: {max_tokens: 75000, temperature: 0, extra_body: {chat_template_kwargs: {reasoning_strength: high}}}
+  params:
+    max_tokens: 75000
+    temperature: 1.0
+    top_p: 0.95
+    seed: 0
+    extra_body: {top_k: 64, chat_template_kwargs: {reasoning_strength: high}}
   reset: [reset_encoder_cache]
+  timeout: 14400      # a long answer can take over an hour; the default 3600 s resent it
+  max_retries: 0      # a resent request skips the cache reset, so fail instead
   serve: >-
     CUDA_VISIBLE_DEVICES=0,1,2,3 HF_HOME=~/hf VLLM_SERVER_DEV_MODE=1 vllm serve meta-models/Muse-Glimmer-30B
     --revision 1297fd7dfeac4598948a5d15886968435c81c2b7 --served-model-name meta/muse-glimmer-30b
@@ -245,8 +273,25 @@ local/muse-glimmer-30b:
     --limit-mm-per-prompt '{"image": 300}' --gpu-memory-utilization 0.95
     --max-num-seqs 1 --no-enable-prefix-caching --seed 0 --host 127.0.0.1 --port 8000
 
-# MiniCPM-V 4.7 35B-A3B (a mixture-of-experts model on the Qwen3.5 text architecture). MTO is 131,561
-# input tokens. Its card documents the no-thinking ("instruct") mode only, and that is the one preset.
+# Muse has no way to turn reasoning off, so its lowest strength stands in for a no-thinking run.
+local/muse-glimmer-30b-low:
+  provider: openai
+  base_url: http://localhost:8000/v1
+  model: meta/muse-glimmer-30b
+  mode: reasoning-low
+  params:
+    max_tokens: 75000
+    temperature: 1.0
+    top_p: 0.95
+    seed: 0
+    extra_body: {top_k: 64, chat_template_kwargs: {reasoning_strength: low}}
+  reset: [reset_encoder_cache]
+  timeout: 14400      # a long answer can take over an hour; the default 3600 s resent it
+  max_retries: 0      # a resent request skips the cache reset, so fail instead
+
+# MiniCPM-V 4.7 35B-A3B (a mixture-of-experts model on the Qwen3.5 text architecture). No longer a
+# benchmark candidate; this preset decodes greedily. MTO is 131,561 input tokens. Its card documents
+# the no-thinking ("instruct") mode only, and that is the one preset.
 # With enable_thinking the model did not reason: it wrote a 12-rule answer directly in the thinking
 # channel and stopped, so there was no final answer and nothing was checked against the schema.
 local/minicpm-v-4.7-35b-a3b:
@@ -265,14 +310,21 @@ local/minicpm-v-4.7-35b-a3b:
 
 # GLM-4.6V-Flash (10B). Thinking is on unless the chat template is given enable_thinking false; it has
 # no levels. The context is the model's 131,072: MTO is 114,015 input tokens, which leaves about
-# 17,000 for output. Both modes finished well inside that (4,519 and 2,773 output tokens).
+# 17,000 for output. The card's sampling: temperature 0.8, top_p 0.6, top_k 2, repetition_penalty 1.1.
 local/glm-4.6v-flash:
   provider: openai
   base_url: http://localhost:8000/v1
   model: z-ai/glm-4.6v-flash
   mode: thinking
-  params: {max_tokens: 16900, temperature: 0, extra_body: {chat_template_kwargs: {enable_thinking: true}}}
+  params:
+    max_tokens: 16900
+    temperature: 0.8
+    top_p: 0.6
+    seed: 0
+    extra_body: {top_k: 2, repetition_penalty: 1.1, chat_template_kwargs: {enable_thinking: true}}
   reset: [reset_encoder_cache]
+  timeout: 14400      # a long answer can take over an hour; the default 3600 s resent it
+  max_retries: 0      # a resent request skips the cache reset, so fail instead
   serve: >-
     CUDA_VISIBLE_DEVICES=0,1,2,3 HF_HOME=~/hf VLLM_SERVER_DEV_MODE=1 vllm serve zai-org/GLM-4.6V-Flash
     --revision 411bb4d77144a3f03accbf4b780f5acb8b7cde4e --served-model-name z-ai/glm-4.6v-flash
@@ -285,7 +337,12 @@ local/glm-4.6v-flash-nothink:
   base_url: http://localhost:8000/v1
   model: z-ai/glm-4.6v-flash
   mode: no-thinking
-  params: {max_tokens: 16900, temperature: 0, extra_body: {chat_template_kwargs: {enable_thinking: false}}}
+  params:
+    max_tokens: 16900
+    temperature: 0.8
+    top_p: 0.6
+    seed: 0
+    extra_body: {top_k: 2, repetition_penalty: 1.1, chat_template_kwargs: {enable_thinking: false}}
   reset: [reset_encoder_cache]
 
 local/qwen3.5-9b:
