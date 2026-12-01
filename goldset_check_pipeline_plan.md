@@ -413,6 +413,14 @@ Record (§A4), 2026-12-02:
 - Major findings fixed per step: a0 8, a2 4, a3 1, b0 1, b2 1, b3 0, c0 1.
 - Judge cost: a2 $2.31, a3 $0.95, b2 $1.57, b3 $0.96, total $5.79.
 
+California parking (`gold_set\ca\parking\`): done, by the same procedure. The raw draft `00_raw_rules.json` (53 rules, 7 vocabulary terms) is `extraction_outputs\anthropic\claude-opus-5.5\ca_parking_full-corpus_2026_11_27.json`, extracted on 2026-11-27. Rounds a and b ran all four checks. Round b's atomic check ran with `--previous a1_format.json` and checked 37 of the 64 rules. The final freeform check `c0_freeform_report.md` found no major errors and 2 minor ones. One of them (EMER-07's note did not link the rules b0 added) was fixed in `c0_freeform.json`, and the other was ignored. The gold set is frozen as `gold_set.json` (64 rules, 6 vocabulary terms), a copy of `c0_freeform.json`. The triage records are `allow_list.md` and `error_set.md`. They rest only on the CA handbook and CA's own records, and follow the CA overtaking rulings where the same kind of finding came up.
+
+Record (§A4), 2026-12-01:
+
+- `gold_set.json` sha256 `a04dcf946878e19414c9f396d73c43fe56b79e30bd10c5622bd13e9d34c4132a`.
+- Prompts, as hashed in the runs' `meta.json`: extraction `prompts\formal-rules` `a215f1b78c54d0fde2c6465d12fa07f80632ef41adebc8da414d35520b416827` (the same as Texas parking's, since the hash covers task.md with the topic filled in); atomic judge `591c44868d535d78f26669cfaf535ac9ffb47c1484ef6967ac971ec24e4e76b0`; aggregate judge `e96627bec01a86798e2efb91a1fb8bd24f1b358e0c3c73ef5941e623bc746522`. Extractor and judges: `anthropic/claude-opus-5-5`, effort medium. The judge runs record git `40fbfed+changes`; the tracked changes were outside the pipeline scripts and prompts (model card settings, READMEs, tests and extraction outputs).
+- Findings per step: a0 9 major and 20 minor; a1 1 format error; a2 72 (9 major, 63 minor); a3 8 (3 major, 5 minor); b0 4 (2 major, 2 minor); b1 none; b2 38 (3 major, 35 minor); b3 12 (1 major, 11 minor); c0 2 (both minor). Judge cost $3.24 (a2 $1.26, a3 $0.57, b2 $0.81, b3 $0.60).
+
 Next:
 
 1. Record the MTO overtaking `gold_set.json`'s hash, the prompt versions and the date (§A4), as done for Texas above.

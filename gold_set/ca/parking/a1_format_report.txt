@@ -1,0 +1,16 @@
+Format check (stage 1): gold_set/ca/parking/a0_freeform.json
+61 rules, 6 vocab terms, corpus: ca
+
+FAIL  8. Lowercase vocab terms (1)
+    - PARK-NOSTP-06: 'intersection' is the vocab term INTERSECTION in lowercase: "WHEN a do-not-block-intersection sign is posted, the DRIVER MU…"
+      Triage: fixed. The sign names the place that INTERSECTION defines, so the term is capitalized in
+      "when" and the statement: "do-not-block-intersection sign" -> "do-not-block-INTERSECTION sign".
+ok    1. Schema; 2. Statement matches fields; 3. Ids and numbering; 4. Force and modal; 5. Evidence; 6. Vague terms; 7. Vocabulary
+
+1 error(s)
+
+The ruling is the one triaged in a0_freeform_report.md ("For a1"). PARK is no longer a vocabulary term
+(a0 M3), so no --allow-lowercase is used. NOSTP-06's sign name, added at a0 M9.3, was triaged here.
+
+Fixes applied to a1_format.json (started as an exact copy of a0_freeform.json).
+Re-run on a1_format.json: all 8 checks pass, no format errors (61 rules, 6 vocab terms).
