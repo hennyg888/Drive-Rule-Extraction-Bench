@@ -1,0 +1,514 @@
+{
+ "scope": "parking (parking, stopping and standing a vehicle, and where each is not allowed)",
+ "vocabulary": [
+  {
+   "term": "WHITE CURB",
+   "definition": "A painted white curb where stopping is allowed only for pick up or drop off of passengers.",
+   "evidence": [
+    "11.30"
+   ]
+  },
+  {
+   "term": "GREEN CURB",
+   "definition": "A painted green curb where parking is allowed for a limited time.",
+   "evidence": [
+    "11.31"
+   ]
+  },
+  {
+   "term": "YELLOW CURB",
+   "definition": "A painted yellow curb where loading and unloading of passengers and freight is allowed.",
+   "evidence": [
+    "11.32"
+   ]
+  },
+  {
+   "term": "RED CURB",
+   "definition": "A painted red curb where stopping, standing or parking is prohibited.",
+   "evidence": [
+    "11.33"
+   ]
+  },
+  {
+   "term": "BLUE CURB",
+   "definition": "A painted blue curb reserved for parking by a disabled person or someone driving a disabled person with a special placard or plate.",
+   "evidence": [
+    "11.34"
+   ]
+  },
+  {
+   "term": "CROSSHATCHED AREA",
+   "definition": "An area marked with diagonal lines next to a designated disabled parking space where parking is prohibited.",
+   "evidence": [
+    "11.46"
+   ]
+  },
+  {
+   "term": "ZERO-EMISSION VEHICLE SPACE",
+   "definition": "A parking or fueling space designated for zero-emission vehicles.",
+   "evidence": [
+    "11.47"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "PARK-CURB-01",
+   "topic": "PARK",
+   "group": "CURB",
+   "number": "01",
+   "title": "White curb stopping only for passenger pick up/drop off",
+   "force": "REQUIREMENT",
+   "modal": "MAY ONLY",
+   "actor": "DRIVER",
+   "when": "at a WHITE CURB",
+   "action": "stop only long enough to pick up or drop off passengers",
+   "unless": "",
+   "statement": "WHEN at a WHITE CURB, the DRIVER MAY ONLY stop only long enough to pick up or drop off passengers.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "long enough",
+     "explanation": "duration not specified"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "11.30"
+   ]
+  },
+  {
+   "id": "PARK-CURB-02",
+   "topic": "PARK",
+   "group": "CURB",
+   "number": "02",
+   "title": "Green curb limited time parking",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "at a GREEN CURB",
+   "action": "park for a limited time",
+   "unless": "",
+   "statement": "WHEN at a GREEN CURB, the DRIVER MAY park for a limited time.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "limited time",
+     "explanation": "time limit may be posted on signs or painted on curb"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "11.31"
+   ]
+  },
+  {
+   "id": "PARK-CURB-03",
+   "topic": "PARK",
+   "group": "CURB",
+   "number": "03",
+   "title": "Yellow curb loading and unloading",
+   "force": "PERMISSION",
+   "modal": "MAY ONLY",
+   "actor": "DRIVER",
+   "when": "at a YELLOW CURB",
+   "action": "stop to load and unload passengers and freight",
+   "unless": "",
+   "statement": "WHEN at a YELLOW CURB, the DRIVER MAY ONLY stop to load and unload passengers and freight.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "time posted",
+     "explanation": "maximum stop duration may be posted"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "11.32"
+   ]
+  },
+  {
+   "id": "PARK-CURB-04",
+   "topic": "PARK",
+   "group": "CURB",
+   "number": "04",
+   "title": "Red curb no stopping standing or parking",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "at a RED CURB",
+   "action": "stop, stand or park",
+   "unless": "the red zone is marked for buses only",
+   "statement": "WHEN at a RED CURB, the DRIVER MUST NOT stop, stand or park, UNLESS the red zone is marked for buses only.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.33"
+   ]
+  },
+  {
+   "id": "PARK-CURB-05",
+   "topic": "PARK",
+   "group": "CURB",
+   "number": "05",
+   "title": "Blue curb disabled parking only",
+   "force": "REQUIREMENT",
+   "modal": "MAY ONLY",
+   "actor": "DRIVER",
+   "when": "at a BLUE CURB",
+   "action": "park",
+   "unless": "the driver is a disabled person or is driving a disabled person with a special placard or special license plate",
+   "statement": "WHEN at a BLUE CURB, the DRIVER MAY ONLY park, UNLESS the driver is a disabled person or is driving a disabled person with a special placard or special license plate.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.34"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-01",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "01",
+   "title": "No parking where NO PARKING sign posted",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "where a NO PARKING sign is posted",
+   "action": "park or leave the vehicle",
+   "unless": "",
+   "statement": "WHEN where a NO PARKING sign is posted, the DRIVER MUST NOT park or leave the vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.41"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-02",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "02",
+   "title": "No parking on crosswalk",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "park or leave the vehicle on a marked or unmarked crosswalk",
+   "unless": "",
+   "statement": "WHEN , the DRIVER MUST NOT park or leave the vehicle on a marked or unmarked crosswalk.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.42"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-03",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "03",
+   "title": "No parking on sidewalk or in front of driveway",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "park or leave the vehicle on a sidewalk, partially blocking a sidewalk, or in front of a driveway",
+   "unless": "",
+   "statement": "WHEN , the DRIVER MUST NOT park or leave the vehicle on a sidewalk, partially blocking a sidewalk, or in front of a driveway.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.43"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-04",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "04",
+   "title": "No parking within three feet of sidewalk ramp",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "park or leave the vehicle within three feet of a sidewalk ramp for disabled persons",
+   "unless": "",
+   "statement": "WHEN , the DRIVER MUST NOT park or leave the vehicle within three feet of a sidewalk ramp for disabled persons.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.44"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-05",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "05",
+   "title": "No parking in front of curb wheelchair access",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "park or leave the vehicle in front of or on a curb that provides wheelchair access to a sidewalk",
+   "unless": "",
+   "statement": "WHEN , the DRIVER MUST NOT park or leave the vehicle in front of or on a curb that provides wheelchair access to a sidewalk.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.45"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-06",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "06",
+   "title": "No parking in crosshatched area next to disabled space",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "park or leave the vehicle in a CROSSHATCHED AREA next to a designated disabled parking space",
+   "unless": "",
+   "statement": "WHEN , the DRIVER MUST NOT park or leave the vehicle in a CROSSHATCHED AREA next to a designated disabled parking space.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.46"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-07",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "07",
+   "title": "No parking in zero-emission vehicle space unless zero-emission",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "park or leave the vehicle in a ZERO-EMISSION VEHICLE SPACE",
+   "unless": "the driver is driving a zero-emission vehicle",
+   "statement": "WHEN , the DRIVER MUST NOT park or leave the vehicle in a ZERO-EMISSION VEHICLE SPACE, UNLESS the driver is driving a zero-emission vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.47"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-08",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "08",
+   "title": "No parking in tunnel or on bridge unless permitted",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "park or leave the vehicle in a tunnel or on a bridge",
+   "unless": "parking is permitted by signs",
+   "statement": "WHEN , the DRIVER MUST NOT park or leave the vehicle in a tunnel or on a bridge, UNLESS parking is permitted by signs.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.48"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-09",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "09",
+   "title": "No parking within 15 feet of fire hydrant or fire station driveway",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "park or leave the vehicle within 15 feet of a fire hydrant or fire station driveway",
+   "unless": "",
+   "statement": "WHEN , the DRIVER MUST NOT park or leave the vehicle within 15 feet of a fire hydrant or fire station driveway.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.49"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-10",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "10",
+   "title": "No parking near crosswalk",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "park or leave the vehicle within 20 feet of an unmarked or marked crosswalk or within 15 feet of a crosswalk where a curb extension is present",
+   "unless": "",
+   "statement": "WHEN , the DRIVER MUST NOT park or leave the vehicle within 20 feet of an unmarked or marked crosswalk or within 15 feet of a crosswalk where a curb extension is present.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.50"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-11",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "11",
+   "title": "No parking between safety zone and curb",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "park or leave the vehicle between a safety zone and curb",
+   "unless": "",
+   "statement": "WHEN , the DRIVER MUST NOT park or leave the vehicle between a safety zone and curb.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.51"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-12",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "12",
+   "title": "No double parking",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "double park",
+   "unless": "",
+   "statement": "WHEN , the DRIVER MUST NOT double park.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.52"
+   ]
+  },
+  {
+   "id": "PARK-ILLEGAL-13",
+   "topic": "PARK",
+   "group": "ILLEGAL",
+   "number": "13",
+   "title": "No parking on wrong side of street or on freeway except exceptions",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "",
+   "action": "park or leave the vehicle on the wrong side of the street or on a freeway",
+   "unless": "in an emergency OR when a law enforcement officer requires a stop OR where a stop is specifically permitted",
+   "statement": "WHEN , the DRIVER MUST NOT park or leave the vehicle on the wrong side of the street or on a freeway, UNLESS in an emergency OR when a law enforcement officer requires a stop OR where a stop is specifically permitted.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.53",
+    "11.54",
+    "11.55",
+    "11.56"
+   ]
+  },
+  {
+   "id": "PARK-HILL-01",
+   "topic": "PARK",
+   "group": "HILL",
+   "number": "01",
+   "title": "Wheels toward curb when headed downhill with curb",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "parked headed downhill with a curb",
+   "action": "turn the front wheels toward the curb or right toward the side of the road",
+   "unless": "",
+   "statement": "WHEN parked headed downhill with a curb, the DRIVER MUST turn the front wheels toward the curb or right toward the side of the road.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.24"
+   ]
+  },
+  {
+   "id": "PARK-HILL-02",
+   "topic": "PARK",
+   "group": "HILL",
+   "number": "02",
+   "title": "Wheels away from curb when headed uphill with curb",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "parked headed uphill with a curb",
+   "action": "turn the front wheels away from the curb left towards the center of the road and let the vehicle roll back a few inches so the wheel gently touches the curb",
+   "unless": "",
+   "statement": "WHEN parked headed uphill with a curb, the DRIVER MUST turn the front wheels away from the curb left towards the center of the road and let the vehicle roll back a few inches so the wheel gently touches the curb.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.25"
+   ]
+  },
+  {
+   "id": "PARK-HILL-03",
+   "topic": "PARK",
+   "group": "HILL",
+   "number": "03",
+   "title": "Wheels toward shoulder when no curb",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "parked headed uphill or downhill with no curb",
+   "action": "turn the wheels to the right so the vehicle will roll away from the center of the road if the brakes fail",
+   "unless": "",
+   "statement": "WHEN parked headed uphill or downhill with no curb, the DRIVER MUST turn the wheels to the right so the vehicle will roll away from the center of the road if the brakes fail.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.26"
+   ]
+  },
+  {
+   "id": "PARK-FREEWAY-01",
+   "topic": "PARK",
+   "group": "FREEWAY",
+   "number": "01",
+   "title": "If must stop on freeway park completely off pavement",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "must stop on a freeway",
+   "action": "park completely off the pavement and stay in the vehicle with doors locked until help arrives",
+   "unless": "",
+   "statement": "WHEN must stop on a freeway, the DRIVER MUST park completely off the pavement and stay in the vehicle with doors locked until help arrives.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "11.57"
+   ]
+  }
+ ]
+}
