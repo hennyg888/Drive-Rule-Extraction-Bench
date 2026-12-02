@@ -1,0 +1,64 @@
+{
+ "run": "20261202-014337-local_muse-glimmer-30b-ca-overtaking-candidate",
+ "started": "2026-12-02 01:43:37",
+ "git": "0102ea3",
+ "preset": "local/muse-glimmer-30b",
+ "provider": "openai",
+ "model": "meta/muse-glimmer-30b",
+ "params": {
+  "extra_body": {
+   "chat_template_kwargs": {
+    "reasoning_strength": "high"
+   },
+   "top_k": 64
+  },
+  "max_tokens": 75000,
+  "seed": 0,
+  "temperature": 1.0,
+  "top_p": 0.95
+ },
+ "vision": true,
+ "price_per_million": null,
+ "base_url": "http://localhost:8000/v1",
+ "serve": "CUDA_VISIBLE_DEVICES=0,1,2,3 HF_HOME=~/hf VLLM_SERVER_DEV_MODE=1 vllm serve meta-models/Muse-Glimmer-30B --revision 1297fd7dfeac4598948a5d15886968435c81c2b7 --served-model-name meta/muse-glimmer-30b --tensor-parallel-size 4 --reasoning-parser muse_glimmer --hf-overrides '{\"text_config\": {\"max_position_embeddings\": 196608}}' --max-model-len 196608 --limit-mm-per-prompt '{\"image\": 300}' --gpu-memory-utilization 0.95 --max-num-seqs 1 --no-enable-prefix-caching --seed 0 --host 127.0.0.1 --port 8000",
+ "reset": [
+  "reset_encoder_cache"
+ ],
+ "mode": "reasoning-high",
+ "handbook": "ca",
+ "pages": "none",
+ "images": false,
+ "toc": false,
+ "per_page": false,
+ "prompt": "no-handbook-rules",
+ "prompt_sha256": "d21b7a1f055b87db4af7719d2b07fac2825968f9cd0e6ff195775033a5a153c0",
+ "topic": "overtaking",
+ "region": "ca",
+ "closed_book": true,
+ "figures": false,
+ "modality": "no-handbook",
+ "calls": [
+  {
+   "pages": [],
+   "model": "meta/muse-glimmer-30b",
+   "stop_reason": "stop",
+   "input_tokens": 2543,
+   "output_tokens": 10046,
+   "reasoning_tokens": 0,
+   "seconds": 214.1,
+   "cost_usd": null,
+   "request_id": "chatcmpl-a85addacedbb4505",
+   "json": true,
+   "citations": {}
+  }
+ ],
+ "totals": {
+  "calls": 1,
+  "failed": 0,
+  "input_tokens": 2543,
+  "output_tokens": 10046,
+  "reasoning_tokens": 0,
+  "seconds": 214.1,
+  "cost_usd": null
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "run": "20261201-223129-local_qwen3.8-27b-ca-overtaking-candidate",
+ "started": "2026-12-01 22:31:29",
+ "git": "0102ea3",
+ "preset": "local/qwen3.8-27b",
+ "provider": "openai",
+ "model": "qwen/qwen3.8-27b",
+ "params": {
+  "extra_body": {
+   "min_p": 0,
+   "top_k": 20
+  },
+  "max_tokens": 100000,
+  "seed": 0,
+  "temperature": 1.0,
+  "top_p": 0.95
+ },
+ "vision": true,
+ "price_per_million": null,
+ "base_url": "http://localhost:8000/v1",
+ "serve": "CUDA_VISIBLE_DEVICES=0,1,2,3 HF_HOME=~/hf VLLM_SERVER_DEV_MODE=1 vllm serve Qwen/Qwen3.8-27B --revision 37561816e66b5b9153b1b64c10968c18c1e6f4a0 --served-model-name qwen/qwen3.8-27b --tensor-parallel-size 4 --reasoning-parser qwen3 --max-model-len 262144 --limit-mm-per-prompt '{\"image\": 300}' --gpu-memory-utilization 0.95 --max-num-seqs 1 --no-enable-prefix-caching --seed 0 --host 127.0.0.1 --port 8000",
+ "reset": [
+  "reset_encoder_cache"
+ ],
+ "mode": "thinking-xhigh",
+ "handbook": "ca",
+ "pages": "none",
+ "images": false,
+ "toc": false,
+ "per_page": false,
+ "prompt": "no-handbook-rules",
+ "prompt_sha256": "d21b7a1f055b87db4af7719d2b07fac2825968f9cd0e6ff195775033a5a153c0",
+ "topic": "overtaking",
+ "region": "ca",
+ "closed_book": true,
+ "figures": false,
+ "modality": "no-handbook",
+ "calls": [
+  {
+   "pages": [],
+   "model": "qwen/qwen3.8-27b",
+   "stop_reason": "stop",
+   "input_tokens": 2664,
+   "output_tokens": 47738,
+   "reasoning_tokens": 43065,
+   "seconds": 911.2,
+   "cost_usd": null,
+   "request_id": "chatcmpl-9b36aaf4df9c88d4",
+   "json": true,
+   "citations": {}
+  }
+ ],
+ "totals": {
+  "calls": 1,
+  "failed": 0,
+  "input_tokens": 2664,
+  "output_tokens": 47738,
+  "reasoning_tokens": 43065,
+  "seconds": 911.2,
+  "cost_usd": null
+ }
+}

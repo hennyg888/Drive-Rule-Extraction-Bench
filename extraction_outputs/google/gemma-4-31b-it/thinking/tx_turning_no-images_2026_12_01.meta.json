@@ -1,0 +1,88 @@
+{
+ "run": "20261201-041829-local_gemma-4-31b-it-tx-turning-candidate",
+ "started": "2026-12-01 04:18:29",
+ "git": "0102ea3",
+ "preset": "local/gemma-4-31b-it",
+ "provider": "openai",
+ "model": "google/gemma-4-31b-it",
+ "params": {
+  "extra_body": {
+   "chat_template_kwargs": {
+    "enable_thinking": true
+   },
+   "top_k": 64
+  },
+  "max_tokens": 58000,
+  "seed": 0,
+  "temperature": 1.0,
+  "top_p": 0.95
+ },
+ "vision": true,
+ "price_per_million": null,
+ "base_url": "http://localhost:8000/v1",
+ "serve": "CUDA_VISIBLE_DEVICES=0,1,2,3 HF_HOME=~/hf VLLM_SERVER_DEV_MODE=1 vllm serve google/gemma-4-31B-it --revision 842da3794eaa0b77d5f08bae87a17459d91ff475 --served-model-name google/gemma-4-31b-it --tensor-parallel-size 4 --reasoning-parser gemma4 --max-model-len 240000 --limit-mm-per-prompt '{\"image\": 300}' --gpu-memory-utilization 0.95 --max-num-seqs 1 --no-enable-prefix-caching --seed 0 --host 127.0.0.1 --port 8000",
+ "reset": [
+  "reset_encoder_cache"
+ ],
+ "mode": "thinking",
+ "handbook": "tx",
+ "pages": "all",
+ "images": false,
+ "toc": true,
+ "per_page": false,
+ "prompt": "no-image-rules",
+ "prompt_sha256": "219b5fbb09848e35699f6a8b72ca1bf349e2f4bbd02f0afff763c1c7f17546b3",
+ "topic": "turning",
+ "region": null,
+ "closed_book": false,
+ "figures": false,
+ "modality": "no-images",
+ "calls": [
+  {
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "model": "google/gemma-4-31b-it",
+   "stop_reason": "stop",
+   "input_tokens": 97229,
+   "output_tokens": 11040,
+   "reasoning_tokens": 4010,
+   "seconds": 397.1,
+   "cost_usd": null,
+   "request_id": "chatcmpl-a287dc899a0ec04b",
+   "json": true,
+   "citations": {
+    "text": 37
+   }
+  }
+ ],
+ "totals": {
+  "calls": 1,
+  "failed": 0,
+  "input_tokens": 97229,
+  "output_tokens": 11040,
+  "reasoning_tokens": 4010,
+  "seconds": 397.1,
+  "cost_usd": null
+ }
+}

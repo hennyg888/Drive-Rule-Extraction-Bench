@@ -1,0 +1,65 @@
+{
+ "run": "20261201-052907-local_glm-4.6v-flash-tx-turning-candidate",
+ "started": "2026-12-01 05:29:07",
+ "git": "0102ea3",
+ "preset": "local/glm-4.6v-flash",
+ "provider": "openai",
+ "model": "z-ai/glm-4.6v-flash",
+ "params": {
+  "extra_body": {
+   "chat_template_kwargs": {
+    "enable_thinking": true
+   },
+   "repetition_penalty": 1.1,
+   "top_k": 2
+  },
+  "max_tokens": 16900,
+  "seed": 0,
+  "temperature": 0.8,
+  "top_p": 0.6
+ },
+ "vision": true,
+ "price_per_million": null,
+ "base_url": "http://localhost:8000/v1",
+ "serve": "CUDA_VISIBLE_DEVICES=0,1,2,3 HF_HOME=~/hf VLLM_SERVER_DEV_MODE=1 vllm serve zai-org/GLM-4.6V-Flash --revision 411bb4d77144a3f03accbf4b780f5acb8b7cde4e --served-model-name z-ai/glm-4.6v-flash --tensor-parallel-size 4 --reasoning-parser glm45 --max-model-len 131072 --limit-mm-per-prompt '{\"image\": 300}' --gpu-memory-utilization 0.95 --max-num-seqs 1 --no-enable-prefix-caching --seed 0 --host 127.0.0.1 --port 8000",
+ "reset": [
+  "reset_encoder_cache"
+ ],
+ "mode": "thinking",
+ "handbook": "tx",
+ "pages": "none",
+ "images": false,
+ "toc": false,
+ "per_page": false,
+ "prompt": "no-handbook-rules",
+ "prompt_sha256": "0c11c468e130d7cdef393bcfb04de434be2ee0122b645d4c4089dcb1b8437bb9",
+ "topic": "turning",
+ "region": "tx",
+ "closed_book": true,
+ "figures": false,
+ "modality": "no-handbook",
+ "calls": [
+  {
+   "pages": [],
+   "model": "z-ai/glm-4.6v-flash",
+   "stop_reason": "stop",
+   "input_tokens": 2548,
+   "output_tokens": 5979,
+   "reasoning_tokens": 3693,
+   "seconds": 48.9,
+   "cost_usd": null,
+   "request_id": "chatcmpl-82f97bf4277d14e3",
+   "json": true,
+   "citations": {}
+  }
+ ],
+ "totals": {
+  "calls": 1,
+  "failed": 0,
+  "input_tokens": 2548,
+  "output_tokens": 5979,
+  "reasoning_tokens": 3693,
+  "seconds": 48.9,
+  "cost_usd": null
+ }
+}

@@ -1,0 +1,848 @@
+{
+ "scope": "turning (right turns, left turns and U-turns, at intersections and elsewhere) only",
+ "region": "California, United States",
+ "vocabulary": [
+  {
+   "term": "DRIVER",
+   "definition": "A person driving a motor vehicle on a public road."
+  },
+  {
+   "term": "TURN",
+   "definition": "A change in direction of a vehicle, including a left turn, right turn, or u-turn."
+  },
+  {
+   "term": "LEFT TURN",
+   "definition": "A change of direction of a vehicle to the left."
+  },
+  {
+   "term": "RIGHT TURN",
+   "definition": "A change of direction of a vehicle to the right."
+  },
+  {
+   "term": "U-TURN",
+   "definition": "A turn that returns a vehicle to the opposite direction of travel."
+  },
+  {
+   "term": "INTERSECTION",
+   "definition": "A junction of two or more public roadways at grade."
+  },
+  {
+   "term": "CROSSWALK",
+   "definition": "A marked or unmarked area at an intersection for pedestrians to cross the roadway."
+  },
+  {
+   "term": "RED SIGNAL",
+   "definition": "A steady red traffic control signal."
+  },
+  {
+   "term": "GREEN SIGNAL",
+   "definition": "A steady green traffic control signal."
+  },
+  {
+   "term": "GREEN ARROW",
+   "definition": "A green traffic control arrow indicating a protected turn in the direction shown."
+  },
+  {
+   "term": "YELLOW SIGNAL",
+   "definition": "A steady yellow traffic control signal warning that the signal is about to turn red."
+  },
+  {
+   "term": "STOP SIGN",
+   "definition": "A regulatory sign requiring a stop."
+  },
+  {
+   "term": "PEDESTRIAN",
+   "definition": "A person on foot, including a person using a mobility device, who is using the roadway."
+  },
+  {
+   "term": "CYCLIST",
+   "definition": "A person riding a bicycle as a road user."
+  },
+  {
+   "term": "ONCOMING VEHICLE",
+   "definition": "A vehicle traveling toward the driver in the opposing direction or approaching from the opposite side of the intersection."
+  },
+  {
+   "term": "TURN LANE",
+   "definition": "A lane whose permitted movements are shown by signs or pavement markings."
+  },
+  {
+   "term": "DOUBLE YELLOW LINE",
+   "definition": "Two solid yellow center lines separating traffic moving in opposite directions."
+  }
+ ],
+ "rules": [
+  {
+   "id": "TURN-GEN-01",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "01",
+   "title": "safe turn and no interference",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a LEFT TURN OR RIGHT TURN OR U-TURN",
+   "action": "proceed in a safe manner and without interfering with other traffic",
+   "unless": "",
+   "statement": "WHEN making a LEFT TURN OR RIGHT TURN OR U-TURN, the DRIVER MUST proceed in a safe manner and without interfering with other traffic.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safe manner",
+     "explanation": "no objective standard"
+    },
+    {
+     "term": "without interfering with other traffic",
+     "explanation": "degree of interference not defined"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN-GEN-02",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "02",
+   "title": "turn signal for 100 feet",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a LEFT TURN OR RIGHT TURN OR U-TURN requires a signal",
+   "action": "give a signal continuously for at least the last 100 feet before the turn",
+   "unless": "",
+   "statement": "WHEN a LEFT TURN OR RIGHT TURN OR U-TURN requires a signal, the DRIVER MUST give a signal continuously for at least the last 100 feet before the turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "California Vehicle Code 22107."
+  },
+  {
+   "id": "TURN-GEN-03",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "03",
+   "title": "hand signal if turn signal inoperative",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a LEFT TURN OR RIGHT TURN OR U-TURN requires a signal AND the vehicle turn signal is inoperative",
+   "action": "give a hand signal continuously for at least the last 100 feet before the turn",
+   "unless": "",
+   "statement": "WHEN a LEFT TURN OR RIGHT TURN OR U-TURN requires a signal AND the vehicle turn signal is inoperative, the DRIVER MUST give a hand signal continuously for at least the last 100 feet before the turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-GEN-04",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "04",
+   "title": "do not block intersection when waiting",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER is stopped in an INTERSECTION waiting to make a LEFT TURN OR RIGHT TURN OR U-TURN",
+   "action": "obstruct a CROSSWALK or the lane intended for through traffic",
+   "unless": "",
+   "statement": "WHEN the DRIVER is stopped in an INTERSECTION waiting to make a LEFT TURN OR RIGHT TURN OR U-TURN, the DRIVER MUST NOT obstruct a CROSSWALK or the lane intended for through traffic.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the lane intended for through traffic",
+     "explanation": "depends on lane designation and traffic flow"
+    }
+   ],
+   "note": "Covers vehicles waiting in the intersection; do not block pedestrian or through lanes."
+  },
+  {
+   "id": "TURN-GEN-05",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "05",
+   "title": "check blind spots before turning",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "the DRIVER is about to make a LEFT TURN OR RIGHT TURN OR U-TURN",
+   "action": "check mirrors and blind spots for any PEDESTRIAN or CYCLIST",
+   "unless": "",
+   "statement": "WHEN the DRIVER is about to make a LEFT TURN OR RIGHT TURN OR U-TURN, the DRIVER SHOULD check mirrors and blind spots for any PEDESTRIAN or CYCLIST.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Official handbook advice."
+  },
+  {
+   "id": "TURN-LANE-01",
+   "topic": "TURN",
+   "group": "LANE",
+   "number": "01",
+   "title": "obey turn lane movement",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "the DRIVER is in a TURN LANE",
+   "action": "make only the movement permitted by the TURN LANE markings or signs",
+   "unless": "",
+   "statement": "WHEN the DRIVER is in a TURN LANE, the DRIVER MUST make only the movement permitted by the TURN LANE markings or signs.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Pavement arrows and lane-use signs set the permitted movement."
+  },
+  {
+   "id": "TURN-LANE-02",
+   "topic": "TURN",
+   "group": "LANE",
+   "number": "02",
+   "title": "complete right turn in right lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a RIGHT TURN at an INTERSECTION",
+   "action": "complete the RIGHT TURN in the lane nearest the right-hand curb or edge of the roadway",
+   "unless": "signs or markings permit otherwise",
+   "statement": "WHEN making a RIGHT TURN at an INTERSECTION, the DRIVER MUST complete the RIGHT TURN in the lane nearest the right-hand curb or edge of the roadway, UNLESS signs or markings permit otherwise.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "California Vehicle Code 22100 family."
+  },
+  {
+   "id": "TURN-LANE-03",
+   "topic": "TURN",
+   "group": "LANE",
+   "number": "03",
+   "title": "complete left turn in intended lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a LEFT TURN at an INTERSECTION",
+   "action": "complete the LEFT TURN within the lane or lanes intended for travel in the direction of the turn",
+   "unless": "",
+   "statement": "WHEN making a LEFT TURN at an INTERSECTION, the DRIVER MUST complete the LEFT TURN within the lane or lanes intended for travel in the direction of the turn.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the lane or lanes intended for travel in the direction of the turn",
+     "explanation": "depends on lane design and signs"
+    }
+   ],
+   "note": "Follow signs or markings when they specify the completing lane."
+  },
+  {
+   "id": "TURN-LANE-04",
+   "topic": "TURN",
+   "group": "LANE",
+   "number": "04",
+   "title": "begin left turn from lane nearest centerline",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a LEFT TURN at an INTERSECTION",
+   "action": "begin the LEFT TURN from the lane nearest the centerline",
+   "unless": "signs or markings permit otherwise",
+   "statement": "WHEN making a LEFT TURN at an INTERSECTION, the DRIVER MUST begin the LEFT TURN from the lane nearest the centerline, UNLESS signs or markings permit otherwise.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Official handbook instruction; lane markings and signs control."
+  },
+  {
+   "id": "TURN-LANE-05",
+   "topic": "TURN",
+   "group": "LANE",
+   "number": "05",
+   "title": "do not turn from through-only lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a lane is marked for through traffic AND the DRIVER intends a TURN",
+   "action": "make a TURN from that lane",
+   "unless": "the marking or sign permits the TURN",
+   "statement": "WHEN a lane is marked for through traffic AND the DRIVER intends a TURN, the DRIVER MUST NOT make a TURN from that lane, UNLESS the marking or sign permits the TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Regulatory lane-use marking or sign."
+  },
+  {
+   "id": "TURN-LANE-06",
+   "topic": "TURN",
+   "group": "LANE",
+   "number": "06",
+   "title": "keep close to curb on right turn",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a RIGHT TURN",
+   "action": "move as close as practicable to the right-hand curb or edge of the roadway in the direction intended",
+   "unless": "",
+   "statement": "WHEN making a RIGHT TURN, the DRIVER MUST move as close as practicable to the right-hand curb or edge of the roadway in the direction intended.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "as close as practicable",
+     "explanation": "no practical standard given"
+    }
+   ],
+   "note": "California Vehicle Code 22100."
+  },
+  {
+   "id": "TURN-SIG-01",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "01",
+   "title": "stop before right turn on red",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a RED SIGNAL controls an INTERSECTION AND the DRIVER intends a RIGHT TURN",
+   "action": "stop before the stop line or before the CROSSWALK or before the INTERSECTION",
+   "unless": "",
+   "statement": "WHEN a RED SIGNAL controls an INTERSECTION AND the DRIVER intends a RIGHT TURN, the DRIVER MUST stop before the stop line or before the CROSSWALK or before the INTERSECTION.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Use the nearest applicable stopping point."
+  },
+  {
+   "id": "TURN-SIG-02",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "02",
+   "title": "right turn on red allowed",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "a RED SIGNAL controls an INTERSECTION AND the DRIVER has stopped before the stop line or before the CROSSWALK or before the INTERSECTION AND the DRIVER has yielded to any PEDESTRIAN and to vehicles having the right-of-way",
+   "action": "make a RIGHT TURN",
+   "unless": "a sign or a red traffic control arrow prohibits a RIGHT TURN on red",
+   "statement": "WHEN a RED SIGNAL controls an INTERSECTION AND the DRIVER has stopped before the stop line or before the CROSSWALK or before the INTERSECTION AND the DRIVER has yielded to any PEDESTRIAN and to vehicles having the right-of-way, the DRIVER MAY make a RIGHT TURN, UNLESS a sign or a red traffic control arrow prohibits a RIGHT TURN on red.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "vehicles having the right-of-way",
+     "explanation": "right-of-way depends on traffic situation"
+    }
+   ],
+   "note": "California Vehicle Code 21453."
+  },
+  {
+   "id": "TURN-SIG-03",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "03",
+   "title": "no left or U-turn on red except one-way same direction",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a RED SIGNAL controls an INTERSECTION",
+   "action": "make a LEFT TURN OR U-TURN",
+   "unless": "the DRIVER is making a LEFT TURN from a one-way street onto a one-way street that carries traffic in the same direction AND the DRIVER has stopped and yielded to any PEDESTRIAN and to vehicles AND no red traffic control arrow prohibits the LEFT TURN",
+   "statement": "WHEN a RED SIGNAL controls an INTERSECTION, the DRIVER MUST NOT make a LEFT TURN OR U-TURN, UNLESS the DRIVER is making a LEFT TURN from a one-way street onto a one-way street that carries traffic in the same direction AND the DRIVER has stopped and yielded to any PEDESTRIAN and to vehicles AND no red traffic control arrow prohibits the LEFT TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "California allows a left turn on red from one-way to one-way in the same direction."
+  },
+  {
+   "id": "TURN-SIG-04",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "04",
+   "title": "do not enter green intersection unless clear",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a GREEN SIGNAL controls an INTERSECTION AND the DRIVER intends to enter the INTERSECTION to make a TURN",
+   "action": "enter the INTERSECTION",
+   "unless": "there is enough space beyond the INTERSECTION to clear it without blocking a CROSSWALK or through traffic",
+   "statement": "WHEN a GREEN SIGNAL controls an INTERSECTION AND the DRIVER intends to enter the INTERSECTION to make a TURN, the DRIVER MUST NOT enter the INTERSECTION, UNLESS there is enough space beyond the INTERSECTION to clear it without blocking a CROSSWALK or through traffic.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "enough space",
+     "explanation": "no distance given"
+    }
+   ],
+   "note": "Do not block the intersection when traffic is controlled by a signal."
+  },
+  {
+   "id": "TURN-SIG-05",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "05",
+   "title": "green arrow turn allowed",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "a GREEN ARROW indicates a LEFT TURN OR RIGHT TURN",
+   "action": "make the turn in the direction of the GREEN ARROW",
+   "unless": "",
+   "statement": "WHEN a GREEN ARROW indicates a LEFT TURN OR RIGHT TURN, the DRIVER MAY make the turn in the direction of the GREEN ARROW.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Green arrow gives a protected movement, but pedestrians in the crosswalk still have right-of-way."
+  },
+  {
+   "id": "TURN-SIG-06",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "06",
+   "title": "stop for yellow if safe",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a YELLOW SIGNAL is displayed AND the DRIVER intends to make a TURN AND it is safe to stop",
+   "action": "stop before entering the INTERSECTION",
+   "unless": "",
+   "statement": "WHEN a YELLOW SIGNAL is displayed AND the DRIVER intends to make a TURN AND it is safe to stop, the DRIVER MUST stop before entering the INTERSECTION.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safe to stop",
+     "explanation": "driver judgment"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN-SIG-07",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "07",
+   "title": "proceed on yellow if unsafe to stop",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "a YELLOW SIGNAL is displayed AND the DRIVER intends to make a TURN AND it is not safe to stop",
+   "action": "proceed into the INTERSECTION and complete the TURN",
+   "unless": "",
+   "statement": "WHEN a YELLOW SIGNAL is displayed AND the DRIVER intends to make a TURN AND it is not safe to stop, the DRIVER MAY proceed into the INTERSECTION and complete the TURN.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "not safe to stop",
+     "explanation": "driver judgment"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN-SIG-08",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "08",
+   "title": "stop at stop sign before turning",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a STOP SIGN controls an INTERSECTION AND the DRIVER intends a TURN",
+   "action": "stop before the stop line or before the CROSSWALK or before the INTERSECTION",
+   "unless": "",
+   "statement": "WHEN a STOP SIGN controls an INTERSECTION AND the DRIVER intends a TURN, the DRIVER MUST stop before the stop line or before the CROSSWALK or before the INTERSECTION.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-SIG-09",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "09",
+   "title": "yield at stop sign before turning",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a STOP SIGN controls an INTERSECTION AND the DRIVER intends a TURN",
+   "action": "yield to vehicles and any PEDESTRIAN already in the INTERSECTION before making the TURN",
+   "unless": "",
+   "statement": "WHEN a STOP SIGN controls an INTERSECTION AND the DRIVER intends a TURN, the DRIVER MUST yield to vehicles and any PEDESTRIAN already in the INTERSECTION before making the TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-SIG-10",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "10",
+   "title": "no turn on red arrow",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a red traffic control arrow indicates a LEFT TURN OR RIGHT TURN OR U-TURN",
+   "action": "make that TURN",
+   "unless": "",
+   "statement": "WHEN a red traffic control arrow indicates a LEFT TURN OR RIGHT TURN OR U-TURN, the DRIVER MUST NOT make that TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "A red arrow is a regulatory signal for the indicated movement."
+  },
+  {
+   "id": "TURN-SIG-11",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "11",
+   "title": "flashing red is stop sign",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a flashing red light is displayed at an INTERSECTION",
+   "action": "treat the INTERSECTION as controlled by a STOP SIGN",
+   "unless": "",
+   "statement": "WHEN a flashing red light is displayed at an INTERSECTION, the DRIVER MUST treat the INTERSECTION as controlled by a STOP SIGN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Flashing red is treated as a stop sign."
+  },
+  {
+   "id": "TURN-SIG-12",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "12",
+   "title": "yield at yield sign before turning",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a yield sign controls an INTERSECTION AND the DRIVER intends a TURN",
+   "action": "yield to vehicles and any PEDESTRIAN in the INTERSECTION before making the TURN",
+   "unless": "",
+   "statement": "WHEN a yield sign controls an INTERSECTION AND the DRIVER intends a TURN, the DRIVER MUST yield to vehicles and any PEDESTRIAN in the INTERSECTION before making the TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Yield sign is a regulatory sign; the exact phrase is lowercase."
+  },
+  {
+   "id": "TURN-YLD-01",
+   "topic": "TURN",
+   "group": "YLD",
+   "number": "01",
+   "title": "yield to pedestrians while turning",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a LEFT TURN OR RIGHT TURN OR U-TURN at an INTERSECTION",
+   "action": "yield to any PEDESTRIAN lawfully in a CROSSWALK at the INTERSECTION",
+   "unless": "",
+   "statement": "WHEN making a LEFT TURN OR RIGHT TURN OR U-TURN at an INTERSECTION, the DRIVER MUST yield to any PEDESTRIAN lawfully in a CROSSWALK at the INTERSECTION.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "lawfully",
+     "explanation": "depends on pedestrian signal and presence"
+    }
+   ],
+   "note": "Includes marked and unmarked crosswalks where California requires yielding."
+  },
+  {
+   "id": "TURN-YLD-02",
+   "topic": "TURN",
+   "group": "YLD",
+   "number": "02",
+   "title": "yield to cyclists while turning",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "making a LEFT TURN OR RIGHT TURN OR U-TURN at an INTERSECTION",
+   "action": "yield to any CYCLIST lawfully in a CROSSWALK at the INTERSECTION or in the path of the TURN",
+   "unless": "",
+   "statement": "WHEN making a LEFT TURN OR RIGHT TURN OR U-TURN at an INTERSECTION, the DRIVER SHOULD yield to any CYCLIST lawfully in a CROSSWALK at the INTERSECTION or in the path of the TURN.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "lawfully",
+     "explanation": "depends on cyclist's lawful position"
+    },
+    {
+     "term": "in the path of the TURN",
+     "explanation": "no exact path defined"
+    }
+   ],
+   "note": "California requires due care around bicycles; phrased as advice."
+  },
+  {
+   "id": "TURN-YLD-03",
+   "topic": "TURN",
+   "group": "YLD",
+   "number": "03",
+   "title": "yield to oncoming traffic on unprotected left or U-turn",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a LEFT TURN OR U-TURN at an INTERSECTION AND a GREEN ARROW does not control the LEFT TURN OR U-TURN",
+   "action": "yield to any ONCOMING VEHICLE that is lawfully in the INTERSECTION or approaching closely enough to be a hazard",
+   "unless": "",
+   "statement": "WHEN making a LEFT TURN OR U-TURN at an INTERSECTION AND a GREEN ARROW does not control the LEFT TURN OR U-TURN, the DRIVER MUST yield to any ONCOMING VEHICLE that is lawfully in the INTERSECTION or approaching closely enough to be a hazard.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "lawfully",
+     "explanation": "depends on right-of-way"
+    },
+    {
+     "term": "approaching closely enough to be a hazard",
+     "explanation": "no distance given"
+    }
+   ],
+   "note": "Covers steady green, stop signs, and uncontrolled intersections; a green arrow controls its own movement."
+  },
+  {
+   "id": "TURN-YLD-04",
+   "topic": "TURN",
+   "group": "YLD",
+   "number": "04",
+   "title": "yield when turning into driveway",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a LEFT TURN OR RIGHT TURN into a driveway or private road",
+   "action": "yield to any PEDESTRIAN and to vehicles in the driveway or private road",
+   "unless": "",
+   "statement": "WHEN making a LEFT TURN OR RIGHT TURN into a driveway or private road, the DRIVER MUST yield to any PEDESTRIAN and to vehicles in the driveway or private road.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Applies to driveways, private roads, alleys, and courts."
+  },
+  {
+   "id": "TURN-YLD-05",
+   "topic": "TURN",
+   "group": "YLD",
+   "number": "05",
+   "title": "yield when leaving driveway",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "leaving a driveway or private road to make a TURN or to enter a public roadway",
+   "action": "yield to any PEDESTRIAN and to vehicles approaching on the public roadway",
+   "unless": "",
+   "statement": "WHEN leaving a driveway or private road to make a TURN or to enter a public roadway, the DRIVER MUST yield to any PEDESTRIAN and to vehicles approaching on the public roadway.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Applies to driveways, private roads, alleys, and courts."
+  },
+  {
+   "id": "TURN-YLD-06",
+   "topic": "TURN",
+   "group": "YLD",
+   "number": "06",
+   "title": "yield to vehicles in intersection on green",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a GREEN SIGNAL controls an INTERSECTION AND the DRIVER makes a TURN",
+   "action": "yield to vehicles lawfully in the INTERSECTION",
+   "unless": "",
+   "statement": "WHEN a GREEN SIGNAL controls an INTERSECTION AND the DRIVER makes a TURN, the DRIVER MUST yield to vehicles lawfully in the INTERSECTION.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "lawfully",
+     "explanation": "depends on right-of-way"
+    }
+   ],
+   "note": "Applies to all turns on a steady green signal."
+  },
+  {
+   "id": "TURN-YLD-07",
+   "topic": "TURN",
+   "group": "YLD",
+   "number": "07",
+   "title": "uncontrolled intersection right-of-way",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a TURN at an INTERSECTION that has no STOP SIGN or traffic signal or yield sign",
+   "action": "yield to vehicles that have already entered the INTERSECTION or to vehicles on the right if arriving at the same time from different streets",
+   "unless": "",
+   "statement": "WHEN making a TURN at an INTERSECTION that has no STOP SIGN or traffic signal or yield sign, the DRIVER MUST yield to vehicles that have already entered the INTERSECTION or to vehicles on the right if arriving at the same time from different streets.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "arriving at the same time",
+     "explanation": "no time threshold"
+    }
+   ],
+   "note": "California right-of-way rule for uncontrolled intersections."
+  },
+  {
+   "id": "TURN-UTR-01",
+   "topic": "TURN",
+   "group": "UTR",
+   "number": "01",
+   "title": "U-turn only at intersection on public road",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "making a U-TURN on a public road",
+   "action": "make the U-TURN at a place other than an INTERSECTION",
+   "unless": "",
+   "statement": "WHEN making a U-TURN on a public road, the DRIVER MUST NOT make the U-TURN at a place other than an INTERSECTION.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Public-road rule; private roads and parking areas are different."
+  },
+  {
+   "id": "TURN-UTR-02",
+   "topic": "TURN",
+   "group": "UTR",
+   "number": "02",
+   "title": "no U-turn in business or residential district",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "in a business district or residential district on a public road",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN in a business district or residential district on a public road, the DRIVER MUST NOT make a U-TURN.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "business district or residential district",
+     "explanation": "no boundary definition given"
+    }
+   ],
+   "note": "California handbook prohibits U-turns in business and residential districts; district boundaries are local."
+  },
+  {
+   "id": "TURN-UTR-03",
+   "topic": "TURN",
+   "group": "UTR",
+   "number": "03",
+   "title": "no U-turn on freeway or expressway",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "on a freeway or expressway",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN on a freeway or expressway, the DRIVER MUST NOT make a U-TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTR-04",
+   "topic": "TURN",
+   "group": "UTR",
+   "number": "04",
+   "title": "no U-turn where sign prohibits",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a sign prohibits a U-TURN",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN a sign prohibits a U-TURN, the DRIVER MUST NOT make a U-TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTR-05",
+   "topic": "TURN",
+   "group": "UTR",
+   "number": "05",
+   "title": "no U-turn on red",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a RED SIGNAL controls the INTERSECTION",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN a RED SIGNAL controls the INTERSECTION, the DRIVER MUST NOT make a U-TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTR-06",
+   "topic": "TURN",
+   "group": "UTR",
+   "number": "06",
+   "title": "no U-turn on green with prohibitory sign",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a GREEN SIGNAL controls the INTERSECTION AND a sign prohibits a LEFT TURN OR U-TURN",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN a GREEN SIGNAL controls the INTERSECTION AND a sign prohibits a LEFT TURN OR U-TURN, the DRIVER MUST NOT make a U-TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTR-07",
+   "topic": "TURN",
+   "group": "UTR",
+   "number": "07",
+   "title": "no U-turn with visibility under 200 feet",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the visibility of approaching traffic is less than 200 feet",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN the visibility of approaching traffic is less than 200 feet, the DRIVER MUST NOT make a U-TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "California sets a 200-foot visibility limit for U-turns."
+  },
+  {
+   "id": "TURN-UTR-08",
+   "topic": "TURN",
+   "group": "UTR",
+   "number": "08",
+   "title": "U-turn permission when lawful",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "the DRIVER is at an INTERSECTION AND no sign prohibits a U-TURN AND no RED SIGNAL controls the INTERSECTION AND the INTERSECTION is not in a business district or residential district AND the INTERSECTION is not on a freeway or expressway AND the visibility of approaching traffic is at least 200 feet",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN the DRIVER is at an INTERSECTION AND no sign prohibits a U-TURN AND no RED SIGNAL controls the INTERSECTION AND the INTERSECTION is not in a business district or residential district AND the INTERSECTION is not on a freeway or expressway AND the visibility of approaching traffic is at least 200 feet, the DRIVER MAY make a U-TURN.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "business district or residential district",
+     "explanation": "no boundary definition given"
+    }
+   ],
+   "note": "General permission subject to all U-turn prohibitions and the safe/no-interference rule."
+  },
+  {
+   "id": "TURN-MARK-01",
+   "topic": "TURN",
+   "group": "MARK",
+   "number": "01",
+   "title": "do not cross curb while turning",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "making a TURN at an INTERSECTION",
+   "action": "cross the curb or edge of the roadway",
+   "unless": "",
+   "statement": "WHEN making a TURN at an INTERSECTION, the DRIVER MUST NOT cross the curb or edge of the roadway.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-MARK-02",
+   "topic": "TURN",
+   "group": "MARK",
+   "number": "02",
+   "title": "double yellow line for left turn",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a DOUBLE YELLOW LINE separates opposing traffic from the lane of travel",
+   "action": "cross the DOUBLE YELLOW LINE to make a LEFT TURN",
+   "unless": "the LEFT TURN is into a driveway or private road or alley and it can be done safely",
+   "statement": "WHEN a DOUBLE YELLOW LINE separates opposing traffic from the lane of travel, the DRIVER MUST NOT cross the DOUBLE YELLOW LINE to make a LEFT TURN, UNLESS the LEFT TURN is into a driveway or private road or alley and it can be done safely.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "can be done safely",
+     "explanation": "driver judgment"
+    }
+   ],
+   "note": "Double solid yellow centerline rule; turning into driveways, private roads, or alleys is the common exception."
+  }
+ ]
+}

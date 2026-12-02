@@ -1,0 +1,212 @@
+{
+ "scope": "turning (right turns, left turns and U-turns, at intersections and elsewhere)",
+ "region": "California, United States",
+ "vocabulary": [
+  {
+   "term": "DRIVER",
+   "definition": "The operator of a motor vehicle."
+  },
+  {
+   "term": "INTERSECTION",
+   "definition": "The area where two or more roads meet or cross."
+  },
+  {
+   "term": "ONE-WAY ROAD",
+   "definition": "A road where traffic is legally restricted to move in only one direction."
+  },
+  {
+   "term": "BUSINESS DISTRICT",
+   "definition": "An area defined by local ordinance as a business district, typically characterized by a high density of commercial establishments."
+  },
+  {
+   "term": "U-TURN",
+   "definition": "A turn made to reverse the direction of travel 180 degrees."
+  }
+ ],
+ "rules": [
+  {
+   "id": "TURN-GEN-01",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "01",
+   "title": "Signaling distance",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "intending to turn",
+   "action": "signal at least 100 feet before the turn",
+   "unless": "",
+   "statement": "WHEN intending to turn, the DRIVER MUST signal at least 100 feet before the turn.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-YIELD-01",
+   "topic": "TURN",
+   "group": "YIELD",
+   "number": "01",
+   "title": "Yielding to pedestrians",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "turning at an INTERSECTION",
+   "action": "yield to pedestrians in a marked or unmarked crosswalk",
+   "unless": "",
+   "statement": "WHEN turning at an INTERSECTION, the DRIVER MUST yield to pedestrians in a marked or unmarked crosswalk.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-RIGHT-01",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "01",
+   "title": "Right turn lane position",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a right turn",
+   "action": "stay as close as practical to the right-hand curb or edge of the roadway",
+   "unless": "",
+   "statement": "WHEN making a right turn, the DRIVER MUST stay as close as practical to the right-hand curb or edge of the roadway.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "as close as practical",
+     "explanation": "no specific distance in inches or centimeters given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN-RIGHT-02",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "02",
+   "title": "Right turn on red",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "facing a red signal",
+   "action": "make a right turn after coming to a complete stop AND yielding to pedestrians and other traffic",
+   "unless": "a sign prohibits the turn",
+   "statement": "WHEN facing a red signal, the DRIVER MAY make a right turn after coming to a complete stop AND yielding to pedestrians and other traffic, UNLESS a sign prohibits the turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-LEFT-01",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "01",
+   "title": "Left turn lane position",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a left turn from a road with two or more lanes in the same direction",
+   "action": "turn from the leftmost lane available",
+   "unless": "a sign or pavement marking indicates otherwise",
+   "statement": "WHEN making a left turn from a road with two or more lanes in the same direction, the DRIVER MUST turn from the leftmost lane available, UNLESS a sign or pavement marking indicates otherwise.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-LEFT-02",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "02",
+   "title": "Left turn yield",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a left turn at an INTERSECTION",
+   "action": "yield to all oncoming traffic",
+   "unless": "",
+   "statement": "WHEN making a left turn at an INTERSECTION, the DRIVER MUST yield to all oncoming traffic.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-LEFT-03",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "03",
+   "title": "Left turn on red",
+   "force": "PERMISSION",
+   "modal": "MAY ONLY",
+   "actor": "DRIVER",
+   "when": "facing a red signal AND turning from a ONE-WAY ROAD into another ONE-WAY ROAD",
+   "action": "make a left turn after coming to a complete stop AND yielding to pedestrians and other traffic",
+   "unless": "a sign prohibits the turn",
+   "statement": "WHEN facing a red signal AND turning from a ONE-WAY ROAD into another ONE-WAY ROAD, the DRIVER MAY ONLY make a left turn after coming to a complete stop AND yielding to pedestrians and other traffic, UNLESS a sign prohibits the turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTURN-01",
+   "topic": "TURN",
+   "group": "UTURN",
+   "number": "01",
+   "title": "U-turns in business districts",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "in a BUSINESS DISTRICT",
+   "action": "make a U-TURN",
+   "unless": "a sign permits it",
+   "statement": "WHEN in a BUSINESS DISTRICT, the DRIVER MUST NOT make a U-TURN, UNLESS a sign permits it.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTURN-02",
+   "topic": "TURN",
+   "group": "UTURN",
+   "number": "02",
+   "title": "U-turns where prohibited by sign",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a sign prohibits U-turns",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN a sign prohibits U-turns, the DRIVER MUST NOT make a U-TURN.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTURN-03",
+   "topic": "TURN",
+   "group": "UTURN",
+   "number": "03",
+   "title": "Safe U-turn visibility",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "making a U-TURN",
+   "action": "ensure that the road is clear and that the turn can be made safely without obstructing traffic",
+   "unless": "",
+   "statement": "WHEN making a U-TURN, the DRIVER SHOULD ensure that the road is clear and that the turn can be made safely without obstructing traffic.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "clear",
+     "explanation": "no specific distance or gap required"
+    },
+    {
+     "term": "safely",
+     "explanation": "subjective judgement of the driver"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

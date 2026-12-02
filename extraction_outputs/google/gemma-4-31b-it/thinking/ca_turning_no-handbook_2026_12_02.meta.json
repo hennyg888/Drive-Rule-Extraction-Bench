@@ -1,0 +1,64 @@
+{
+ "run": "20261202-012601-local_gemma-4-31b-it-ca-turning-candidate",
+ "started": "2026-12-02 01:26:01",
+ "git": "0102ea3",
+ "preset": "local/gemma-4-31b-it",
+ "provider": "openai",
+ "model": "google/gemma-4-31b-it",
+ "params": {
+  "extra_body": {
+   "chat_template_kwargs": {
+    "enable_thinking": true
+   },
+   "top_k": 64
+  },
+  "max_tokens": 58000,
+  "seed": 0,
+  "temperature": 1.0,
+  "top_p": 0.95
+ },
+ "vision": true,
+ "price_per_million": null,
+ "base_url": "http://localhost:8000/v1",
+ "serve": "CUDA_VISIBLE_DEVICES=0,1,2,3 HF_HOME=~/hf VLLM_SERVER_DEV_MODE=1 vllm serve google/gemma-4-31B-it --revision 842da3794eaa0b77d5f08bae87a17459d91ff475 --served-model-name google/gemma-4-31b-it --tensor-parallel-size 4 --reasoning-parser gemma4 --max-model-len 240000 --limit-mm-per-prompt '{\"image\": 300}' --gpu-memory-utilization 0.95 --max-num-seqs 1 --no-enable-prefix-caching --seed 0 --host 127.0.0.1 --port 8000",
+ "reset": [
+  "reset_encoder_cache"
+ ],
+ "mode": "thinking",
+ "handbook": "ca",
+ "pages": "none",
+ "images": false,
+ "toc": false,
+ "per_page": false,
+ "prompt": "no-handbook-rules",
+ "prompt_sha256": "24efddd32b2cc9e2b60cf8bf8f51af86ae968832bfb01d4c1b1cd766f13e5956",
+ "topic": "turning",
+ "region": "ca",
+ "closed_book": true,
+ "figures": false,
+ "modality": "no-handbook",
+ "calls": [
+  {
+   "pages": [],
+   "model": "google/gemma-4-31b-it",
+   "stop_reason": "stop",
+   "input_tokens": 2633,
+   "output_tokens": 3357,
+   "reasoning_tokens": 1302,
+   "seconds": 75.2,
+   "cost_usd": null,
+   "request_id": "chatcmpl-89dc4e51b9988bb7",
+   "json": true,
+   "citations": {}
+  }
+ ],
+ "totals": {
+  "calls": 1,
+  "failed": 0,
+  "input_tokens": 2633,
+  "output_tokens": 3357,
+  "reasoning_tokens": 1302,
+  "seconds": 75.2,
+  "cost_usd": null
+ }
+}

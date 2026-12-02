@@ -1,0 +1,231 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "vocabulary": [
+  {
+   "term": "PASS",
+   "definition": "Changing lanes to move past a slower vehicle, then returning to the original lane.",
+   "evidence": []
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver performing a PASS.",
+   "evidence": []
+  },
+  {
+   "term": "LEFT LANE",
+   "definition": "The lane to the left of the driver's current lane.",
+   "evidence": []
+  },
+  {
+   "term": "RIGHT LANE",
+   "definition": "The lane to the right of the driver's current lane.",
+   "evidence": []
+  },
+  {
+   "term": "NO PASSING ZONE",
+   "definition": "A section of road where passing is prohibited, indicated by pavement markings or signs.",
+   "evidence": []
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "Prohibited left driving near intersections or railroad crossings",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "within 100 feet of or crossing an intersection or railroad crossing",
+   "action": "drive on the left",
+   "unless": "",
+   "statement": "WHEN within 100 feet of or crossing an intersection or railroad crossing, the DRIVER MUST NOT drive on the left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.19"
+   ]
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "Prohibited left driving on hills, curves, or limited vision areas",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "on a hill, curve, or any other place where vision is limited",
+   "action": "drive on the left",
+   "unless": "",
+   "statement": "WHEN on a hill, curve, or any other place where vision is limited, the DRIVER MUST NOT drive on the left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.22"
+   ]
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Conditions for passing on two-lane roads",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "the way is clear AND there is a left lane AND enough space to complete the pass",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN the way is clear AND there is a left lane AND enough space to complete the pass, the PASSER MAY pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the way is clear",
+     "explanation": "no specific definition of clearness provided"
+    },
+    {
+     "term": "enough space to complete the pass",
+     "explanation": "no specific distance or space definition provided"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.36"
+   ]
+  },
+  {
+   "id": "PASS-SIDE-01",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "01",
+   "title": "Passing on the right conditions",
+   "force": "PERMISSION",
+   "modal": "MAY ONLY",
+   "actor": "PASSER",
+   "when": "the road is clear of parked vehicles or other lane obstructions AND wide enough for two or more lanes in each direction OR on a one-way road OR on a paved shoulder when the vehicle ahead is slowing or stopped on the main traveled portion of the highway, disabled, or preparing to make a left turn",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN the road is clear of parked vehicles or other lane obstructions AND wide enough for two or more lanes in each direction OR on a one-way road OR on a paved shoulder when the vehicle ahead is slowing or stopped on the main traveled portion of the highway, disabled, or preparing to make a left turn, the PASSER MAY ONLY pass on the right.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "wide enough for two or more lanes in each direction",
+     "explanation": "no specific width measurement provided"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.43"
+   ]
+  },
+  {
+   "id": "PASS-USER-01",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "01",
+   "title": "Behavior when another vehicle is passing",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "another vehicle is passing",
+   "action": "increase speed",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing, the DRIVER MUST NOT increase speed.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.48"
+   ]
+  },
+  {
+   "id": "PASS-USER-02",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "02",
+   "title": "Stay in your lane when being passed",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "another vehicle is passing",
+   "action": "stay in your lane",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing, the DRIVER MUST stay in your lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.49"
+   ]
+  },
+  {
+   "id": "PASS-USER-03",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "03",
+   "title": "Positioning when being passed on the left",
+   "force": "INSTRUCTION",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "another vehicle is passing on the left AND lanes are not marked",
+   "action": "move as far to the right as possible",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing on the left AND lanes are not marked, the DRIVER SHOULD move as far to the right as possible.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "move as far to the right as possible",
+     "explanation": "no specific distance provided"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.50"
+   ]
+  },
+  {
+   "id": "PASS-MARK-01",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "01",
+   "title": "Prohibition of passing other vehicles",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "encountering a 'Do not pass' sign",
+   "action": "pass other vehicles",
+   "unless": "",
+   "statement": "WHEN encountering a 'Do not pass' sign, the DRIVER MUST NOT pass other vehicles.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "6.129"
+   ]
+  },
+  {
+   "id": "PASS-PROC-02",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "02",
+   "title": "Staying in right lane when slower",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "driving slower than other vehicles on the road",
+   "action": "stay in the right-hand lane",
+   "unless": "",
+   "statement": "WHEN driving slower than other vehicles on the road, the DRIVER MUST stay in the right-hand lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "6.130"
+   ]
+  }
+ ]
+}

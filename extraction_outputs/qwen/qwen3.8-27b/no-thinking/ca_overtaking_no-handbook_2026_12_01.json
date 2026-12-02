@@ -1,0 +1,342 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "region": "California, United States",
+ "vocabulary": [
+  {
+   "term": "PASSER",
+   "definition": "The driver of a vehicle that is moving to the left of a slower vehicle in order to move past it."
+  },
+  {
+   "term": "SLOWED VEHICLE",
+   "definition": "A vehicle traveling at a speed less than the normal speed of traffic or impeding the flow of traffic."
+  },
+  {
+   "term": "BICYCLE LANE",
+   "definition": "A portion of the roadway marked with lines and signs to indicate that it is for the exclusive use of bicycles."
+  },
+  {
+   "term": "CROSSING AREA",
+   "definition": "A designated area on a highway where vehicles may cross the centerline to pass, typically indicated by specific pavement markings."
+  },
+  {
+   "term": "PEDESTRIAN CROSSING",
+   "definition": "A place where pedestrians are expected to cross the highway, including marked crosswalks and intersections."
+  }
+ ],
+ "rules": [
+  {
+   "id": "OVR-GEN-01",
+   "topic": "OVR",
+   "group": "GEN",
+   "number": "01",
+   "title": "Passing on the right prohibited",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "on a two-way road AND the lane to the right is not a designated passing lane",
+   "action": "pass another vehicle on the right",
+   "unless": "",
+   "statement": "WHEN on a two-way road AND the lane to the right is not a designated passing lane, the DRIVER MUST NOT pass another vehicle on the right.",
+   "penalty": "Fine",
+   "vague_terms": [],
+   "note": "Cal. Veh. Code §21803. Exception exists for one-way roads or when the lane is specifically marked for passing."
+  },
+  {
+   "id": "OVR-GEN-02",
+   "topic": "OVR",
+   "group": "GEN",
+   "number": "02",
+   "title": "Passing on the left required for safe passage",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing a SLOWED VEHICLE",
+   "action": "pass on the left side of the SLOWED VEHICLE",
+   "unless": "the SLOWED VEHICLE is turning left",
+   "statement": "WHEN passing a SLOWED VEHICLE, the PASSER MUST pass on the left side of the SLOWED VEHICLE, UNLESS the SLOWED VEHICLE is turning left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Cal. Veh. Code §21800. This is the general rule; specific prohibitions follow."
+  },
+  {
+   "id": "OVR-LOC-01",
+   "topic": "OVR",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing near crest of hill",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "approaching the crest of a grade such that the driver cannot see approaching vehicles",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN approaching the crest of a grade such that the driver cannot see approaching vehicles, the PASSER MUST NOT pass another vehicle.",
+   "penalty": "Fine",
+   "vague_terms": [
+    {
+     "term": "cannot see approaching vehicles",
+     "explanation": "Subjective judgment of visibility distance"
+    }
+   ],
+   "note": "Cal. Veh. Code §21804(a)(1)."
+  },
+  {
+   "id": "OVR-LOC-02",
+   "topic": "OVR",
+   "group": "LOC",
+   "number": "02",
+   "title": "No passing within 100 feet of intersection",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 100 feet of an intersection",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN within 100 feet of an intersection, the PASSER MUST NOT pass another vehicle.",
+   "penalty": "Fine",
+   "vague_terms": [],
+   "note": "Cal. Veh. Code §21804(a)(2). Applies to all intersections unless otherwise signed."
+  },
+  {
+   "id": "OVR-LOC-03",
+   "topic": "OVR",
+   "group": "LOC",
+   "number": "03",
+   "title": "No passing within 50 feet of pedestrian crossing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 50 feet of a PEDESTRIAN CROSSING",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN within 50 feet of a PEDESTRIAN CROSSING, the PASSER MUST NOT pass another vehicle.",
+   "penalty": "Fine",
+   "vague_terms": [],
+   "note": "Cal. Veh. Code §21804(a)(3)."
+  },
+  {
+   "id": "OVR-LOC-04",
+   "topic": "OVR",
+   "group": "LOC",
+   "number": "04",
+   "title": "No passing on narrow bridges",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "on a bridge, trestle, or viaduct that is too narrow to permit safe passing",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN on a bridge, trestle, or viaduct that is too narrow to permit safe passing, the PASSER MUST NOT pass another vehicle.",
+   "penalty": "Fine",
+   "vague_terms": [
+    {
+     "term": "too narrow to permit safe passing",
+     "explanation": "Judgment based on width and safety margin"
+    }
+   ],
+   "note": "Cal. Veh. Code §21804(a)(4)."
+  },
+  {
+   "id": "OVR-MARK-01",
+   "topic": "OVR",
+   "group": "MARK",
+   "number": "01",
+   "title": "Solid yellow line prohibits crossing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "there is a solid yellow line on the left edge of the lane of travel",
+   "action": "cross the centerline to pass",
+   "unless": "turning left into a private road or driveway",
+   "statement": "WHEN there is a solid yellow line on the left edge of the lane of travel, the PASSER MUST NOT cross the centerline to pass, UNLESS turning left into a private road or driveway.",
+   "penalty": "Fine",
+   "vague_terms": [],
+   "note": "Cal. Veh. Code §21801. The exception for turning is separate from passing."
+  },
+  {
+   "id": "OVR-MARK-02",
+   "topic": "OVR",
+   "group": "MARK",
+   "number": "02",
+   "title": "Broken yellow line permits passing",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "there is a broken yellow line on the left edge of the lane of travel AND the way ahead is clear",
+   "action": "cross the centerline to pass",
+   "unless": "",
+   "statement": "WHEN there is a broken yellow line on the left edge of the lane of travel AND the way ahead is clear, the PASSER MAY cross the centerline to pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the way ahead is clear",
+     "explanation": "Requires judgment of oncoming traffic and distance"
+    }
+   ],
+   "note": "Cal. Veh. Code §21801. Passing is still subject to other restrictions like hills and intersections."
+  },
+  {
+   "id": "OVR-MARK-03",
+   "topic": "OVR",
+   "group": "MARK",
+   "number": "03",
+   "title": "Double solid yellow line prohibits crossing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "there is a double solid yellow line separating opposing lanes",
+   "action": "cross the centerline to pass",
+   "unless": "turning left into a private road or driveway",
+   "statement": "WHEN there is a double solid yellow line separating opposing lanes, the PASSER MUST NOT cross the centerline to pass, UNLESS turning left into a private road or driveway.",
+   "penalty": "Fine",
+   "vague_terms": [],
+   "note": "Cal. Veh. Code §21801."
+  },
+  {
+   "id": "OVR-PROC-01",
+   "topic": "OVR",
+   "group": "PROC",
+   "number": "01",
+   "title": "Return to original lane safely",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "completing a pass",
+   "action": "return to the right-hand lane before reaching any vehicle approaching from the opposite direction",
+   "unless": "",
+   "statement": "WHEN completing a pass, the PASSER MUST return to the right-hand lane before reaching any vehicle approaching from the opposite direction.",
+   "penalty": "Fine",
+   "vague_terms": [],
+   "note": "Cal. Veh. Code §21800(b). Implies sufficient gap must exist."
+  },
+  {
+   "id": "OVR-PROC-02",
+   "topic": "OVR",
+   "group": "PROC",
+   "number": "02",
+   "title": "Do not impede traffic while passing",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "PASSER",
+   "when": "passing a SLOWED VEHICLE",
+   "action": "complete the pass without causing the SLOWED VEHICLE to slow down or change course",
+   "unless": "",
+   "statement": "WHEN passing a SLOWED VEHICLE, the PASSER SHOULD complete the pass without causing the SLOWED VEHICLE to slow down or change course.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Implied by the requirement to drive with due care and attention (Cal. Veh. Code §22350) and general safe driving practices."
+  },
+  {
+   "id": "OVR-USER-01",
+   "topic": "OVR",
+   "group": "USER",
+   "number": "01",
+   "title": "Passing cyclists: minimum clearance",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "passing a bicycle",
+   "action": "allow a space of at least 3 feet between the vehicle and the bicycle",
+   "unless": "",
+   "statement": "WHEN passing a bicycle, the DRIVER MUST allow a space of at least 3 feet between the vehicle and the bicycle.",
+   "penalty": "Fine",
+   "vague_terms": [],
+   "note": "Cal. Veh. Code §21808. This applies even if the cyclist is in a BICYCLE LANE."
+  },
+  {
+   "id": "OVR-USER-02",
+   "topic": "OVR",
+   "group": "USER",
+   "number": "02",
+   "title": "Passing cyclists in bike lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "passing a bicycle traveling in a BICYCLE LANE",
+   "action": "keep the vehicle entirely within its own lane and maintain at least 3 feet of clearance",
+   "unless": "the BICYCLE LANE is wide enough to accommodate both the vehicle and the bicycle safely",
+   "statement": "WHEN passing a bicycle traveling in a BICYCLE LANE, the DRIVER MUST keep the vehicle entirely within its own lane and maintain at least 3 feet of clearance, UNLESS the BICYCLE LANE is wide enough to accommodate both the vehicle and the bicycle safely.",
+   "penalty": "Fine",
+   "vague_terms": [
+    {
+     "term": "wide enough to accommodate both the vehicle and the bicycle safely",
+     "explanation": "Judgment of lane width and safety margin"
+    }
+   ],
+   "note": "Cal. Veh. Code §21808. If the lane is not wide enough, the driver must change lanes to the left to pass, if possible."
+  },
+  {
+   "id": "OVR-BEING-01",
+   "topic": "OVR",
+   "group": "BEING",
+   "number": "01",
+   "title": "Slow vehicles must move over",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a SLOWED VEHICLE",
+   "when": "traveling at a speed less than the normal speed of traffic on a multi-lane highway",
+   "action": "move to the rightmost lane",
+   "unless": "preparing to make a left turn OR the rightmost lane is obstructed",
+   "statement": "WHEN traveling at a speed less than the normal speed of traffic on a multi-lane highway, the DRIVER of a SLOWED VEHICLE MUST move to the rightmost lane, UNLESS preparing to make a left turn OR the rightmost lane is obstructed.",
+   "penalty": "Fine",
+   "vague_terms": [
+    {
+     "term": "normal speed of traffic",
+     "explanation": "Relative to current flow, not just posted limit"
+    }
+   ],
+   "note": "Cal. Veh. Code §21760. Often referred to as 'Keep Right'."
+  },
+  {
+   "id": "OVR-BEING-02",
+   "topic": "OVR",
+   "group": "BEING",
+   "number": "02",
+   "title": "Do not block passing lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER of a SLOWED VEHICLE",
+   "when": "being passed by another vehicle",
+   "action": "increase speed or maneuver to prevent the PASSER from completing the pass",
+   "unless": "",
+   "statement": "WHEN being passed by another vehicle, the DRIVER of a SLOWED VEHICLE MUST NOT increase speed or maneuver to prevent the PASSER from completing the pass.",
+   "penalty": "Fine",
+   "vague_terms": [],
+   "note": "Cal. Veh. Code §21800(c). Prohibits 'rubber banding' or blocking."
+  },
+  {
+   "id": "OVR-SIDE-01",
+   "topic": "OVR",
+   "group": "SIDE",
+   "number": "01",
+   "title": "Passing on right in one-way lanes",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "on a one-way highway with multiple lanes in the same direction",
+   "action": "pass another vehicle on the right",
+   "unless": "",
+   "statement": "WHEN on a one-way highway with multiple lanes in the same direction, the PASSER MAY pass another vehicle on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Cal. Veh. Code §21803. This is standard lane changing behavior on multi-lane one-way roads."
+  },
+  {
+   "id": "OVR-SIDE-02",
+   "topic": "OVR",
+   "group": "SIDE",
+   "number": "02",
+   "title": "Passing on right in designated lanes",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "in a lane designated for passing on the right by official signs or pavement markings",
+   "action": "pass another vehicle on the right",
+   "unless": "",
+   "statement": "WHEN in a lane designated for passing on the right by official signs or pavement markings, the PASSER MAY pass another vehicle on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Cal. Veh. Code §21803. Common on highways with auxiliary lanes."
+  }
+ ]
+}

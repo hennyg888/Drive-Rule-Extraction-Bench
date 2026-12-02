@@ -1,0 +1,278 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "region": "California, United States",
+ "vocabulary": [
+  {
+   "term": "PASS",
+   "definition": "Moving a vehicle from its current lane or position to move ahead of another slower vehicle and returning to the original lane or position."
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver who is performing a PASS."
+  },
+  {
+   "term": "SOLID YELLOW LINE",
+   "definition": "A continuous yellow line marking the edge of a lane, indicating passing restrictions."
+  },
+  {
+   "term": "DOUBLE SOLID YELLOW LINES",
+   "definition": "Two continuous yellow lines separating traffic moving in opposite directions, indicating that passing is generally prohibited for both directions."
+  },
+  {
+   "term": "CYCLIST",
+   "definition": "A person riding a bicycle."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-GEN-01",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "01",
+   "title": "General passing side",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing another vehicle",
+   "action": "pass on the left",
+   "unless": "passing on the right is permitted",
+   "statement": "WHEN passing another vehicle, the PASSER MUST pass on the left, UNLESS passing on the right is permitted.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-02",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "02",
+   "title": "Safety requirement",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "it is not safe to pass",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN it is not safe to pass, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "not safe to pass",
+     "explanation": "depends on driver judgement of traffic, weather, and road conditions"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-RIGHT-01",
+   "topic": "PASS",
+   "group": "RIGHT",
+   "number": "01",
+   "title": "Passing on the right with additional lane",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "there is an additional lane of pavement available",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN there is an additional lane of pavement available, the PASSER MAY pass on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-RIGHT-02",
+   "topic": "PASS",
+   "group": "RIGHT",
+   "number": "02",
+   "title": "Passing on the right for turning vehicles",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "the vehicle ahead is making or about to make a left turn",
+   "action": "pass on the right",
+   "unless": "there is no sufficient paved lane",
+   "statement": "WHEN the vehicle ahead is making or about to make a left turn, the PASSER MAY pass on the right, UNLESS there is no sufficient paved lane.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "sufficient paved lane",
+     "explanation": "no specific width defined"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing on solid yellow line",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "there is a SOLID YELLOW LINE at the left edge of the lane",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN there is a SOLID YELLOW LINE at the left edge of the lane, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "No passing on double solid yellow lines",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "there are DOUBLE SOLID YELLOW LINES",
+   "action": "pass",
+   "unless": "the PASSER is turning left into a driveway or private road OR the vehicle being passed is moving so slowly that it impedes traffic and there is sufficient pavement",
+   "statement": "WHEN there are DOUBLE SOLID YELLOW LINES, the PASSER MUST NOT pass, UNLESS the PASSER is turning left into a driveway or private road OR the vehicle being passed is moving so slowly that it impedes traffic and there is sufficient pavement.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "moving so slowly that it impedes traffic",
+     "explanation": "no specific speed threshold"
+    },
+    {
+     "term": "sufficient pavement",
+     "explanation": "no specific width defined"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-03",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "03",
+   "title": "No passing on hills or curves",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "visibility is obstructed by a curve or hill",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN visibility is obstructed by a curve or hill, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "visibility is obstructed",
+     "explanation": "no specific sight distance given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-04",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "04",
+   "title": "No passing zones signage",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "a No Passing Zone sign is posted",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN a No Passing Zone sign is posted, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Signaling before passing",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "preparing to PASS",
+   "action": "signal the intention to move left",
+   "unless": "",
+   "statement": "WHEN preparing to PASS, the PASSER MUST signal the intention to move left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-02",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "02",
+   "title": "Returning to lane",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "PASSER",
+   "when": "returning to the original lane after a PASS",
+   "action": "ensure the passed vehicle is visible in the rearview mirror",
+   "unless": "",
+   "statement": "WHEN returning to the original lane after a PASS, the PASSER SHOULD ensure the passed vehicle is visible in the rearview mirror.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-01",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "01",
+   "title": "Passing cyclists distance",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing a CYCLIST",
+   "action": "leave at least 3 feet of space between the vehicle and the CYCLIST",
+   "unless": "",
+   "statement": "WHEN passing a CYCLIST, the PASSER MUST leave at least 3 feet of space between the vehicle and the CYCLIST.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "California law requires a 'safe distance'; the Handbook specifies 'at least 3 feet' as the instructional guideline."
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Do not speed up when being passed",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "being passed by another vehicle",
+   "action": "increase speed",
+   "unless": "",
+   "statement": "WHEN being passed by another vehicle, the DRIVER MUST NOT increase speed.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-02",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "02",
+   "title": "Assisting the passer",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "being passed by another vehicle",
+   "action": "maintain speed or slow down slightly to help the PASSER",
+   "unless": "",
+   "statement": "WHEN being passed by another vehicle, the DRIVER SHOULD maintain speed or slow down slightly to help the PASSER.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "slow down slightly",
+     "explanation": "no specific speed reduction given"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

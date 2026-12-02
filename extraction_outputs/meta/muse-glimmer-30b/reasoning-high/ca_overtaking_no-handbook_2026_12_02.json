@@ -1,0 +1,377 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "region": "California, United States",
+ "vocabulary": [
+  {
+   "term": "PASSER",
+   "definition": "The driver who is overtaking another vehicle."
+  },
+  {
+   "term": "PASS",
+   "definition": "Overtaking and moving past a slower vehicle traveling in the same direction."
+  },
+  {
+   "term": "DRIVER",
+   "definition": "A person operating a motor vehicle."
+  },
+  {
+   "term": "MOTOR VEHICLE",
+   "definition": "A self-propelled vehicle other than a bicycle."
+  },
+  {
+   "term": "CYCLIST",
+   "definition": "The operator of a BICYCLE."
+  },
+  {
+   "term": "BICYCLE",
+   "definition": "A human-powered or electric-assisted pedal cycle."
+  },
+  {
+   "term": "DOUBLE YELLOW LINE",
+   "definition": "Two solid yellow lines marking the center of a roadway that prohibit passing."
+  },
+  {
+   "term": "BROKEN YELLOW LINE",
+   "definition": "A single yellow line with broken segments marking the center of a roadway where passing is permitted when safe."
+  },
+  {
+   "term": "INTERSECTION",
+   "definition": "The meeting point of two or more roadways."
+  },
+  {
+   "term": "HILL CREST",
+   "definition": "The top of a hill where the view of oncoming traffic ahead is limited."
+  },
+  {
+   "term": "CURVE",
+   "definition": "A bend in the roadway where the view ahead is obstructed."
+  },
+  {
+   "term": "RAILROAD CROSSING",
+   "definition": "A location where a roadway intersects railroad tracks."
+  },
+  {
+   "term": "BRIDGE",
+   "definition": "A structure carrying a roadway over a depression or obstacle."
+  },
+  {
+   "term": "TUNNEL",
+   "definition": "An enclosed passageway for vehicles through a hill or under a roadway."
+  },
+  {
+   "term": "VIADUCT",
+   "definition": "An elevated roadway structure supported by piers."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-GEN-01",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "01",
+   "title": "Passing only when safe",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "overtaking another vehicle",
+   "action": "pass",
+   "unless": "the PASS can be made safely",
+   "statement": "WHEN overtaking another vehicle, the PASSER MUST NOT pass, UNLESS the PASS can be made safely.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the PASS can be made safely",
+     "explanation": "no specific criteria given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-02",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "02",
+   "title": "Keep right except when passing",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "traveling on a two-way roadway",
+   "action": "drive on the right half of the roadway",
+   "unless": "overtaking",
+   "statement": "WHEN traveling on a two-way roadway, the DRIVER MUST drive on the right half of the roadway, UNLESS overtaking.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Signal before passing",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "intending to overtake another vehicle",
+   "action": "signal intention to pass",
+   "unless": "",
+   "statement": "WHEN intending to overtake another vehicle, the PASSER MUST signal intention to pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-02",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "02",
+   "title": "Return to right lane after passing",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "completing a PASS",
+   "action": "return to the right lane as soon as safe",
+   "unless": "",
+   "statement": "WHEN completing a PASS, the PASSER MUST return to the right lane as soon as safe.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "as soon as safe",
+     "explanation": "no time or distance specified"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Do not accelerate when being overtaken",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "being overtaken",
+   "action": "increase speed",
+   "unless": "",
+   "statement": "WHEN being overtaken, the DRIVER MUST NOT increase speed.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing at intersection",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "approaching or within an INTERSECTION",
+   "action": "pass any vehicle",
+   "unless": "",
+   "statement": "WHEN approaching or within an INTERSECTION, the PASSER MUST NOT pass any vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "No passing at hill crest",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "at a HILL CREST",
+   "action": "pass any vehicle",
+   "unless": "",
+   "statement": "WHEN at a HILL CREST, the PASSER MUST NOT pass any vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-03",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "03",
+   "title": "No passing on curve with limited view",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "on a CURVE where view ahead is limited",
+   "action": "pass any vehicle",
+   "unless": "",
+   "statement": "WHEN on a CURVE where view ahead is limited, the PASSER MUST NOT pass any vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-04",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "04",
+   "title": "No passing near railroad crossing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 100 feet of a RAILROAD CROSSING",
+   "action": "pass any vehicle",
+   "unless": "",
+   "statement": "WHEN within 100 feet of a RAILROAD CROSSING, the PASSER MUST NOT pass any vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-05",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "05",
+   "title": "No passing on bridge tunnel viaduct",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "on a BRIDGE OR TUNNEL OR VIADUCT",
+   "action": "pass any vehicle",
+   "unless": "",
+   "statement": "WHEN on a BRIDGE OR TUNNEL OR VIADUCT, the PASSER MUST NOT pass any vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-01",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "01",
+   "title": "Double yellow line prohibits passing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "a DOUBLE YELLOW LINE is adjacent to the PASSER's lane",
+   "action": "pass any vehicle",
+   "unless": "",
+   "statement": "WHEN a DOUBLE YELLOW LINE is adjacent to the PASSER's lane, the PASSER MUST NOT pass any vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-02",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "02",
+   "title": "Broken yellow line permits passing when safe",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "a BROKEN YELLOW LINE is adjacent to the PASSER's lane AND the way is clear",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN a BROKEN YELLOW LINE is adjacent to the PASSER's lane AND the way is clear, the PASSER MAY pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the way is clear",
+     "explanation": "no sight distance given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-SIDE-01",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "01",
+   "title": "Pass on left on two-way road",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "overtaking another vehicle on a two-way roadway",
+   "action": "pass on the left side of the vehicle being passed",
+   "unless": "",
+   "statement": "WHEN overtaking another vehicle on a two-way roadway, the PASSER MUST pass on the left side of the vehicle being passed.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-SIDE-02",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "02",
+   "title": "Right-side passing permitted when vehicle ahead turns left",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "the vehicle ahead is making or about to make a left turn",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN the vehicle ahead is making or about to make a left turn, the PASSER MAY pass on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-SIDE-03",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "03",
+   "title": "No right-side passing on two-lane road except allowed",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "overtaking on a two-lane roadway",
+   "action": "pass on the right side of the vehicle being passed",
+   "unless": "the vehicle being passed is making or about to make a left turn",
+   "statement": "WHEN overtaking on a two-lane roadway, the PASSER MUST NOT pass on the right side of the vehicle being passed, UNLESS the vehicle being passed is making or about to make a left turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-01",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "01",
+   "title": "3-foot clearance when passing cyclist",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a MOTOR VEHICLE",
+   "when": "passing a CYCLIST",
+   "action": "keep at least 3 feet between the vehicle and the CYCLIST",
+   "unless": "",
+   "statement": "WHEN passing a CYCLIST, the DRIVER of a MOTOR VEHICLE MUST keep at least 3 feet between the vehicle and the CYCLIST.",
+   "penalty": "fine",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-02",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "02",
+   "title": "Change lanes when passing cyclist if possible",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER of a MOTOR VEHICLE",
+   "when": "passing a CYCLIST on a roadway with sufficient width",
+   "action": "change lanes to pass",
+   "unless": "",
+   "statement": "WHEN passing a CYCLIST on a roadway with sufficient width, the DRIVER of a MOTOR VEHICLE SHOULD change lanes to pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "sufficient width",
+     "explanation": "no width specified"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}
