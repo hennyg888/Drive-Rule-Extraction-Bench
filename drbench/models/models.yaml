@@ -130,7 +130,8 @@ openrouter/claude-opus-5.5:            # Claude Opus 5.5 through OpenRouter, set
   api_key_env: OPENROUTER_API_KEY
   model: anthropic/claude-opus-5.5
   price: [4.00, 20.00]
-  params: {max_tokens: 128000, extra_body: {reasoning: {effort: medium}}}
+  cache_control: true                  # parts marked "cache" become prompt-cache breakpoints
+  params: {max_tokens: 128000, extra_body: {reasoning: {effort: medium}, provider: {order: [anthropic]}}}  # the cache lives at one provider
 
 openrouter/claude-haiku-5.5:           # the same Claude model through OpenRouter, for comparison
   provider: openai

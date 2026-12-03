@@ -367,6 +367,36 @@ Record (§A4), 2026-11-22:
 
 California overtaking (`gold_set\ca\overtaking\`): the raw draft `00_raw_rules.json` was extracted on 2026-11-18 (42 rules, 14 vocabulary terms). A first format check found 5 errors: one cited id that isn't in the corpus, `HOV` with no vocabulary entry, and "driver" in lowercase three times. Round a is next.
 
+MTO turning (`gold_set\mto\turning\`): done, by the same procedure. The raw draft `00_raw_rules.json` (101 rules, 14 vocabulary terms) is `extraction_outputs\anthropic\claude-opus-5.5\mto_turning_full-corpus_2026_11_27.json`, extracted on 2026-11-27 with the topic "turning (right turns, left turns and U-turns, at intersections and elsewhere)".
+- Rounds a and b ran all four checks. The final freeform check `c0_freeform_report.md` found 1 major error, caused by a b3 fix (LT-02's sign exception also excused its checks), and 1 scope item (GEN-03, hand and arm signals). Both were fixed in `c0_freeform.json`, and its 2 minor findings were ignored.
+- The gold set is frozen as `gold_set.json` (98 rules, 15 vocabulary terms), a copy of `c0_freeform.json`. The triage records are `allow_list.md` and `error_set.md`.
+- Two reviewer principles were set at a0 and applied throughout:
+  - add as few rules as possible (prefer a note, a rewording or a widened condition);
+  - one concept stated in two places is one rule, at the stronger wording, with the weaker wording in the note.
+- Human-body techniques were ruled out of scope: steering technique, both hands on the wheel, manual gear shifting, hand signals and eye contact.
+
+Record (§A4), 2026-12-02:
+
+- `gold_set.json` sha256 `b3c46b40c08fc03908ec3e6fe0be67c8aa4be3cbc5a2b8fe733caebda6eed430`.
+- Prompts, as hashed in the runs' `meta.json`:
+  - extraction `prompts\formal-rules` with the turning topic `630b20e56ea866e7b28c3b03dfa2e5e4e9a561ae21c1324a34bfc2b96bfc2216`;
+  - atomic judge `591c44868d535d78f26669cfaf535ac9ffb47c1484ef6967ac971ec24e4e76b0`;
+  - aggregate judge `e96627bec01a86798e2efb91a1fb8bd24f1b358e0c3c73ef5941e623bc746522`.
+  - The judge hashes are the same as for Texas overtaking.
+- Judge: `openrouter/claude-opus-5.5` (Opus 5.5 through OpenRouter, Anthropic provider), effort medium. The run folders record git `7b9b315+changes`.
+- Findings per step:
+  - a0: 8 major and 26 minor (plus a list of vague terms not listed);
+  - a1: no format errors (the raw draft had 6);
+  - a2: 148 findings (7 major, 141 minor), all 100 rules;
+  - a3: 8 (4 major, 4 minor);
+  - b0: 4 (1 major, 3 minor);
+  - b1: none;
+  - b2: 83 (7 major, 76 minor), 66 rules checked with `--previous a1_format.json`;
+  - b3: 11 (3 major, 8 minor);
+  - c0: 1 major, 1 scope and 2 minor.
+- Major findings fixed per step: a0 8, a2 4, a3 1, b0 1, b2 1, b3 0, c0 1.
+- Judge cost: a2 $2.31, a3 $0.95, b2 $1.57, b3 $0.96, total $5.79.
+
 Next:
 
 1. Record the MTO overtaking `gold_set.json`'s hash, the prompt versions and the date (§A4), as done for Texas above.

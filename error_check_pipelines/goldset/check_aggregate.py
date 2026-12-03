@@ -15,7 +15,7 @@ request, so different rule sets and goldset versions are checked the same way.
 
 Usage:
   python error_check_pipelines/goldset/check_aggregate.py <rules.json> [--handbook mto]
-         [--model anthropic/claude-opus-5-5] [--no-images] [--dry-run] [--set key=value ...]
+         [--model openrouter/claude-opus-5.5] [--no-images] [--dry-run] [--set key=value ...]
          [--skip-format-check] [--out-dir DIR]
 
 Writes the report next to the rules file (or in --out-dir), named by step when the input is
@@ -54,7 +54,7 @@ from drbench.run import git_commit, parse_json  # noqa: E402
 
 JUDGE_PROMPT = os.path.join(HERE, "prompts", "aggregate")
 EXTRACTION_PROMPT = "formal-rules"
-DEFAULT_MODEL = "anthropic/claude-opus-5-5"  # Opus 5.5, medium effort, on the Anthropic API
+DEFAULT_MODEL = "openrouter/claude-opus-5.5"  # Opus 5.5, medium effort, through OpenRouter (anthropic/claude-opus-5-5 for the Anthropic API)
 RUNS = os.path.join(ROOT, "runs")
 STAGE = 3
 KINDS = [("coverage", "Coverage"), ("conflict", "Conflicts"), ("other", "Other")]

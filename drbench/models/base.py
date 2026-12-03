@@ -67,4 +67,4 @@ class ChatModel:
     def describe(self):
         return {"preset": self.name, "provider": self.provider, "model": self.model, "params": self.params,
                 "vision": self.vision, "price_per_million": self.price,
-                **{k: v for k, v in self.settings.items() if k in ("base_url", "api_key_env", "serve", "reset", "mode")}}
+                **{k: v for k, v in self.settings.items() if k in ("base_url", "api_key_env", "serve", "reset", "mode", "cache_control")}}

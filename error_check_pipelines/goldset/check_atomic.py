@@ -16,7 +16,7 @@ request, so different rule sets and goldset versions are checked the same way.
 
 Usage:
   python error_check_pipelines/goldset/check_atomic.py <rules.json> [--handbook mto]
-         [--model anthropic/claude-opus-5-5] [--rules ID ...] [--workers 4] [--dry-run]
+         [--model openrouter/claude-opus-5.5] [--rules ID ...] [--workers 4] [--dry-run]
          [--set key=value ...] [--skip-format-check] [--out-dir DIR] [--previous OLD_RULES.json]
 
 --previous skips rules already checked in an earlier round: a rule is skipped when OLD_RULES.json has
@@ -63,7 +63,7 @@ from drbench.run import git_commit, parse_json  # noqa: E402
 
 JUDGE_PROMPT = os.path.join(HERE, "prompts", "atomic")
 EXTRACTION_PROMPT = "formal-rules"
-DEFAULT_MODEL = "anthropic/claude-opus-5-5"  # Opus 5.5, medium effort, on the Anthropic API (same model as openrouter/claude-opus-5.5, which the draft goldset was extracted with)
+DEFAULT_MODEL = "openrouter/claude-opus-5.5"  # Opus 5.5, medium effort, through OpenRouter, as the draft goldset was extracted (anthropic/claude-opus-5-5 for the Anthropic API)
 RUNS = os.path.join(ROOT, "runs")
 
 

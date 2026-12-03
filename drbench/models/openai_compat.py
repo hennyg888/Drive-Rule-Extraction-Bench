@@ -3,7 +3,8 @@ OpenRouter (which serves Qwen, Gemini, GPT, Claude and others behind one key).
 
 Settings (in models.yaml): base_url, api_key_env (the environment variable holding the key;
 none for a local server), timeout (seconds, default 3600), max_retries (default 2), reset (local
-vLLM only: cache-reset endpoints to call before every request, see _reset).
+vLLM only: cache-reset endpoints to call before every request, see _reset), cache_control
+(OpenRouter with Claude only: send parts marked "cache" as prompt-cache breakpoints, see to_openai).
 
 Params are sent as they are (max_tokens, temperature, top_p, seed, reasoning_effort, ...), except
 extra_body, whose keys are added to the request body for options only that server knows: for vLLM
@@ -20,11 +21,17 @@ import openai
 from .base import ChatModel, ModelError, ModelResponse
 
 
-def to_openai(parts):
+def to_openai(parts, cache_control=False):
+    """drbench parts as OpenAI content parts. With cache_control (the preset's setting), a text part
+    marked "cache": True also carries Anthropic's cache_control, which OpenRouter passes on to Claude:
+    everything up to and including it (system prompt first) is cached and read back by later requests
+    with the same prefix. Other servers may refuse the field, so it is sent only when the preset asks."""
     out = []
     for p in parts:
         if p["type"] == "text":
             out.append({"type": "text", "text": p["text"]})
+            if cache_control and p.get("cache"):
+                out[-1]["cache_control"] = {"type": "ephemeral"}
         else:
             out.append({"type": "image_url", "image_url": {"url": f"data:{p['media_type']};base64,{p['data']}"}})
     return out
@@ -51,7 +58,8 @@ class OpenAICompatibleModel(ChatModel):
 
     def request(self, content, system=None, json_schema=None):
         messages = ([{"role": "system", "content": system}] if system else []) + \
-                   [{"role": "user", "content": to_openai(self._check(content))}]
+                   [{"role": "user", "content": to_openai(self._check(content),
+                                                          self.settings.get("cache_control", False))}]
         kw = {"model": self.model, "messages": messages, **self.params}
         if json_schema:
             kw["response_format"] = {"type": "json_schema",
@@ -93,13 +101,16 @@ class OpenAICompatibleModel(ChatModel):
         choice = raw["choices"][0] if raw.get("choices") else {}
         msg = choice.get("message") or {}
         usage = raw.get("usage") or {}
+        details = usage.get("prompt_tokens_details") or {}   # OpenRouter: cached_tokens, cache_write_tokens
         return ModelResponse(
             text=msg.get("content") or "",
             reasoning=msg.get("reasoning_content") or msg.get("reasoning") or "",   # vLLM / OpenRouter
             stop_reason=choice.get("finish_reason") or "",
             model=raw.get("model") or self.model,
             usage=usage,
-            input_tokens=usage.get("prompt_tokens") or 0,
+            input_tokens=usage.get("prompt_tokens") or 0,              # includes the cached parts
+            cache_write_tokens=details.get("cache_write_tokens") or 0,
+            cache_read_tokens=details.get("cached_tokens") or 0,
             output_tokens=usage.get("completion_tokens") or 0,
             reasoning_tokens=(usage.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0,
             seconds=round(time.time() - start, 1),
