@@ -1,0 +1,805 @@
+{
+ "scope": "parking (parking, stopping and standing a vehicle, and where each is not allowed) only",
+ "region": "Ontario, Canada",
+ "vocabulary": [
+  {
+   "term": "DRIVER",
+   "definition": "A person who drives or is in actual physical control of a vehicle."
+  },
+  {
+   "term": "HIGHWAY",
+   "definition": "A common and public highway, street, avenue, parkway, driveway, square, place, bridge, viaduct or trestle any part of which is intended for or used by the general public for the passage of vehicles, including the area between its lateral property lines."
+  },
+  {
+   "term": "ROADWAY",
+   "definition": "The part of a HIGHWAY that is improved, designed or ordinarily used for vehicular traffic, excluding the shoulder."
+  },
+  {
+   "term": "PARK",
+   "definition": "When prohibited, to leave a vehicle standing, whether occupied or not, except while temporarily stopped and actually loading or unloading merchandise or passengers."
+  },
+  {
+   "term": "STAND",
+   "definition": "When prohibited, to halt a vehicle, whether occupied or not, except for the purpose of and while actually receiving or discharging passengers."
+  },
+  {
+   "term": "STOP",
+   "definition": "When prohibited, to halt a vehicle even momentarily, whether occupied or not, except when necessary to avoid conflict with other traffic or to comply with the directions of a constable or other police officer or of a traffic control sign or signal."
+  },
+  {
+   "term": "INTERSECTION",
+   "definition": "The area within the prolongation or connection of the lateral curb lines, or the lateral boundaries of the roadways if there are no curbs, of two or more highways that join at an angle."
+  },
+  {
+   "term": "FREEWAY",
+   "definition": "A controlled-access divided highway with grade-separated interchanges used to enter and leave it."
+  },
+  {
+   "term": "ACCESSIBLE PARKING PERMIT",
+   "definition": "A permit issued or recognized under Ontario's accessible parking rules for use by or for an eligible person with a disability."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PARK-SIGN-01",
+   "topic": "PARK",
+   "group": "SIGN",
+   "number": "01",
+   "title": "No parking",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a posted no-parking restriction applies at the vehicle's location",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN a posted no-parking restriction applies at the vehicle's location, the DRIVER MUST NOT PARK.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Read the arrows, days, hours and exceptions shown on the sign; actual temporary loading or unloading is excluded by the definition of PARK."
+  },
+  {
+   "id": "PARK-SIGN-02",
+   "topic": "PARK",
+   "group": "SIGN",
+   "number": "02",
+   "title": "No standing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a posted no-standing restriction applies at the vehicle's location",
+   "action": "STAND",
+   "unless": "",
+   "statement": "WHEN a posted no-standing restriction applies at the vehicle's location, the DRIVER MUST NOT STAND.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Actually receiving or discharging passengers is excluded by the definition of STAND; loading or unloading merchandise is not."
+  },
+  {
+   "id": "PARK-SIGN-03",
+   "topic": "PARK",
+   "group": "SIGN",
+   "number": "03",
+   "title": "No stopping",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a posted no-stopping restriction applies at the vehicle's location",
+   "action": "STOP",
+   "unless": "",
+   "statement": "WHEN a posted no-stopping restriction applies at the vehicle's location, the DRIVER MUST NOT STOP.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Picking up or dropping off passengers or goods is not an exception."
+  },
+  {
+   "id": "PARK-SIGN-04",
+   "topic": "PARK",
+   "group": "SIGN",
+   "number": "04",
+   "title": "Parking subject to posted conditions",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "an applicable parking control sets days or hours of use, a maximum stay, payment, or a permit condition",
+   "action": "PARK contrary to the applicable condition",
+   "unless": "",
+   "statement": "WHEN an applicable parking control sets days or hours of use, a maximum stay, payment, or a permit condition, the DRIVER MUST NOT PARK contrary to the applicable condition.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "A sign permitting parking does not cancel independent restrictions."
+  },
+  {
+   "id": "PARK-SIGN-05",
+   "topic": "PARK",
+   "group": "SIGN",
+   "number": "05",
+   "title": "Reserved zone",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a posted control reserves parking, standing or stopping in a zone for specified vehicles or uses",
+   "action": "use the zone for the restricted activity",
+   "unless": "the vehicle or its use qualifies under the posted control",
+   "statement": "WHEN a posted control reserves parking, standing or stopping in a zone for specified vehicles or uses, the DRIVER MUST NOT use the zone for the restricted activity, UNLESS the vehicle or its use qualifies under the posted control.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Examples include bus stops, taxi stands, school bus loading zones and loading zones; the posted control determines which activity is restricted."
+  },
+  {
+   "id": "PARK-SIGN-06",
+   "topic": "PARK",
+   "group": "SIGN",
+   "number": "06",
+   "title": "Designated fire route",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "an applicable fire-route control prohibits parking at the vehicle's location",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN an applicable fire-route control prohibits parking at the vehicle's location, the DRIVER MUST NOT PARK.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Apply any stricter no-stopping control as posted; do not infer a province-wide curb-colour code."
+  },
+  {
+   "id": "PARK-SIGN-07",
+   "topic": "PARK",
+   "group": "SIGN",
+   "number": "07",
+   "title": "Unposted parking bylaws",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "an applicable municipal bylaw prohibits parking, standing or stopping at the location and time in question",
+   "action": "carry out the prohibited activity",
+   "unless": "an exception under the bylaw applies",
+   "statement": "WHEN an applicable municipal bylaw prohibits parking, standing or stopping at the location and time in question, the DRIVER MUST NOT carry out the prohibited activity, UNLESS an exception under the bylaw applies.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Not all municipal parking rules are posted. Overnight, winter, snow-route, curb-marking and other local rules must not be assigned a single Ontario-wide meaning or limit."
+  },
+  {
+   "id": "PARK-LOC-01",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "01",
+   "title": "Park off the travelled roadway",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "parking at the roadside",
+   "action": "PARK on the travelled part of the road",
+   "unless": "",
+   "statement": "WHEN parking at the roadside, the DRIVER MUST NOT PARK on the travelled part of the road.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "This is the handbook's general roadside instruction, not a ban on using lawful on-street parking spaces."
+  },
+  {
+   "id": "PARK-LOC-02",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "02",
+   "title": "Use the shoulder for a necessary roadside stop",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "needing to pull over on a road where an available shoulder may be used",
+   "action": "drive off the ROADWAY onto the shoulder",
+   "unless": "",
+   "statement": "WHEN needing to pull over on a road where an available shoulder may be used, the DRIVER MUST drive off the ROADWAY onto the shoulder.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "available shoulder",
+     "explanation": "no minimum usable width or surface condition is specified"
+    }
+   ],
+   "note": "This concerns pulling over, not stopping in a lane as required by traffic."
+  },
+  {
+   "id": "PARK-LOC-03",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "03",
+   "title": "Roadside visibility on curves and hills",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the proposed roadside parking location is on a curve OR the proposed roadside parking location is on a hill OR there is not a clear view for at least 125 metres in both directions",
+   "action": "PARK at that location",
+   "unless": "",
+   "statement": "WHEN the proposed roadside parking location is on a curve OR the proposed roadside parking location is on a hill OR there is not a clear view for at least 125 metres in both directions, the DRIVER MUST NOT PARK at that location.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "on a curve",
+     "explanation": "no minimum curvature is specified"
+    },
+    {
+     "term": "on a hill",
+     "explanation": "no minimum grade is specified"
+    },
+    {
+     "term": "clear view",
+     "explanation": "no allowable degree of visual obstruction is specified"
+    }
+   ],
+   "note": "The handbook's roadside warning is distinct from its instructions for securing a vehicle where parking on a grade is permitted."
+  },
+  {
+   "id": "PARK-LOC-04",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "04",
+   "title": "Do not block access",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "parking would block an already parked vehicle OR parking would block a sidewalk, crosswalk, pedestrian crossing or road entrance",
+   "action": "PARK at that location",
+   "unless": "",
+   "statement": "WHEN parking would block an already parked vehicle OR parking would block a sidewalk, crosswalk, pedestrian crossing or road entrance, the DRIVER MUST NOT PARK at that location.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "block",
+     "explanation": "no minimum remaining clearance is specified"
+    }
+   ],
+   "note": "A road entrance includes a driveway; local bylaws may prescribe specific clearances."
+  },
+  {
+   "id": "PARK-LOC-05",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "05",
+   "title": "Fire hydrant clearance",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the proposed parking location is within 3 metres of a fire hydrant",
+   "action": "PARK at that location",
+   "unless": "",
+   "statement": "WHEN the proposed parking location is within 3 metres of a fire hydrant, the DRIVER MUST NOT PARK at that location.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The distance is stated in the Ontario driver's handbook; municipal bylaws can enforce hydrant clearance."
+  },
+  {
+   "id": "PARK-LOC-06",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "06",
+   "title": "Bridge clearance",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the proposed parking location is on a bridge OR the proposed parking location is within 100 metres of a bridge",
+   "action": "PARK at that location",
+   "unless": "",
+   "statement": "WHEN the proposed parking location is on a bridge OR the proposed parking location is within 100 metres of a bridge, the DRIVER MUST NOT PARK at that location.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "This is the handbook's roadside parking instruction."
+  },
+  {
+   "id": "PARK-LOC-07",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "07",
+   "title": "Entrances to open hotels, theatres and public halls",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the proposed parking location is within 6 metres of a public entrance to a hotel, theatre or public hall AND that establishment is open to the public",
+   "action": "PARK at that location",
+   "unless": "",
+   "statement": "WHEN the proposed parking location is within 6 metres of a public entrance to a hotel, theatre or public hall AND that establishment is open to the public, the DRIVER MUST NOT PARK at that location.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "This is the handbook's distance; local controls may impose additional restrictions."
+  },
+  {
+   "id": "PARK-LOC-08",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "08",
+   "title": "Clearance at an intersection without traffic lights",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the proposed parking location is within 9 metres of an INTERSECTION AND the INTERSECTION is not controlled by traffic lights",
+   "action": "PARK at that location",
+   "unless": "",
+   "statement": "WHEN the proposed parking location is within 9 metres of an INTERSECTION AND the INTERSECTION is not controlled by traffic lights, the DRIVER MUST NOT PARK at that location.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "This is the handbook's distance; apply any additional local restriction."
+  },
+  {
+   "id": "PARK-LOC-09",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "09",
+   "title": "Clearance at a signalized intersection",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the proposed parking location is within 15 metres of an INTERSECTION AND the INTERSECTION is controlled by traffic lights",
+   "action": "PARK at that location",
+   "unless": "",
+   "statement": "WHEN the proposed parking location is within 15 metres of an INTERSECTION AND the INTERSECTION is controlled by traffic lights, the DRIVER MUST NOT PARK at that location.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "This is the handbook's distance; apply any additional local restriction."
+  },
+  {
+   "id": "PARK-LOC-10",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "10",
+   "title": "Railway crossing clearance",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the proposed parking location is within 15 metres of the nearest rail at a level railway crossing",
+   "action": "PARK at that location",
+   "unless": "",
+   "statement": "WHEN the proposed parking location is within 15 metres of the nearest rail at a level railway crossing, the DRIVER MUST NOT PARK at that location.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "This is a parking clearance, not the distance for a stop required by railway crossing controls."
+  },
+  {
+   "id": "PARK-LOC-11",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "11",
+   "title": "Snow and ice clearing",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "parking at the location would interfere with snow removal or with clearing ice from the road",
+   "action": "PARK at that location",
+   "unless": "",
+   "statement": "WHEN parking at the location would interfere with snow removal or with clearing ice from the road, the DRIVER MUST NOT PARK at that location.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "interfere with snow removal or with clearing ice from the road",
+     "explanation": "no amount of interference or clearance is specified"
+    }
+   ],
+   "note": "Municipal winter parking restrictions can apply even when no plow is visible."
+  },
+  {
+   "id": "PARK-LOC-12",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "12",
+   "title": "Freeway roadside stops",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "driving on a FREEWAY",
+   "action": "make a voluntary roadside stop",
+   "unless": "an emergency makes stopping necessary",
+   "statement": "WHEN driving on a FREEWAY, the DRIVER MUST NOT make a voluntary roadside stop, UNLESS an emergency makes stopping necessary.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "an emergency makes stopping necessary",
+     "explanation": "depends on the condition of the vehicle or its occupants and whether travel can continue"
+    }
+   ],
+   "note": "This rule does not prohibit using a designated parking or service area or stopping when traffic or a lawful direction requires it."
+  },
+  {
+   "id": "PARK-LOC-13",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "13",
+   "title": "Pull clear in a freeway emergency",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "an emergency requires pulling over on a FREEWAY",
+   "action": "move the vehicle as far off the ROADWAY as possible",
+   "unless": "",
+   "statement": "WHEN an emergency requires pulling over on a FREEWAY, the DRIVER MUST move the vehicle as far off the ROADWAY as possible.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "as far off the ROADWAY as possible",
+     "explanation": "depends on available space and whether the vehicle can still move"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PARK-LOC-14",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "14",
+   "title": "Warn traffic of a roadside breakdown",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "the vehicle has broken down on or beside the road AND its hazard warning lights are operable",
+   "action": "turn on the hazard warning lights",
+   "unless": "",
+   "statement": "WHEN the vehicle has broken down on or beside the road AND its hazard warning lights are operable, the DRIVER MUST turn on the hazard warning lights.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-RES-01",
+   "topic": "PARK",
+   "group": "RES",
+   "number": "01",
+   "title": "Designated accessible parking space",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a parking space is designated for accessible parking by an applicable sign",
+   "action": "PARK in the space",
+   "unless": "the vehicle is being used by or to transport a person entitled to use an ACCESSIBLE PARKING PERMIT AND a valid ACCESSIBLE PARKING PERMIT for that use is displayed as required",
+   "statement": "WHEN a parking space is designated for accessible parking by an applicable sign, the DRIVER MUST NOT PARK in the space, UNLESS the vehicle is being used by or to transport a person entitled to use an ACCESSIBLE PARKING PERMIT AND a valid ACCESSIBLE PARKING PERMIT for that use is displayed as required.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Individual permits are for the permit holder's use as driver or passenger; separate permit provisions apply to eligible organizations that transport people with disabilities."
+  },
+  {
+   "id": "PARK-RES-02",
+   "topic": "PARK",
+   "group": "RES",
+   "number": "02",
+   "title": "Display an accessible parking permit",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "using an ACCESSIBLE PARKING PERMIT to park in a vehicle with a dashboard or sun visor",
+   "action": "display the permit on the dashboard or sun visor so its permit number and expiry date are clearly visible from outside the vehicle",
+   "unless": "",
+   "statement": "WHEN using an ACCESSIBLE PARKING PERMIT to park in a vehicle with a dashboard or sun visor, the DRIVER MUST display the permit on the dashboard or sun visor so its permit number and expiry date are clearly visible from outside the vehicle.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "clearly visible",
+     "explanation": "no viewing distance or angle is specified"
+    }
+   ],
+   "note": "Do not assume an accessible parking permit gives a province-wide exemption from meters, time limits or no-stopping controls."
+  },
+  {
+   "id": "PARK-RES-03",
+   "topic": "PARK",
+   "group": "RES",
+   "number": "03",
+   "title": "Electric vehicle charging space",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a parking space with charging equipment is designated by the prescribed sign for electric vehicle charging",
+   "action": "PARK in the space",
+   "unless": "the vehicle is an electric vehicle AND it is connected to the charging equipment",
+   "statement": "WHEN a parking space with charging equipment is designated by the prescribed sign for electric vehicle charging, the DRIVER MUST NOT PARK in the space, UNLESS the vehicle is an electric vehicle AND it is connected to the charging equipment.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Having an electric vehicle does not by itself authorize parking in a designated charging space."
+  },
+  {
+   "id": "PARK-POS-01",
+   "topic": "PARK",
+   "group": "POS",
+   "number": "01",
+   "title": "Right-side roadside parking",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "parking along a two-way street where roadside parking is permitted",
+   "action": "park on the right side in the direction of travel",
+   "unless": "",
+   "statement": "WHEN parking along a two-way street where roadside parking is permitted, the DRIVER MUST park on the right side in the direction of travel.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-POS-02",
+   "topic": "PARK",
+   "group": "POS",
+   "number": "02",
+   "title": "Either side of a one-way street",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "parking along a one-way street",
+   "action": "park on either side where parking on that side is permitted",
+   "unless": "",
+   "statement": "WHEN parking along a one-way street, the DRIVER MAY park on either side where parking on that side is permitted.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-POS-03",
+   "topic": "PARK",
+   "group": "POS",
+   "number": "03",
+   "title": "Signal before parallel parking",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "preparing to parallel park",
+   "action": "signal the intention to park",
+   "unless": "",
+   "statement": "WHEN preparing to parallel park, the DRIVER MUST signal the intention to park.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-POS-04",
+   "topic": "PARK",
+   "group": "POS",
+   "number": "04",
+   "title": "Check and back slowly into a parallel space",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "backing into a parallel parking space",
+   "action": "check that the way behind is clear before backing, watch for other road users and back slowly",
+   "unless": "",
+   "statement": "WHEN backing into a parallel parking space, the DRIVER MUST check that the way behind is clear before backing, watch for other road users and back slowly.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the way behind is clear",
+     "explanation": "no minimum gap or sight distance is specified"
+    },
+    {
+     "term": "slowly",
+     "explanation": "no speed is specified"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PARK-POS-05",
+   "topic": "PARK",
+   "group": "POS",
+   "number": "05",
+   "title": "Finish parallel and close to the curb",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "finishing a parallel park at a curb",
+   "action": "centre the vehicle in the space with the vehicle parallel to the curb and its curbside wheels within 30 centimetres of the curb",
+   "unless": "",
+   "statement": "WHEN finishing a parallel park at a curb, the DRIVER MUST centre the vehicle in the space with the vehicle parallel to the curb and its curbside wheels within 30 centimetres of the curb.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "centre the vehicle in the space",
+     "explanation": "no tolerance for unequal end gaps is specified"
+    }
+   ],
+   "note": "This is the handbook's parallel-parking instruction; hill-parking steering positions apply when securing the parked vehicle."
+  },
+  {
+   "id": "PARK-HILL-01",
+   "topic": "PARK",
+   "group": "HILL",
+   "number": "01",
+   "title": "Downhill wheel position",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "parking facing downhill",
+   "action": "turn the front wheels toward the curb or toward the right shoulder if there is no curb",
+   "unless": "",
+   "statement": "WHEN parking facing downhill, the DRIVER MUST turn the front wheels toward the curb or toward the right shoulder if there is no curb.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-HILL-02",
+   "topic": "PARK",
+   "group": "HILL",
+   "number": "02",
+   "title": "Uphill wheel position with a curb",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "parking facing uphill beside a curb",
+   "action": "turn the front wheels away from the curb",
+   "unless": "",
+   "statement": "WHEN parking facing uphill beside a curb, the DRIVER MUST turn the front wheels away from the curb.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-HILL-03",
+   "topic": "PARK",
+   "group": "HILL",
+   "number": "03",
+   "title": "Uphill wheel position without a curb",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "parking facing uphill at the right edge of a road without a curb",
+   "action": "turn the front wheels to the right",
+   "unless": "",
+   "statement": "WHEN parking facing uphill at the right edge of a road without a curb, the DRIVER MUST turn the front wheels to the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-SEC-01",
+   "topic": "PARK",
+   "group": "SEC",
+   "number": "01",
+   "title": "Secure the parked vehicle",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "securing a vehicle after parking",
+   "action": "set the parking brake and put an automatic transmission in park or a manual transmission in first gear or reverse",
+   "unless": "",
+   "statement": "WHEN securing a vehicle after parking, the DRIVER MUST set the parking brake and put an automatic transmission in park or a manual transmission in first gear or reverse.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-SEC-02",
+   "topic": "PARK",
+   "group": "SEC",
+   "number": "02",
+   "title": "Immobilize an unattended motor vehicle",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "leaving the vehicle unattended on a HIGHWAY",
+   "action": "first effectively set its brake or make it immovable by another means",
+   "unless": "",
+   "statement": "WHEN leaving the vehicle unattended on a HIGHWAY, the DRIVER of a motor vehicle MUST first effectively set its brake or make it immovable by another means.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The legal outcome is immobilization; the handbook separately instructs drivers to set the parking brake."
+  },
+  {
+   "id": "PARK-SEC-03",
+   "topic": "PARK",
+   "group": "SEC",
+   "number": "03",
+   "title": "Switch off, lock and take the keys",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "leaving a parked vehicle unattended",
+   "action": "turn off the ignition, lock the doors and take the keys",
+   "unless": "",
+   "statement": "WHEN leaving a parked vehicle unattended, the DRIVER MUST turn off the ignition, lock the doors and take the keys.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "This is a handbook instruction, not a province-wide idling limit."
+  },
+  {
+   "id": "PARK-DOOR-01",
+   "topic": "PARK",
+   "group": "DOOR",
+   "number": "01",
+   "title": "Check before opening a door",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "person opening a motor vehicle door",
+   "when": "about to open the door of a motor vehicle on a HIGHWAY",
+   "action": "first take due precautions to ensure opening the door will not interfere with the movement of or endanger any other person or vehicle",
+   "unless": "",
+   "statement": "WHEN about to open the door of a motor vehicle on a HIGHWAY, the person opening a motor vehicle door MUST first take due precautions to ensure opening the door will not interfere with the movement of or endanger any other person or vehicle.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "due precautions",
+     "explanation": "the checks required depend on traffic, visibility and door position"
+    }
+   ],
+   "note": "The duty applies to passengers as well as drivers."
+  },
+  {
+   "id": "PARK-DOOR-02",
+   "topic": "PARK",
+   "group": "DOOR",
+   "number": "02",
+   "title": "Limit time a traffic-side door remains open",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "person opening a motor vehicle door",
+   "when": "a door on the side available to moving traffic is open on a motor vehicle on a HIGHWAY",
+   "action": "leave it open longer than necessary to load or unload passengers",
+   "unless": "",
+   "statement": "WHEN a door on the side available to moving traffic is open on a motor vehicle on a HIGHWAY, the person opening a motor vehicle door MUST NOT leave it open longer than necessary to load or unload passengers.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "longer than necessary",
+     "explanation": "no fixed time is specified"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PARK-DOOR-03",
+   "topic": "PARK",
+   "group": "DOOR",
+   "number": "03",
+   "title": "Open with the opposite hand",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "opening the driver's door beside traffic",
+   "action": "use the hand farther from the door and turn to look over the shoulder for approaching traffic",
+   "unless": "",
+   "statement": "WHEN opening the driver's door beside traffic, the DRIVER SHOULD use the hand farther from the door and turn to look over the shoulder for approaching traffic.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The handbook describes this as a good practice; it is not the only way to meet the legal duty to check."
+  },
+  {
+   "id": "PARK-EXIT-01",
+   "topic": "PARK",
+   "group": "EXIT",
+   "number": "01",
+   "title": "Check before moving from a parked position",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "about to move from a parked position on a HIGHWAY",
+   "action": "first see that the movement can be made safely",
+   "unless": "",
+   "statement": "WHEN about to move from a parked position on a HIGHWAY, the DRIVER MUST first see that the movement can be made safely.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safely",
+     "explanation": "no minimum gap is specified"
+    }
+   ],
+   "note": "The handbook instructs drivers to check mirrors and blind spots before pulling into traffic."
+  },
+  {
+   "id": "PARK-EXIT-02",
+   "topic": "PARK",
+   "group": "EXIT",
+   "number": "02",
+   "title": "Signal movement from a parked position",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "about to move from a parked position on a HIGHWAY AND the movement may affect the operation of another vehicle",
+   "action": "give a signal plainly visible to the driver of the other vehicle",
+   "unless": "",
+   "statement": "WHEN about to move from a parked position on a HIGHWAY AND the movement may affect the operation of another vehicle, the DRIVER MUST give a signal plainly visible to the driver of the other vehicle.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "may affect the operation of another vehicle",
+     "explanation": "no distance or speed threshold is specified"
+    },
+    {
+     "term": "plainly visible",
+     "explanation": "depends on the other driver's position and line of sight"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}
