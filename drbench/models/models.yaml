@@ -124,6 +124,44 @@ openrouter/gpt-5.6-luna:
   model: openai/gpt-5.6-luna
   params: {max_tokens: 32000}
 
+# GPT-6.2 through OpenRouter, set like the openai/gpt-6.2-* presets (same model, effort and price). Their
+# answers save to the same <save-to>/openai/gpt-6.2-*/<mode>/ folders; meta.json records the base_url.
+openrouter/gpt-6.2-sol:
+  provider: openai
+  base_url: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY
+  model: openai/gpt-6.2-sol
+  mode: reasoning-medium
+  price: [2.00, 10.00, 0.10]
+  params: {max_completion_tokens: 128000, reasoning_effort: medium}
+
+openrouter/gpt-6.2-sol-high:
+  provider: openai
+  base_url: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY
+  model: openai/gpt-6.2-sol
+  mode: reasoning-high
+  price: [2.00, 10.00, 0.10]
+  params: {max_completion_tokens: 128000, reasoning_effort: high}
+
+openrouter/gpt-6.2-astra:
+  provider: openai
+  base_url: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY
+  model: openai/gpt-6.2-astra
+  mode: reasoning-medium
+  price: [8.00, 40.00, 0.40]
+  params: {max_completion_tokens: 128000, reasoning_effort: medium}
+
+openrouter/gpt-6.2-astra-high:
+  provider: openai
+  base_url: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY
+  model: openai/gpt-6.2-astra
+  mode: reasoning-high
+  price: [8.00, 40.00, 0.40]
+  params: {max_completion_tokens: 128000, reasoning_effort: high}
+
 openrouter/claude-opus-5.5:            # Claude Opus 5.5 through OpenRouter, set like anthropic/claude-opus-5-5
   provider: openai
   base_url: https://openrouter.ai/api/v1
