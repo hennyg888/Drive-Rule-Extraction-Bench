@@ -1,0 +1,37 @@
+Format check (stage 1): gold_set\mto\parking\a0_freeform.json
+78 rules, 10 vocab terms, corpus: mto
+
+FAIL  7. Vocabulary (1)
+    - 'PARKED' is capitalized but has no vocab entry: PARK-LOC-04, PARK-PAR-01, PARK-SEC-01, PARK-OUT-01
+      Triage: rejected (script limitation). The PARK entry defines the form itself ("…; PARKED
+      describes a vehicle in that state."). The script recognises a term only as is, plural or possessive,
+      so it can't see that PARKED is covered. Rewording would lose the defined state ("a vehicle already
+      PARKED", "a PARKED position"). Follow-up (plan §A3): let check 7 accept an inflected form that the
+      term's own definition names, or allow PARKED explicitly.
+FAIL  8. Lowercase vocab terms (5)
+    - PARK-DOOR-02: 'driver' is the vocab term DRIVER in lowercase: "WHEN opening the driver's door of a parked vehicle, t…"
+      Triage: fixed. Capitalized in "when" and the statement, as in MTO a1 (PASS-BEING-02) and TX a1:
+      "opening the driver's door of a parked vehicle" -> "opening the DRIVER's door of a parked vehicle".
+    - PARK-SEC-01: 'park' is the vocab term PARK in lowercase: "…d move the gear selector into park, or shift into first or rever…"
+      Triage: fixed by rewording. Here "park" is the gear-selector position, not the vocab term, so it
+      is not capitalized. Following MTO a1 (where the check flags a look-alike, reword rather than
+      capitalize): "move the gear selector into park" -> "move the gear selector to P".
+    - PARK-RS-07: 'park' is the vocab term PARK in lowercase: "…MUST put the gear selector in park and set the parking brake."
+      Triage: fixed by rewording, as for SEC-01: "put the gear selector in park" -> "put the gear
+      selector in P".
+    - PARK-COND-01: 'park' is the vocab term PARK in lowercase: "…RIVER MUST pull off the road, park in a safe, secure place such …"
+      Triage: fixed by capitalizing: "park in a safe, secure place" -> "PARK in a safe, secure place".
+      a0 M1 lowercased this word only because PARK then meant "stop and leave", and the DRIVER stays in the
+      vehicle to nap. Since a0 dropped "and leave", the defined meaning (stopping for a purpose other than
+      loading or unloading) fits this use. The other lowercase "parked" set in a0 M1 (GEN-02 to GEN-04,
+      DOOR-01 to DOOR-03) is not flagged and stays.
+    - PARK-SNOW-02: 'park' is the vocab term PARK in lowercase: "…DRIVER of a snowmobile SHOULD park the snowmobiles in single fil…"
+      Triage: fixed by capitalizing in "action" and the statement: "park the snowmobiles" -> "PARK the
+      snowmobiles". The defined meaning fits.
+ok    1. Schema; 2. Statement matches fields; 3. Ids and numbering; 4. Force and modal; 5. Evidence; 6. Vague terms
+
+6 error(s)
+
+Fixes applied to a1_format.json (started as an exact copy of a0_freeform.json).
+Re-run on a1_format.json (78 rules, 10 vocab terms): checks 1-6 and 8 pass. Check 7 still reports PARKED, the
+rejected finding above, until the script accepts inflected forms that a term's definition names.
