@@ -1,0 +1,62 @@
+{
+ "run": "20261204-011059-local_qwen3.8-27b-mto-parking-candidate",
+ "started": "2026-12-04 01:10:59",
+ "git": "cccd83f",
+ "preset": "local/qwen3.8-27b",
+ "provider": "openai",
+ "model": "qwen/qwen3.8-27b",
+ "params": {
+  "extra_body": {
+   "min_p": 0,
+   "top_k": 20
+  },
+  "max_tokens": 100000,
+  "seed": 0,
+  "temperature": 1.0,
+  "top_p": 0.95
+ },
+ "vision": true,
+ "price_per_million": null,
+ "base_url": "http://localhost:8000/v1",
+ "serve": "CUDA_VISIBLE_DEVICES=0,1,2,3 HF_HOME=~/hf VLLM_SERVER_DEV_MODE=1 vllm serve Qwen/Qwen3.8-27B --revision 37561816e66b5b9153b1b64c10968c18c1e6f4a0 --served-model-name qwen/qwen3.8-27b --tensor-parallel-size 4 --reasoning-parser qwen3 --max-model-len 262144 --limit-mm-per-prompt '{\"image\": 300}' --gpu-memory-utilization 0.95 --max-num-seqs 1 --no-enable-prefix-caching --seed 0 --host 127.0.0.1 --port 8000",
+ "reset": [
+  "reset_encoder_cache"
+ ],
+ "mode": "thinking-xhigh",
+ "handbook": "mto",
+ "pages": "none",
+ "images": false,
+ "toc": false,
+ "per_page": false,
+ "prompt": "no-handbook-rules",
+ "prompt_sha256": "9363690b3d7ce28252b55c7f97d71b5b536e351f2e31cdd0b71c0e767e4359df",
+ "topic": "parking",
+ "region": "mto",
+ "closed_book": true,
+ "figures": false,
+ "modality": "no-handbook",
+ "calls": [
+  {
+   "pages": [],
+   "model": "qwen/qwen3.8-27b",
+   "stop_reason": "stop",
+   "input_tokens": 2687,
+   "output_tokens": 51989,
+   "reasoning_tokens": 44399,
+   "seconds": 994.2,
+   "cost_usd": null,
+   "request_id": "chatcmpl-bd2120b37a1d97bc",
+   "json": true,
+   "citations": {}
+  }
+ ],
+ "totals": {
+  "calls": 1,
+  "failed": 0,
+  "input_tokens": 2687,
+  "output_tokens": 51989,
+  "reasoning_tokens": 44399,
+  "seconds": 994.2,
+  "cost_usd": null
+ }
+}

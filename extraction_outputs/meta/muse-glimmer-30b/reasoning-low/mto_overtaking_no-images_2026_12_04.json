@@ -1,0 +1,502 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "vocabulary": [
+  {
+   "term": "PASS",
+   "definition": "Changing lanes to move past a slower vehicle.",
+   "evidence": [
+    "10.14"
+   ]
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver making a PASS.",
+   "evidence": []
+  },
+  {
+   "term": "PEDESTRIAN CROSSOVER",
+   "definition": "A designated area that allows pedestrians to safely cross roads where there are no traffic lights.",
+   "evidence": [
+    "8.36"
+   ]
+  },
+  {
+   "term": "CYCLIST",
+   "definition": "A person riding a bicycle.",
+   "evidence": []
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-GEN-01",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "01",
+   "title": "Pass only when safe",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "passing another vehicle",
+   "action": "pass unless sure the PASS can be done without danger to self or others",
+   "unless": "",
+   "statement": "WHEN passing another vehicle, the PASSER MUST NOT pass unless sure the PASS can be done without danger to self or others.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "sure the PASS can be done without danger",
+     "explanation": "no objective safety criteria given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "10.15"
+   ]
+  },
+  {
+   "id": "PASS-GEN-02",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "02",
+   "title": "No passing moving snow plows",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "a snow plow is moving",
+   "action": "pass the snow plow",
+   "unless": "",
+   "statement": "WHEN a snow plow is moving, the PASSER MUST NOT pass the snow plow.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.15"
+   ]
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Signal before passing",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing a vehicle",
+   "action": "use the left-turn signal to show intent to pass and check that the way is clear ahead and behind before moving into the passing lane",
+   "unless": "",
+   "statement": "WHEN passing a vehicle, the PASSER MUST use the left-turn signal to show intent to pass and check that the way is clear ahead and behind before moving into the passing lane.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the way is clear",
+     "explanation": "no gap or sight distance given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "10.17"
+   ]
+  },
+  {
+   "id": "PASS-PROC-02",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "02",
+   "title": "Watch for hidden cyclists and left turning vehicles when passing",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing a vehicle",
+   "action": "watch for bicycles and small vehicles hidden in front of the vehicle to be passed and for vehicles turning left in front and vehicles or pedestrians entering from another road or driveway",
+   "unless": "",
+   "statement": "WHEN passing a vehicle, the PASSER MUST watch for bicycles and small vehicles hidden in front of the vehicle to be passed and for vehicles turning left in front and vehicles or pedestrians entering from another road or driveway.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.18"
+   ]
+  },
+  {
+   "id": "PASS-PROC-03",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "03",
+   "title": "Signal and return after overtaking",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "having overtaken a vehicle",
+   "action": "signal intent to move back into the original lane and change lanes only when the entire front of the passed vehicle is visible in the inside mirror",
+   "unless": "",
+   "statement": "WHEN having overtaken a vehicle, the PASSER MUST signal intent to move back into the original lane and change lanes only when the entire front of the passed vehicle is visible in the inside mirror.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.19"
+   ]
+  },
+  {
+   "id": "PASS-PROC-04",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "04",
+   "title": "Do not race when being sped up",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "the vehicle being passed speeds up during a PASS",
+   "action": "speed up to race",
+   "unless": "",
+   "statement": "WHEN the vehicle being passed speeds up during a PASS, the PASSER MUST NOT speed up to race.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.20"
+   ]
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing within 30 m of pedestrian crossover",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 30 metres of a PEDESTRIAN CROSSOVER",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN within 30 metres of a PEDESTRIAN CROSSOVER, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.22"
+   ]
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "No passing left of centreline near bridge viaduct tunnel",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 30 metres of a bridge, viaduct or tunnel",
+   "action": "pass left of the centreline",
+   "unless": "",
+   "statement": "WHEN within 30 metres of a bridge, viaduct or tunnel, the PASSER MUST NOT pass left of the centreline.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.22"
+   ]
+  },
+  {
+   "id": "PASS-LOC-03",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "03",
+   "title": "No passing on hill crest or curve with obstructed vision",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "approaching the crest of a hill or on a curve where vision of oncoming traffic is obstructed and there is not enough clear distance ahead to pass in safety",
+   "action": "attempt to pass",
+   "unless": "",
+   "statement": "WHEN approaching the crest of a hill or on a curve where vision of oncoming traffic is obstructed and there is not enough clear distance ahead to pass in safety, the PASSER MUST NOT attempt to pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "enough clear distance ahead",
+     "explanation": "distance not quantified"
+    },
+    {
+     "term": "in safety",
+     "explanation": "subjective judgement"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "10.22"
+   ]
+  },
+  {
+   "id": "PASS-PROC-05",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "05",
+   "title": "Watch for doors when passing parked vehicles",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing parked vehicles",
+   "action": "watch carefully for people suddenly opening doors or doors opened to load and unload",
+   "unless": "",
+   "statement": "WHEN passing parked vehicles, the PASSER MUST watch carefully for people suddenly opening doors or doors opened to load and unload.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.23"
+   ]
+  },
+  {
+   "id": "PASS-PROC-06",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "06",
+   "title": "Do not pass motorcycles bicycles in same lane",
+   "force": "ADVICE",
+   "modal": "SHOULD NOT",
+   "actor": "PASSER",
+   "when": "a motorcycle, bicycle, limited-speed motorcycle or moped pulls to left or right within its lane",
+   "action": "take that as an invitation to pass in the same lane",
+   "unless": "",
+   "statement": "WHEN a motorcycle, bicycle, limited-speed motorcycle or moped pulls to left or right within its lane, the PASSER SHOULD NOT take that as an invitation to pass in the same lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.24"
+   ]
+  },
+  {
+   "id": "PASS-NIGHT-01",
+   "topic": "PASS",
+   "group": "NIGHT",
+   "number": "01",
+   "title": "Night passing headlight use",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing at night and the way is clear",
+   "action": "switch headlights to low beams as a vehicle is approached from behind, use high beams while alongside the vehicle being passed, and switch back to low beams after the entire front of the passed vehicle is visible in the rear view mirror",
+   "unless": "",
+   "statement": "WHEN passing at night and the way is clear, the PASSER MUST switch headlights to low beams as a vehicle is approached from behind, use high beams while alongside the vehicle being passed, and switch back to low beams after the entire front of the passed vehicle is visible in the rear view mirror.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.30",
+    "10.31",
+    "10.32"
+   ]
+  },
+  {
+   "id": "PASS-SHOULDER-01",
+   "topic": "PASS",
+   "group": "SHOULDER",
+   "number": "01",
+   "title": "Right shoulder passing allowed only to pass left turning vehicle",
+   "force": "PERMISSION",
+   "modal": "MAY ONLY",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "driving on the right shoulder",
+   "action": "pass a vehicle turning left",
+   "unless": "the shoulder is paved",
+   "statement": "WHEN driving on the right shoulder, the DRIVER of a motor vehicle MAY ONLY pass a vehicle turning left, UNLESS the shoulder is paved.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The rule is stated as permission with condition; passing on left shoulder is prohibited.",
+   "evidence": [
+    "10.38"
+   ]
+  },
+  {
+   "id": "PASS-SHOULDER-02",
+   "topic": "PASS",
+   "group": "SHOULDER",
+   "number": "02",
+   "title": "No passing on left shoulder",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "any time",
+   "action": "pass on the left shoulder",
+   "unless": "",
+   "statement": "WHEN any time, the DRIVER of a motor vehicle MUST NOT pass on the left shoulder.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.38"
+   ]
+  },
+  {
+   "id": "PASS-RIGHT-01",
+   "topic": "PASS",
+   "group": "RIGHT",
+   "number": "01",
+   "title": "Passing on the right permitted in specific cases",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "on multi-lane or one-way roads or when overtaking a streetcar or a left-turning vehicle",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN on multi-lane or one-way roads or when overtaking a streetcar or a left-turning vehicle, the DRIVER of a motor vehicle MAY pass on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.40"
+   ]
+  },
+  {
+   "id": "PASS-RIGHT-02",
+   "topic": "PASS",
+   "group": "RIGHT",
+   "number": "02",
+   "title": "Do not suddenly change lanes to pass on right",
+   "force": "ADVICE",
+   "modal": "SHOULD NOT",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "driving in the leftmost lane with a slower vehicle in front",
+   "action": "suddenly change lanes and pass on the right",
+   "unless": "",
+   "statement": "WHEN driving in the leftmost lane with a slower vehicle in front, the DRIVER of a motor vehicle SHOULD NOT suddenly change lanes and pass on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.41"
+   ]
+  },
+  {
+   "id": "PASS-STREETCAR-01",
+   "topic": "PASS",
+   "group": "STREETCAR",
+   "number": "01",
+   "title": "Pass streetcars on right except on one-way road",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "passing a streetcar",
+   "action": "pass on the right",
+   "unless": "driving on a one-way road",
+   "statement": "WHEN passing a streetcar, the DRIVER of a motor vehicle MUST pass on the right, UNLESS driving on a one-way road.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.44"
+   ]
+  },
+  {
+   "id": "PASS-STREETCAR-02",
+   "topic": "PASS",
+   "group": "STREETCAR",
+   "number": "02",
+   "title": "Stay back at streetcar stop",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "at a streetcar stop",
+   "action": "stay at least 2 metres behind the rear doors where passengers are getting off or on",
+   "unless": "the stop has an area set aside for streetcar passengers",
+   "statement": "WHEN at a streetcar stop, the DRIVER of a motor vehicle MUST stay at least 2 metres behind the rear doors where passengers are getting off or on, UNLESS the stop has an area set aside for streetcar passengers.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.45"
+   ]
+  },
+  {
+   "id": "PASS-CYCLIST-01",
+   "topic": "PASS",
+   "group": "CYCLIST",
+   "number": "01",
+   "title": "Minimum one metre when passing cyclist",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "passing a CYCLIST",
+   "action": "maintain a minimum distance of 1 metre between the vehicle and the CYCLIST where practical",
+   "unless": "",
+   "statement": "WHEN passing a CYCLIST, the DRIVER of a motor vehicle MUST maintain a minimum distance of 1 metre between the vehicle and the CYCLIST where practical.",
+   "penalty": "A fine and two demerit points.",
+   "vague_terms": [
+    {
+     "term": "where practical",
+     "explanation": "no criteria for impracticality"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "6.32"
+   ]
+  },
+  {
+   "id": "PASS-CYCLIST-02",
+   "topic": "PASS",
+   "group": "CYCLIST",
+   "number": "02",
+   "title": "Do not follow too closely behind cyclists",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "following a CYCLIST",
+   "action": "follow too closely behind the CYCLIST",
+   "unless": "",
+   "statement": "WHEN following a CYCLIST, the DRIVER of a motor vehicle MUST NOT follow too closely behind the CYCLIST.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "too closely",
+     "explanation": "no distance specified"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "6.33"
+   ]
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Move right to let faster traffic pass",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "faster traffic wants to pass",
+   "action": "move to the right and let it pass in safety",
+   "unless": "",
+   "statement": "WHEN faster traffic wants to pass, the DRIVER of a motor vehicle MUST move to the right and let it pass in safety.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.25"
+   ]
+  },
+  {
+   "id": "PASS-BEING-02",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "02",
+   "title": "Be prepared to slow when being passed on undivided road",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "being passed on an undivided road where the passing driver has pulled into the opposite lane",
+   "action": "pay attention to oncoming traffic, move closer to the right side of the lane and be prepared to slow down to let the passing driver get in front more quickly",
+   "unless": "",
+   "statement": "WHEN being passed on an undivided road where the passing driver has pulled into the opposite lane, the DRIVER of a motor vehicle SHOULD pay attention to oncoming traffic, move closer to the right side of the lane and be prepared to slow down to let the passing driver get in front more quickly.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.25"
+   ]
+  }
+ ]
+}

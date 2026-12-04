@@ -1,0 +1,161 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "region": "Ontario, Canada",
+ "vocabulary": [
+  {
+   "term": "PASS",
+   "definition": "Changing lanes to move past a slower vehicle, then returning to the original lane."
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver making a PASS."
+  },
+  {
+   "term": "PEDESTRIAN CROSSING",
+   "definition": "A designated area for pedestrians to cross the road, marked by white stripes or signage."
+  },
+  {
+   "term": "HILL OR CURVE",
+   "definition": "An upward slope or change in road alignment that reduces forward visibility."
+  },
+  {
+   "term": "STOPPED BUS",
+   "definition": "A bus that has stopped and displays flashing red lights indicating passengers are boarding or alighting."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing within 30 metres of a pedestrian crossing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 30 metres of a PEDESTRIAN CROSSING",
+   "action": "pass any vehicle",
+   "unless": "",
+   "statement": "WHEN within 30 metres of a PEDESTRIAN CROSSING, the PASSER MUST NOT pass any vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "No passing on hills or curves with restricted visibility",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "approaching a HILL OR CURVE where forward visibility is restricted",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN approaching a HILL OR CURVE where forward visibility is restricted, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-01",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "01",
+   "title": "Passing allowed when there is a broken line",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "there is a BROKEN LINE at the left of the PASSER's lane AND the way is clear AND enough broken line remains ahead to complete the PASS",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN there is a BROKEN LINE at the left of the PASSER's lane AND the way is clear AND enough broken line remains ahead to complete the PASS, the PASSER MAY pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the way is clear",
+     "explanation": "no gap or sight distance given"
+    },
+    {
+     "term": "enough broken line remains ahead",
+     "explanation": "length not given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-02",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "02",
+   "title": "Passing not allowed when there is a solid line",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "there is a SOLID LINE at the left of the PASSER's lane",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN there is a SOLID LINE at the left of the PASSER's lane, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-01",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "01",
+   "title": "Minimum distance when passing a cyclist",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "passing a CYCLIST",
+   "action": "keep at least 1 metre between the vehicle and the CYCLIST, where practical",
+   "unless": "",
+   "statement": "WHEN passing a CYCLIST, the DRIVER of a motor vehicle MUST keep at least 1 metre between the vehicle and the CYCLIST, where practical.",
+   "penalty": "A fine of $110 and two demerit points.",
+   "vague_terms": [
+    {
+     "term": "where practical",
+     "explanation": "does not specify when 1 metre is impractical"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-02",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "02",
+   "title": "Must not pass a stopped bus with flashing lights",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "passing a STOPPED BUS displaying flashing red lights",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN passing a STOPPED BUS displaying flashing red lights, the PASSER MUST NOT pass.",
+   "penalty": "A fine of $110 and two demerit points.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Must not impede a vehicle attempting to overtake",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVERS",
+   "when": "another vehicle is attempting to pass from the opposite direction",
+   "action": "impede passage",
+   "unless": "",
+   "statement": "WHEN another vehicle is attempting to pass from the opposite direction, DRIVERS MUST NOT impede the passage.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  }
+ ]
+}

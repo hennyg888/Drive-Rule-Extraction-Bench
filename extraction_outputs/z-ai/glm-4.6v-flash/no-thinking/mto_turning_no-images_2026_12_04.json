@@ -1,0 +1,406 @@
+{
+ "scope": "turning (right turns, left turns and U-turns, at intersections and elsewhere)",
+ "vocabulary": [
+  {
+   "term": "INTERSECTION",
+   "definition": "A junction where two or more roads meet, controlled by traffic lights, stop signs, yield signs, or uncontrolled.",
+   "evidence": []
+  },
+  {
+   "term": "RIGHT TURN",
+   "definition": "A maneuver where the vehicle moves from its current direction to the right side of the road.",
+   "evidence": []
+  },
+  {
+   "term": "LEFT TURN",
+   "definition": "A maneuver where the vehicle moves from its current direction to the left side of the road.",
+   "evidence": []
+  },
+  {
+   "term": "U-TURN",
+   "definition": "A maneuver where the vehicle makes a 180-degree turn to travel in the opposite direction.",
+   "evidence": []
+  },
+  {
+   "term": "RIGHT TURN ON RED LIGHT",
+   "definition": "Making a right turn after coming to a complete stop when the traffic light is red, unless prohibited.",
+   "evidence": []
+  },
+  {
+   "term": "LEFT TURN ON RED LIGHT",
+   "definition": "Making a left turn from a one-way road to another one-way road after coming to a complete stop when the traffic light is red, unless prohibited.",
+   "evidence": []
+  },
+  {
+   "term": "ROUNDABOUT",
+   "definition": "A circular intersection where traffic flows clockwise, requiring specific entry and exit rules.",
+   "evidence": []
+  }
+ ],
+ "rules": [
+  {
+   "id": "TURN-RIGHT-01",
+   "topic": "turning",
+   "group": "GENERAL",
+   "number": "01",
+   "title": "Right turn procedure",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a right turn",
+   "action": "begin and end the turn close to the right side of the road, signal well before, move into the right-hand lane when clear, look ahead, left, right, left again, check right rear blind spot, let cyclists/mopeds go through intersection before turning, complete turn into right-hand lane of entering road.",
+   "unless": "",
+   "statement": "WHEN making a right turn, the DRIVER MUST begin and end the turn close to the right side of the road, signal well before the turn, move into the right-hand lane when the way is clear, look ahead, left, right and left again before starting to turn, check the right rear blind spot, let cyclists, limited-speed motorcycles, or moped riders go through the intersection before turning, and complete the turn into the right-hand lane of the road being entered.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "close to the right side of the road",
+     "explanation": "no specific distance given"
+    },
+    {
+     "term": "when the way is clear",
+     "explanation": "no gap or sight distance given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.9"
+   ]
+  },
+  {
+   "id": "TURN-RIGHT-02",
+   "topic": "turning",
+   "group": "GENERAL",
+   "number": "02",
+   "title": "Right turn on a red light",
+   "force": "INSTRUCTION",
+   "modal": "MAY ONLY",
+   "actor": "DRIVER",
+   "when": "facing a red light, first come to a complete stop, wait until the way is clear",
+   "action": "make a right turn",
+   "unless": "a sign prohibits right turn on red light",
+   "statement": "WHEN facing a red light, the DRIVER MAY ONLY make a right turn after first coming to a complete stop and waiting until the way is clear, UNLESS a sign tells you not to.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "wait until the way is clear",
+     "explanation": "no gap or sight distance given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.12"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-01",
+   "topic": "turning",
+   "group": "GENERAL",
+   "number": "03",
+   "title": "Left turn procedure",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a left turn",
+   "action": "begin and end in the far left lane, signal well before, look ahead, behind, left, right, left again, check blind spots, make turn when way is clear, do not turn left until can complete turn, wait for oncoming traffic/pedestrians, do not pull up beside left-turning vehicle to turn simultaneously, wait for smaller vehicle to move right before passing.",
+   "unless": "",
+   "statement": "WHEN making a left turn, the DRIVER MUST begin and end the turn in the far left lane in the direction of travel, signal well before the turn, look ahead, behind, left, right and left again, check blind spots, make the turn when the way is clear, not turn the steering wheel left until can complete the turn, wait for oncoming traffic and pedestrians to clear, and not pull up beside a left-turning vehicle to make the turn at the same time.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "far left lane",
+     "explanation": "no specific lane marking detail given"
+    },
+    {
+     "term": "when the way is clear",
+     "explanation": "no gap or sight distance given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.15"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-02",
+   "topic": "turning",
+   "group": "GENERAL",
+   "number": "04",
+   "title": "Left turn on a red light",
+   "force": "INSTRUCTION",
+   "modal": "MAY ONLY",
+   "actor": "DRIVER",
+   "when": "moving from a one-way road to another one-way road, first come to a complete stop, wait until the way is clear",
+   "action": "make a left turn",
+   "unless": "a sign prohibits left turn on red light",
+   "statement": "WHEN moving from a one-way road to another one-way road, the DRIVER MAY ONLY make a left turn on a red light after first coming to a complete stop and waiting until the way is clear, UNLESS a sign tells you not to.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "wait until the way is clear",
+     "explanation": "no gap or sight distance given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.38"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-03",
+   "topic": "turning",
+   "group": "GENERAL",
+   "number": "05",
+   "title": "Left turn lanes usage",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "at an intersection with left-turn lanes marked on pavement",
+   "action": "make the turn from the marked lane, keep this lane position as you turn onto the other road",
+   "unless": "",
+   "statement": "WHEN at an intersection with left-turn lanes marked on the pavement, the DRIVER MUST make the turn from the marked lane and keep this lane position as you turn onto the other road.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "9.30"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-04",
+   "topic": "turning",
+   "group": "GENERAL",
+   "number": "06",
+   "title": "Two-way left-turn lane usage",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "using a two-way left-turn lane",
+   "action": "signal and move into the centre lane shortly before turn, slow down, move forward to spot opposite road/driveway, make turn when way is clear, do not use for passing, vehicles from opposite direction also use this lane.",
+   "unless": "",
+   "statement": "WHEN using a two-way left-turn lane, the DRIVER MUST signal and move into the centre lane shortly before the turn, slow down, move forward to a spot opposite the road or driveway where you want to turn, make the turn when the way is clear, and not use this lane for passing.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "spot opposite the road or driveway",
+     "explanation": "no specific positioning detail given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.33"
+   ]
+  },
+  {
+   "id": "TURN-ROUNDABOUT-01",
+   "topic": "turning",
+   "group": "ROUNDABOUT",
+   "number": "07",
+   "title": "Approach and enter a roundabout",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "approaching or entering a roundabout",
+   "action": "choose lane based on exit (left lane for left/right/straight, right lane for right/straight), slow down, watch for pedestrians at yield line, do visual checks, look left for traffic in roundabout, adjust speed/stop at yield sign if needed, enter when safe gap exists, travel counter-clockwise, do not stop except to avoid collision, do not change lanes, if missing exit continue around.",
+   "unless": "",
+   "statement": "WHEN approaching or entering a roundabout, the DRIVER MUST choose the lane based on the exit (left lane for left or straight, right lane for right or straight), slow down, watch for pedestrians at the yield line, do visual checks of all vehicles in the roundabout, look left for traffic in the roundabout, adjust speed or stop at the yield sign if necessary, enter when there is a safe gap in the traffic flow, travel counter-clockwise, keep moving except to avoid a collision, not change lanes while in the roundabout, and if missing an exit continue around until reaching it again.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safe gap",
+     "explanation": "no specific gap duration or distance given"
+    },
+    {
+     "term": "counter-clockwise",
+     "explanation": "direction is clear but 'always' implies strict adherence"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.43"
+   ]
+  },
+  {
+   "id": "TURN-ROUNDABOUT-02",
+   "topic": "turning",
+   "group": "ROUNDABOUT",
+   "number": "08",
+   "title": "Exit a roundabout",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "exiting a roundabout",
+   "action": "signal intent to exit, watch for pedestrians, stay to left if entered from left lane, stay to right if entered from right lane, maintain position relative to other vehicles, signal intent to exit once passed the exit before desired, watch out for vehicles continuing on left lane if exiting from left lane.",
+   "unless": "",
+   "statement": "WHEN exiting a roundabout, the DRIVER MUST signal intent to exit and watch for pedestrians, stay to the left if entered from the left lane or to the right if entered from the right lane, maintain position relative to other vehicles, signal intent to exit once passed the exit before the desired one, and watch out for vehicles continuing to circulate on the left if exiting from the left lane.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "once passed the exit before the desired one",
+     "explanation": "no specific distance or number of exits given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.54"
+   ]
+  },
+  {
+   "id": "TURN-ROUNDABOUT-03",
+   "topic": "turning",
+   "group": "ROUNDABOUT",
+   "number": "09",
+   "title": "Consider large vehicles in roundabouts",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "allowing extra room for large vehicles in a roundabout",
+   "action": "give extra room alongside large vehicles (trucks/buses), allow them to swing wide on approach or within roundabout, give them plenty of room.",
+   "unless": "",
+   "statement": "WHEN allowing extra room for large vehicles in a roundabout, the DRIVER SHOULD give extra room alongside large vehicles and allow them to swing wide on the approach or within the roundabout.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "extra room",
+     "explanation": "no specific distance given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.62"
+   ]
+  },
+  {
+   "id": "TURN-ROUNDABOUT-04",
+   "topic": "turning",
+   "group": "ROUNDABOUT",
+   "number": "10",
+   "title": "Pull over for emergency vehicles in roundabouts",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "in a roundabout when an emergency vehicle approaches",
+   "action": "exit at intended exit, proceed beyond traffic island before pulling over, if not yet entered, pull over to right if possible and wait until emergency vehicle has passed.",
+   "unless": "",
+   "statement": "WHEN in a roundabout when an emergency vehicle approaches, the DRIVER MUST exit at the intended exit and proceed beyond the traffic island before pulling over, or if not yet entered, pull over to the right if possible and wait until the emergency vehicle has passed.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "9.64"
+   ]
+  },
+  {
+   "id": "TURN-ROUNDABOUT-05",
+   "topic": "turning",
+   "group": "ROUNDABOUT",
+   "number": "11",
+   "title": "Driving a large vehicle in a roundabout",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "driving a large vehicle in a roundabout",
+   "action": "give large vehicles plenty of room to manoeuvre, may need to use full width of roadway including apron if provided, give them room to occupy both lanes before entering.",
+   "unless": "",
+   "statement": "WHEN driving a large vehicle in a roundabout, the DRIVER SHOULD give large vehicles plenty of room to manoeuvre and may need to use the full width of the roadway including the apron if provided.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "plenty of room",
+     "explanation": "no specific distance given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.66"
+   ]
+  },
+  {
+   "id": "BACKUP-01",
+   "topic": "turning",
+   "group": "BACKING",
+   "number": "12",
+   "title": "Backing up procedure",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "backing up (reversing) the vehicle",
+   "action": "check that the way is clear behind, hold steering wheel firmly, put gear in reverse, turn sideways in seat to look over shoulder in direction of movement, if reversing straight back/right, turn body/head to right and look over right shoulder, if reversing left, turn body/head to left and look over left shoulder, always check opposite shoulder, if turning as you reverse, check that front end does not hit anything, do not wear seatbelt while backing up if needed to see, but buckle up again before moving forward, illegal to drive in reverse on divided road >80 km/h except to help someone in trouble.",
+   "unless": "",
+   "statement": "WHEN backing up (reversing) the vehicle, the DRIVER MUST check that the way is clear behind, hold the steering wheel firmly, put the gear selector in reverse, turn sideways in the seat to look over the shoulder in the direction of movement, if reversing straight back or to the right, turn the body and head to the right and look back over the right shoulder, if reversing to the left, turn the body and head to the left and look over the left shoulder, always check the opposite shoulder, if turning as you reverse, check that the front end of the vehicle does not hit anything, not wear a seatbelt while backing up if needed to see properly but buckle up again before moving forward, and not drive in reverse on a divided road with a speed limit of more than 80 km/h except to help someone in trouble.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "clear",
+     "explanation": "no specific distance or visibility requirement given"
+    },
+    {
+     "term": "more than 80 km/h",
+     "explanation": "exact threshold is given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.70"
+   ]
+  },
+  {
+   "id": "U-TURN-01",
+   "topic": "turning",
+   "group": "U-TURN",
+   "number": "13",
+   "title": "U-turn procedure",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a U-turn",
+   "action": "check for no sign prohibiting U-turn, ensure good visibility in both directions (at least 150 metres), illegal to make U-turn on curve, near railway crossing/hilltop/bridge/tunnel blocking view, illegal to make U-turn on curve in road, near railway crossing or hilltop, or near bridge/tunnel blocking view, illegal to make U-turn unless can see at least 150 metres in both directions, signal right turn, check mirror/over shoulder, pull over to right side, stop, signal left turn, when traffic clear in both directions, move forward and turn quickly sharply into opposite lane, check for traffic as you turn.",
+   "unless": "",
+   "statement": "WHEN making a U-turn, the DRIVER MUST check that there is no sign prohibiting a U-turn, ensure good visibility in both directions (at least 150 metres), not make a U-turn on a curve in the road, near a railway crossing or hilltop, or near a bridge or tunnel that blocks the view, and not make a U-turn unless they can see at least 150 metres in both directions, signal a right turn, check the mirror and over the shoulder, pull over to the right side of the road, stop, signal a left turn, when traffic is clear in both directions, move forward and turn quickly and sharply into the opposite lane, and check for traffic as they turn.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "good visibility",
+     "explanation": "no specific distance or condition given"
+    },
+    {
+     "term": "at least 150 metres",
+     "explanation": "exact distance is given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.81"
+   ]
+  },
+  {
+   "id": "THREE-POINT-TURN-01",
+   "topic": "turning",
+   "group": "THREE-POINT-TURN",
+   "number": "14",
+   "title": "Three-point turn procedure",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a three-point turn on a narrow road",
+   "action": "signal left turn, when way clear in both directions, move forward turning steering wheel sharply left towards far side curb, stop when reached left side of road, shift to reverse, signal right turn, after checking way clear, turn steering wheel sharply right while backing up slowly to other side of road, stop, shift to forward gear, check traffic, when way clear, drive forward.",
+   "unless": "",
+   "statement": "WHEN making a three-point turn on a narrow road, the DRIVER MUST signal a left turn, when the way is clear in both directions, move forward, turning the steering wheel sharply left towards the curb on the far side of the road, stop when reached the left side of the road, shift the vehicle into reverse, signal a right turn, after checking that the way is still clear, turn the steering wheel sharply to the right while backing up slowly to the other side of the road, stop, shift to forward gear, check traffic, when the way is clear, drive forward.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "way clear",
+     "explanation": "no specific gap or sight distance given"
+    },
+    {
+     "term": "sharp left/right",
+     "explanation": "no specific angle given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "9.85"
+   ]
+  }
+ ]
+}

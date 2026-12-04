@@ -1,0 +1,64 @@
+{
+ "run": "20261204-030640-local_gemma-4-31b-it-mto-parking-candidate",
+ "started": "2026-12-04 03:06:40",
+ "git": "cccd83f",
+ "preset": "local/gemma-4-31b-it",
+ "provider": "openai",
+ "model": "google/gemma-4-31b-it",
+ "params": {
+  "extra_body": {
+   "chat_template_kwargs": {
+    "enable_thinking": true
+   },
+   "top_k": 64
+  },
+  "max_tokens": 58000,
+  "seed": 0,
+  "temperature": 1.0,
+  "top_p": 0.95
+ },
+ "vision": true,
+ "price_per_million": null,
+ "base_url": "http://localhost:8000/v1",
+ "serve": "CUDA_VISIBLE_DEVICES=0,1,2,3 HF_HOME=~/hf VLLM_SERVER_DEV_MODE=1 vllm serve google/gemma-4-31B-it --revision 842da3794eaa0b77d5f08bae87a17459d91ff475 --served-model-name google/gemma-4-31b-it --tensor-parallel-size 4 --reasoning-parser gemma4 --max-model-len 240000 --limit-mm-per-prompt '{\"image\": 300}' --gpu-memory-utilization 0.95 --max-num-seqs 1 --no-enable-prefix-caching --seed 0 --host 127.0.0.1 --port 8000",
+ "reset": [
+  "reset_encoder_cache"
+ ],
+ "mode": "thinking",
+ "handbook": "mto",
+ "pages": "none",
+ "images": false,
+ "toc": false,
+ "per_page": false,
+ "prompt": "no-handbook-rules",
+ "prompt_sha256": "9363690b3d7ce28252b55c7f97d71b5b536e351f2e31cdd0b71c0e767e4359df",
+ "topic": "parking",
+ "region": "mto",
+ "closed_book": true,
+ "figures": false,
+ "modality": "no-handbook",
+ "calls": [
+  {
+   "pages": [],
+   "model": "google/gemma-4-31b-it",
+   "stop_reason": "stop",
+   "input_tokens": 2636,
+   "output_tokens": 3708,
+   "reasoning_tokens": 1378,
+   "seconds": 83.1,
+   "cost_usd": null,
+   "request_id": "chatcmpl-9187e5fafb1b6df3",
+   "json": true,
+   "citations": {}
+  }
+ ],
+ "totals": {
+  "calls": 1,
+  "failed": 0,
+  "input_tokens": 2636,
+  "output_tokens": 3708,
+  "reasoning_tokens": 1378,
+  "seconds": 83.1,
+  "cost_usd": null
+ }
+}

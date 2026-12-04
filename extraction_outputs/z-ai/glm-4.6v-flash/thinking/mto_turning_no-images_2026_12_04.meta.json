@@ -1,0 +1,99 @@
+{
+ "run": "20261204-050129-local_glm-4.6v-flash-mto-turning-candidate",
+ "started": "2026-12-04 05:01:29",
+ "git": "cccd83f",
+ "preset": "local/glm-4.6v-flash",
+ "provider": "openai",
+ "model": "z-ai/glm-4.6v-flash",
+ "params": {
+  "extra_body": {
+   "chat_template_kwargs": {
+    "enable_thinking": true
+   },
+   "repetition_penalty": 1.1,
+   "top_k": 2
+  },
+  "max_tokens": 16900,
+  "seed": 0,
+  "temperature": 0.8,
+  "top_p": 0.6
+ },
+ "vision": true,
+ "price_per_million": null,
+ "base_url": "http://localhost:8000/v1",
+ "serve": "CUDA_VISIBLE_DEVICES=0,1,2,3 HF_HOME=~/hf VLLM_SERVER_DEV_MODE=1 vllm serve zai-org/GLM-4.6V-Flash --revision 411bb4d77144a3f03accbf4b780f5acb8b7cde4e --served-model-name z-ai/glm-4.6v-flash --tensor-parallel-size 4 --reasoning-parser glm45 --max-model-len 131072 --limit-mm-per-prompt '{\"image\": 300}' --gpu-memory-utilization 0.95 --max-num-seqs 1 --no-enable-prefix-caching --seed 0 --host 127.0.0.1 --port 8000",
+ "reset": [
+  "reset_encoder_cache"
+ ],
+ "mode": "thinking",
+ "handbook": "mto",
+ "pages": "all",
+ "images": false,
+ "toc": true,
+ "per_page": false,
+ "prompt": "no-image-rules",
+ "prompt_sha256": "219b5fbb09848e35699f6a8b72ca1bf349e2f4bbd02f0afff763c1c7f17546b3",
+ "topic": "turning",
+ "region": null,
+ "closed_book": false,
+ "figures": false,
+ "modality": "no-images",
+ "calls": [
+  {
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "model": "z-ai/glm-4.6v-flash",
+   "stop_reason": "stop",
+   "input_tokens": 91047,
+   "output_tokens": 4323,
+   "reasoning_tokens": 2319,
+   "seconds": 72.2,
+   "cost_usd": null,
+   "request_id": "chatcmpl-887e1a046be88241",
+   "json": true,
+   "citations": {
+    "text": 14,
+    "heading": 2
+   }
+  }
+ ],
+ "totals": {
+  "calls": 1,
+  "failed": 0,
+  "input_tokens": 91047,
+  "output_tokens": 4323,
+  "reasoning_tokens": 2319,
+  "seconds": 72.2,
+  "cost_usd": null
+ }
+}

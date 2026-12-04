@@ -1,0 +1,292 @@
+{
+ "scope": "parking (parking, stopping and standing a vehicle, and where each is not allowed)",
+ "region": "Ontario, Canada",
+ "vocabulary": [
+  {
+   "term": "STOP",
+   "definition": "Bringing a vehicle to a complete halt for any duration of time."
+  },
+  {
+   "term": "PARK",
+   "definition": "Leaving a vehicle stationary, whether occupied or not, for a period of time beyond what is necessary to load or unload passengers."
+  },
+  {
+   "term": "STAND",
+   "definition": "Stopping a vehicle for the purpose of loading or unloading passengers."
+  },
+  {
+   "term": "FIRE HYDRANT",
+   "definition": "A connection point on a water main used for firefighting."
+  },
+  {
+   "term": "CROSSWALK",
+   "definition": "A designated part of the roadway, indicated by markings or signs, for pedestrians to cross."
+  },
+  {
+   "term": "DRIVEWAY",
+   "definition": "A private road providing access from a public street to a property."
+  },
+  {
+   "term": "BUS STOP",
+   "definition": "A designated area on the roadside where buses stop for passengers."
+  },
+  {
+   "term": "SIDEWALK",
+   "definition": "A paved path for pedestrians located at the side of a road."
+  },
+  {
+   "term": "RAILWAY CROSSING",
+   "definition": "The location where a public road intersects with railway tracks."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PRK-LOC-01",
+   "topic": "PRK",
+   "group": "LOC",
+   "number": "01",
+   "title": "No stopping on crosswalks",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the vehicle is on a CROSSWALK",
+   "action": "STOP",
+   "unless": "",
+   "statement": "WHEN the vehicle is on a CROSSWALK, the DRIVER MUST NOT STOP.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-LOC-02",
+   "topic": "PRK",
+   "group": "LOC",
+   "number": "02",
+   "title": "No parking in front of driveways",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the vehicle is in front of a DRIVEWAY",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN the vehicle is in front of a DRIVEWAY, the DRIVER MUST NOT PARK.",
+   "penalty": "A fine.",
+   "vague_terms": [
+    {
+     "term": "in front of",
+     "explanation": "the exact distance from the driveway edge is not specified"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PRK-LOC-03",
+   "topic": "PRK",
+   "group": "LOC",
+   "number": "03",
+   "title": "No stopping in bus stops",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the vehicle is in a BUS STOP",
+   "action": "STOP",
+   "unless": "",
+   "statement": "WHEN the vehicle is in a BUS STOP, the DRIVER MUST NOT STOP.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-LOC-04",
+   "topic": "PRK",
+   "group": "LOC",
+   "number": "04",
+   "title": "No parking on sidewalks",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the vehicle is on a SIDEWALK",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN the vehicle is on a SIDEWALK, the DRIVER MUST NOT PARK.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-DIST-01",
+   "topic": "PRK",
+   "group": "DIST",
+   "number": "01",
+   "title": "Distance from fire hydrants",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the vehicle is within 3 metres of a FIRE HYDRANT",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN the vehicle is within 3 metres of a FIRE HYDRANT, the DRIVER MUST NOT PARK.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-DIST-02",
+   "topic": "PRK",
+   "group": "DIST",
+   "number": "02",
+   "title": "Distance from stop signs",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the vehicle is within 6 metres of a stop sign",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN the vehicle is within 6 metres of a stop sign, the DRIVER MUST NOT PARK.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-DIST-03",
+   "topic": "PRK",
+   "group": "DIST",
+   "number": "03",
+   "title": "Distance from intersecting curb line",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the vehicle is within 9 metres of the curb line of an intersecting street",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN the vehicle is within 9 metres of the curb line of an intersecting street, the DRIVER MUST NOT PARK.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-DIST-04",
+   "topic": "PRK",
+   "group": "DIST",
+   "number": "04",
+   "title": "Distance from railway crossings",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the vehicle is within 5 metres of the nearest rail of a RAILWAY CROSSING",
+   "action": "STOP",
+   "unless": "",
+   "statement": "WHEN the vehicle is within 5 metres of the nearest rail of a RAILWAY CROSSING, the DRIVER MUST NOT STOP.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-HILL-01",
+   "topic": "PRK",
+   "group": "HILL",
+   "number": "01",
+   "title": "Parking uphill with curb",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "parking uphill beside a curb",
+   "action": "turn the wheels to the left",
+   "unless": "",
+   "statement": "WHEN parking uphill beside a curb, the DRIVER MUST turn the wheels to the left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-HILL-02",
+   "topic": "PRK",
+   "group": "HILL",
+   "number": "02",
+   "title": "Parking downhill with curb",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "parking downhill beside a curb",
+   "action": "turn the wheels to the right",
+   "unless": "",
+   "statement": "WHEN parking downhill beside a curb, the DRIVER MUST turn the wheels to the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-HILL-03",
+   "topic": "PRK",
+   "group": "HILL",
+   "number": "03",
+   "title": "Parking on a hill without a curb",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "parking on a hill without a curb",
+   "action": "turn the wheels to the right",
+   "unless": "",
+   "statement": "WHEN parking on a hill without a curb, the DRIVER MUST turn the wheels to the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-SIDE-01",
+   "topic": "PRK",
+   "group": "SIDE",
+   "number": "01",
+   "title": "Distance from curb when parking",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "parking on a roadway with a curb",
+   "action": "park the vehicle within 30 cm of the curb",
+   "unless": "",
+   "statement": "WHEN parking on a roadway with a curb, the DRIVER MUST park the vehicle within 30 cm of the curb.",
+   "penalty": "A fine.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-GEN-01",
+   "topic": "PRK",
+   "group": "GEN",
+   "number": "01",
+   "title": "Parking in a designated parking zone",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "the area is a designated parking zone",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN the area is a designated parking zone, the DRIVER MAY PARK.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PRK-GEN-02",
+   "topic": "PRK",
+   "group": "GEN",
+   "number": "02",
+   "title": "Obstructing traffic",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "parking the vehicle would obstruct traffic",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN parking the vehicle would obstruct traffic, the DRIVER MUST NOT PARK.",
+   "penalty": "A fine.",
+   "vague_terms": [
+    {
+     "term": "obstruct traffic",
+     "explanation": "no precise definition of the degree of obstruction"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "scope": "parking (stopping and standing a vehicle, and where each is not allowed)",
+ "region": "Ontario, Canada",
+ "vocabulary": [
+  {
+   "term": "FIRE HYDRANT",
+   "definition": "A device providing water for firefighting, typically located along streets."
+  },
+  {
+   "term": "PEDESTRIAN CROSSING",
+   "definition": "A designated area for pedestrians to cross a road, marked by white stripes or signs."
+  },
+  {
+   "term": "INTERSECTION",
+   "definition": "The junction of two or more roads where vehicles meet."
+  },
+  {
+   "term": "SLOPE OR HILL",
+   "definition": "A portion of the road that ascends or descends at an angle greater than a gentle incline."
+  },
+  {
+   "term": "RAILWAY CROSSING",
+   "definition": "A location where a road intersects with a railway track."
+  },
+  {
+   "term": "CURB MARKED WITH YELLOW PAINT",
+   "definition": "A curb painted yellow, indicating no parking or stopping."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PARK-FIRE-01",
+   "topic": "parking",
+   "group": "FIRE",
+   "number": "01",
+   "title": "Prohibition of parking near fire hydrants",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "within 3 metres of a FIRE HYDRANT",
+   "action": "park",
+   "unless": "",
+   "statement": "WHEN within 3 metres of a FIRE HYDRANT, the DRIVER MUST NOT park.",
+   "penalty": "A fine of $110 and the vehicle may be towed.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-RAIL-01",
+   "topic": "parking",
+   "group": "RAIL",
+   "number": "01",
+   "title": "Prohibition of parking near railway crossings",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "within 15 metres of a RAILWAY CROSSING",
+   "action": "park",
+   "unless": "",
+   "statement": "WHEN within 15 metres of a RAILWAY CROSSING, the DRIVER MUST NOT park.",
+   "penalty": "A fine of $60.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-INT-01",
+   "topic": "parking",
+   "group": "INTER",
+   "number": "01",
+   "title": "No parking or stopping in intersections or crosswalks",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "at an INTERSECTION or within a PEDESTRIAN CROSSING",
+   "action": "park or stop",
+   "unless": "",
+   "statement": "WHEN at an INTERSECTION or within a PEDESTRIAN CROSSING, the DRIVER MUST NOT park or stop.",
+   "penalty": "A fine of $60.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-HILL-01",
+   "topic": "parking",
+   "group": "HILL",
+   "number": "01",
+   "title": "Parking on hills requires wheel chocks",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "on a SLOPE OR HILL",
+   "action": "park",
+   "unless": "using a properly secured wheel chock",
+   "statement": "WHEN on a SLOPE OR HILL, the DRIVER MUST NOT park UNLESS using a properly secured wheel chock.",
+   "penalty": "A fine of $60.",
+   "vague_terms": [
+    {
+     "term": "properly secured",
+     "explanation": "Does not specify the exact method of securing the wheel chock."
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PARK-CURB-01",
+   "topic": "parking",
+   "group": "CURB",
+   "number": "01",
+   "title": "No parking at curbs with yellow markings",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "next to a curb marked with yellow paint",
+   "action": "park",
+   "unless": "",
+   "statement": "WHEN next to a curb marked with yellow paint, the DRIVER MUST NOT park.",
+   "penalty": "A fine of $60.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-SHOULDER-01",
+   "topic": "parking",
+   "group": "SHOULDER",
+   "number": "01",
+   "title": "No parking on road shoulders (except emergencies)",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "on the shoulder of a highway or road",
+   "action": "park",
+   "unless": "an emergency situation",
+   "statement": "WHEN on the shoulder of a highway or road, the DRIVER MUST NOT park UNLESS it is an emergency situation.",
+   "penalty": "A fine of $60.",
+   "vague_terms": [
+    {
+     "term": "emergency situation",
+     "explanation": "Not defined further in the law; driver must judge necessity."
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PARK-NO-PARK-01",
+   "topic": "parking",
+   "group": "RESTRICTED",
+   "number": "01",
+   "title": "No parking in areas marked 'No Parking'",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "in an area marked with a \"No Parking\" sign or road marking",
+   "action": "park",
+   "unless": "",
+   "statement": "WHEN in an area marked with a \"No Parking\" sign or road marking, the DRIVER MUST NOT park.",
+   "penalty": "A fine of $60.",
+   "vague_terms": [],
+   "note": ""
+  }
+ ]
+}
