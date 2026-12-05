@@ -373,6 +373,12 @@ Record (§A4), 2026-11-28:
 - Prompts, as hashed in the runs' `meta.json`: extraction `prompts\formal-rules` `630b20e56ea866e7b28c3b03dfa2e5e4e9a561ae21c1324a34bfc2b96bfc2216` (the topic-agnostic version, so it differs from Texas overtaking's); atomic judge `591c44868d535d78f26669cfaf535ac9ffb47c1484ef6967ac971ec24e4e76b0`; aggregate judge `e96627bec01a86798e2efb91a1fb8bd24f1b358e0c3c73ef5941e623bc746522`. Extractor and judges: `anthropic/claude-opus-5-5`, effort medium. The judge runs record git `7b9b315`.
 - Findings per step: a0 7 major and 15 minor (plus a list of vague terms not listed); a1 1 format error; a2 70 (5 major, 65 minor); a3 9 (3 major, 6 minor); b0 2 (both minor); b1 none; b2 47 (2 major, 45 minor); b3 8 (2 major, 6 minor); c0 1 (minor).
 
+Refrozen (§A4), 2026-12-05, after a human-only scope check (reviewer instruction; `human_rule_remove.md`, and "Scope: human-only rules" in `c0_freeform_report.md`):
+
+- Removed as human-only: PROC-11 (both hands on the wheel), IND-02, IND-04 and IND-05 (hand-and-arm signals; 7.11's option is in IND-01's note), and IND-09 and IND-10 (cyclists' hand signals). IND-03, IND-06, IND-07 and IND-08 became IND-02 to IND-05. PROC-08's clutch was kept by reviewer decision.
+- Applied to `c0_freeform.json`; `gold_set.json` is again an exact copy of it: 60 rules, 10 vocabulary terms, all 8 format checks pass.
+- `gold_set.json` sha256 `465bb2eacfc85a4fa234fdf7f33cf08c485d303c4eb64a0d4ddf5522ba930275` (was `956a084df979…`).
+
 Texas parking (`gold_set\tx\parking\`): done, by the same procedure. The raw draft `00_raw_rules.json` (56 rules, 9 vocabulary terms) is `extraction_outputs\anthropic\claude-opus-5.5\tx_parking_full-corpus_2026_11_27.json`, extracted on 2026-11-27. Rounds a and b ran all four checks. Round b's atomic check ran with `--previous a1_format.json` and checked 33 of the 61 rules. The final freeform check `c0_freeform_report.md` found no errors, so it wrote only its report. The gold set is frozen as `gold_set.json` (61 rules, 9 vocabulary terms), a copy of `b3_aggregate.json`. The triage records are `allow_list.md` and `error_set.md`; they follow the Texas overtaking and turning rulings where the same kind of finding came up.
 
 Record (§A4), 2026-11-28:
@@ -380,6 +386,12 @@ Record (§A4), 2026-11-28:
 - `gold_set.json` sha256 `2d49cb84af1a9e989a620bb84dbeae51cfaa8de8dced8fbe44923328ce95cef3`.
 - Prompts, as hashed in the runs' `meta.json`: extraction `prompts\formal-rules` `a215f1b78c54d0fde2c6465d12fa07f80632ef41adebc8da414d35520b416827` (the hash covers task.md with the topic filled in, so it differs from Texas turning's); atomic judge `591c44868d535d78f26669cfaf535ac9ffb47c1484ef6967ac971ec24e4e76b0`; aggregate judge `e96627bec01a86798e2efb91a1fb8bd24f1b358e0c3c73ef5941e623bc746522`. Extractor and judges: `anthropic/claude-opus-5-5`, effort medium. The judge runs record git `7b9b315+changes`; the only tracked change was this plan's Texas turning record.
 - Findings per step: a0 5 major and 16 minor (plus a list of lowercase vocabulary terms for a1); a1 6 format errors; a2 85 (12 major, 73 minor); a3 10 (2 major, 8 minor); b0 1 (minor); b1 none; b2 46 (9 major, 37 minor); b3 9 (3 major, 6 minor); c0 none.
+
+Refrozen (§A4), 2026-12-05, after a human-only scope check (reviewer instruction; `human_rule_remove.md`, and "Scope: human-only rules" in `c0_freeform_report.md`):
+
+- Removed as human-only: BRK-03 (portable warning devices, now mentioned in BRK-01's note) and BRK-04 (white cloth or raised hood). Nothing was renumbered. DIS-03 (occupancy detection) and BIKE-01 were kept by reviewer decision.
+- Applied to a new `c0_freeform.json`, which started as an exact copy of `b3_aggregate.json` (left unchanged as the b3 record); `gold_set.json` is now an exact copy of `c0_freeform.json`: 59 rules, 9 vocabulary terms, all 8 format checks pass.
+- `gold_set.json` sha256 `9e882cab85f474b2c78fb3577021897a697554a33e372fc718d3098be125304c` (was `2d49cb84af1a…`).
 
 California overtaking (`gold_set\ca\overtaking\`): the raw draft `00_raw_rules.json` was extracted on 2026-11-18 (42 rules, 14 vocabulary terms). A first format check found 5 errors: one cited id that isn't in the corpus, `HOV` with no vocabulary entry, and "driver" in lowercase three times. Round a is next.
 
@@ -420,6 +432,12 @@ Record (§A4), 2026-12-01:
 - `gold_set.json` sha256 `a04dcf946878e19414c9f396d73c43fe56b79e30bd10c5622bd13e9d34c4132a`.
 - Prompts, as hashed in the runs' `meta.json`: extraction `prompts\formal-rules` `a215f1b78c54d0fde2c6465d12fa07f80632ef41adebc8da414d35520b416827` (the same as Texas parking's, since the hash covers task.md with the topic filled in); atomic judge `591c44868d535d78f26669cfaf535ac9ffb47c1484ef6967ac971ec24e4e76b0`; aggregate judge `e96627bec01a86798e2efb91a1fb8bd24f1b358e0c3c73ef5941e623bc746522`. Extractor and judges: `anthropic/claude-opus-5-5`, effort medium. The judge runs record git `40fbfed+changes`; the tracked changes were outside the pipeline scripts and prompts (model card settings, READMEs, tests and extraction outputs).
 - Findings per step: a0 9 major and 20 minor; a1 1 format error; a2 72 (9 major, 63 minor); a3 8 (3 major, 5 minor); b0 4 (2 major, 2 minor); b1 none; b2 38 (3 major, 35 minor); b3 12 (1 major, 11 minor); c0 2 (both minor). Judge cost $3.24 (a2 $1.26, a3 $0.57, b2 $0.81, b3 $0.60).
+
+Refrozen (§A4), 2026-12-05, after a human-only scope check (reviewer instruction; `human_rule_remove.md`, and "Scope: human-only rules" in `c0_freeform_report.md`):
+
+- No rule was removed. GEN-04's and GEN-06's "turning only the head and not the whole body or the steering wheel" (15.25) moved from the action to the note. EMER-12 and CURB-04 were kept by reviewer decision.
+- Applied to `c0_freeform.json`; `gold_set.json` is again an exact copy of it: 64 rules, 6 vocabulary terms, all 8 format checks pass.
+- `gold_set.json` sha256 `4d8ff3d6d01b631a2441ec1d37ec942666afdce0e5d20803307cb52fb3d7fc19` (was `a04dcf946878…`).
 
 Next:
 

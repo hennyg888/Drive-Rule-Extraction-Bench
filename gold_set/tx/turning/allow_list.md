@@ -5,8 +5,11 @@ a0–a3 and b0–b3). A future finding of one of these kinds can be rejected by 
 give the step and finding id: a0 = `a0_freeform_report.md` (M = major; V, C, G, P, S, N = minor), a1 =
 `a1_format_report.txt`, S2 = `a2_atomic_report.md`, S3 = `a3_aggregate_report.md`; b0 =
 `b0_freeform_report.md` (m = minor), b2 S2 = `b2_atomic_report.md`, b3 S3 = `b3_aggregate_report.md`.
-Rule ids are as they were at that step, without the TURN- prefix. No rule was renumbered: new rules
-were added at the end of their groups.
+Rule ids are as they were at that step, without the TURN- prefix. Until c0, no rule was renumbered: new
+rules were added at the end of their groups. c0 X = the human-only scope check in
+`c0_freeform_report.md`, run after the freeze (2026-12-05). It removed PROC-11, IND-02, IND-04, IND-05,
+IND-09 and IND-10, and renumbered IND-03 → IND-02, IND-06 → IND-03, IND-07 → IND-04 and IND-08 →
+IND-05. Examples from earlier steps keep the old ids.
 
 The companion list of confirmed error types is `error_set.md`.
 
@@ -166,8 +169,20 @@ The companion list of confirmed error types is `error_set.md`.
   - S3-002: 6.206, stopping behind a stop line. b3 S3-003 (the same).
   - b0 (checked and not raised): 10.95 (bicyclists and pedestrians at roundabout approaches and
     exits), 6.160 (overhead lane signs), 15.78 (the signal after a lane change).
-- **Roundabout circulation and entry lane.** IND-08 covers the exit turn.
+- **Roundabout circulation and entry lane.** IND-08 (IND-05 since c0) covers the exit turn.
   - a0 M7.5 (10.92, 10.96).
+- **Out of scope: actions only a human can carry out** (reviewer decision at c0; the test of MTO
+  turning a0 S1 and c0 X1, MTO parking c0 X3, and CA turning a0 S1 and S2):
+  - both hands on the wheel (7.57, 7.61, 7.70; c0 X1, old PROC-11);
+  - the driver's hand-and-arm signals (7.11, 7.14; c0 X2 and X3, old IND-02, IND-04 and IND-05).
+    7.11's option to signal by hand is in IND-01's note;
+  - cyclists' hand signals (14.11–14.13; c0 X4, old IND-09 and IND-10).
+- **Kept by reviewer decision at c0, although close to the human-only test:** PROC-08's "brake or
+  clutch". The clutch stays in the action (c0 X5). A finding that asks to move it to the note is
+  rejected.
+- **Kept at c0, because the model can do them:** IND-04's check that the signal lights work (old
+  IND-07); the "look" rules (PROC-02, RT-02, LT-02, USER-01, USER-02, USER-06); and USER-08 and
+  USER-09, which tell the model where a turning cyclist will be (as CA turning's BIKE-04 to BIKE-06).
 
 ## Tensions the handbook leaves open
 

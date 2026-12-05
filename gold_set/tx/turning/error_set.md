@@ -5,8 +5,11 @@ a0–a3 and b0–b3). Examples give the step and finding id: a0 = `a0_freeform_r
 C, G, P, S, N = minor), a1 = `a1_format_report.txt`, S2 = `a2_atomic_report.md` (X1, X2 = fixes
 proposed outside the judge's findings), S3 = `a3_aggregate_report.md`; b0 = `b0_freeform_report.md`
 (m = minor), b2 S2 = `b2_atomic_report.md`, b3 S3 = `b3_aggregate_report.md`. Rule ids are as they
-were at that step, without the TURN- prefix. No rule was renumbered: new rules were added at the end of
-their groups.
+were at that step, without the TURN- prefix. Until c0, no rule was renumbered: new rules were added at
+the end of their groups. c0 X = the human-only scope check in `c0_freeform_report.md`, run after the
+freeze (2026-12-05). It removed PROC-11, IND-02, IND-04, IND-05, IND-09 and IND-10, and renumbered
+IND-03 → IND-02, IND-06 → IND-03, IND-07 → IND-04 and IND-08 → IND-05. Examples from earlier steps keep
+the old ids.
 
 The companion list of reported errors that were rejected is `allow_list.md`.
 
@@ -201,3 +204,18 @@ The companion list of reported errors that were rejected is `allow_list.md`.
   gives two rules, as 6.4 gives SIG-01, SIG-02 and SIG-03.
   - b0 m2: 6.16's "A flashing yellow arrow allows a driver to turn left" was only in SIG-06's note.
     Added as SIG-11.
+
+## Scope: rules a driving model cannot act on
+
+Found after the final check (c0), by reviewer instruction. The gold set guides a driving model, so rules
+that apply only to a human are out of scope (MTO turning a0 S1 and c0 X1, MTO parking c0 X2 and X3, CA
+turning a0 S1 and S2).
+- **A rule that prescribes a human body technique.**
+  - c0 X1: both hands on the wheel (old PROC-11).
+  - c0 X2: the driver's hand-and-arm signals (old IND-04, IND-05).
+- **A permission whose only content beyond another rule is a human technique.** Remove the rule and
+  record the technique in the other rule's note.
+  - c0 X3: "turn signal lights or hand and arm signals" (old IND-02). IND-01 already requires the
+    signal; 7.11's option is in IND-01's note.
+- **Another road user's hand signals.**
+  - c0 X4: cyclists' arm signals (old IND-09, IND-10, which S2-046 had split).

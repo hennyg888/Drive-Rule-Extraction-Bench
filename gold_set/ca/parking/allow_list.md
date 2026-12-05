@@ -8,6 +8,7 @@ Examples give the step and finding id:
 - a2 S2 = `a2_atomic_report.md`, a3 S3 = `a3_aggregate_report.md`
 - b0 = `b0_freeform_report.md` (M = major, m = minor)
 - b2 S2 = `b2_atomic_report.md`, b3 S3 = `b3_aggregate_report.md`
+- c0 X = the human-only scope check in `c0_freeform_report.md`, run after the freeze (2026-12-05)
 
 Rule ids are as they were at that step. The parallel-parking rules were PARK-PAR-01 and PARK-PARK-02 to -06 in the raw draft; a0 M1 gave them all the group PAR, and the a0 report calls them PAR-01 to PAR-06 throughout. Apart from that, no rules were renumbered: new rules were always added at the end of their group.
 
@@ -136,7 +137,12 @@ Decided by the reviewer.
   - leaving children or animals in a parked vehicle (GEN-07, GEN-08);
   - driving in a bicycle lane to park (GEN-01, 10.73);
   - not stopping while merging onto a highway (NOSTP-05, a0 M9.2; a2 S2-056);
-  - pulling off the road in fog or high winds (EMER-11, EMER-13, EMER-14).
+  - pulling off the road in fog or high winds (EMER-11, EMER-13, EMER-14);
+  - staying in the vehicle until help arrives after a breakdown off the freeway (EMER-12; c0 X2, reviewer decision, although MTO parking a0 M10.3 left out "stay in the vehicle");
+  - a noncommercial driver staying with the vehicle at a yellow curb (CURB-04; c0 X3, reviewer decision, close to the human-only test).
+- **Out of scope: human-only steps inside a kept rule.** They are moved to the note, and the rule stays (CA turning a0 S3; MTO parking c0 X6).
+  - Turning only the head, not the whole body or the steering wheel, when checking the blind spots (15.25; c0 X1, GEN-04 and GEN-06). The shoulder check itself stays, as in CA TURN-GEN-03.
+- **Kept at c0, because the model can do them:** GEN-05's "turning the head" and PAR-03's "over the shoulder" (as CA TURN-GEN-04); HILL-01's and HILL-02's "in gear for a manual transmission" (selecting a gear when parked, not shifting while driving); PAR-06 and EMER-10.
 - **Out of scope: stops that traffic control or right of way requires.**
   - Pulling over for emergency vehicles, 13.44 and 13.48 (a3 S3-001, b3 S3-001). The finished CA overtaking gold set has it as PASS-BEING-08 and PASS-BEING-09.
   - Signals (12.17) and railroad crossing signals (13.167, 13.168), including stopping 15 feet from the nearest track when warned of a train (b3 S3-004).

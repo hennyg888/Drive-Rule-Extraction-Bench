@@ -8,6 +8,7 @@ Examples give the step and finding id:
 - a2 S2 = `a2_atomic_report.md`, a3 S3 = `a3_aggregate_report.md`
 - b0 = `b0_freeform_report.md` (M = major, m = minor)
 - b2 S2 = `b2_atomic_report.md`, b3 S3 = `b3_aggregate_report.md`
+- c0 X = the human-only scope check in `c0_freeform_report.md`, run after the freeze (2026-12-05)
 
 Rule ids are as they were at that step (see `allow_list.md` for the PAR group's ids at a0).
 
@@ -28,7 +29,7 @@ The companion list of reported errors that were rejected is `allow_list.md`.
 - **Part of a handbook phrase left out.**
   - a0 G3: GEN-04 left out how to look (15.25: "out of your side windows. Only turn your head…").
   - a2 S2-009: GEN-06 cited the blind-spot check (15.33) but its action did not have it.
-  - b0 m1: GEN-06 then had only the first part of 15.25's method; it now has GEN-04's wording.
+  - b0 m1: GEN-06 then had only the first part of 15.25's method; it now has GEN-04's wording. Since c0 X1, the head-only part of that wording is in both rules' notes.
   - a2 S2-019: PAR-05 dropped 11.10's "Begin turning".
   - a2 S2-021: HILL-02 dropped 11.22's "or in gear for manual transmission".
   - a2 S2-027: CURB-02 tied the duty to a posted limit; 11.31 says "Park for a limited time" and the limit only "may be" posted.
@@ -165,3 +166,9 @@ The companion list of reported errors that were rejected is `allow_list.md`.
 - **A "safer" statement left out, or used only to lift other duties** → an ADVICE rule.
   - a0 M9.4: pulling over in high winds (15.134), added as EMER-14.
   - b0 M2: getting out and staying away from a vehicle disabled on a freeway (17.49), added as EMER-16.
+
+## Scope: rules a driving model cannot act on
+
+Found after the final check (c0), by reviewer instruction. The gold set guides a driving model, so rules that apply only to a human are out of scope (MTO parking c0 X2, X3 and X6; CA turning a0 S1–S4).
+- **A human-only step inside a kept rule.** Move it to the note and keep the rule (CA turning a0 S3, MTO parking c0 X6).
+  - c0 X1: GEN-04's and GEN-06's "turning only the head and not the whole body or the steering wheel" (15.25).

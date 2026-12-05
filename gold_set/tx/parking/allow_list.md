@@ -12,7 +12,8 @@ Each example gives the step and the finding id:
 
 Rule ids are as they were at that step, without the PARK- prefix. At a0 (M3), the draft's GEN-02 to GEN-05
 became GEN-01 to GEN-04. a0 findings use the draft's ids, and later steps use the new ones. New rules were
-added at the end of their groups.
+added at the end of their groups. c0 X = the human-only scope check in `c0_freeform_report.md`, run
+after the freeze (2026-12-05). It removed BRK-03 and BRK-04; nothing was renumbered.
 
 The companion list, `error_set.md`, holds the confirmed error types.
 
@@ -213,6 +214,21 @@ The topic is "parking, stopping and standing a vehicle, and where each is not al
 - **The carbon monoxide rules stay.** They concern a vehicle left standing with the motor running, or
   parked in an enclosed space.
   - S2-080, S2-081 (low confidence).
+- **Out of scope: actions only a human can carry out** (reviewer decision at c0; the human-only test of
+  MTO parking c0 X2 and X3, and MTO and CA turning):
+  - tying a white cloth to the vehicle, or raising the hood, after a breakdown (10.54; c0 X1, old
+    BRK-04);
+  - setting out portable warning devices (10.51; c0 X2, old BRK-03). They are mentioned in BRK-01's
+    note.
+- **Kept by reviewer decision at c0, although close to the human-only test.** A finding that calls
+  either out of scope is rejected.
+  - DIS-03, using the disabled windshield card only when transporting its holder (8.34; c0 X3). It
+    bears on occupancy detection: whether the disabled person is in the vehicle decides whether the
+    card may be used.
+  - BIKE-01, a bicycle stopped or parked on a sidewalk (8.29; c0 X4).
+- **Kept at c0, because the model can do them:** removing the key (GEN-03, GEN-04; as MTO parking
+  GEN-02), looking behind before opening the door (GEN-01), and the vehicle controls of ENF-02 and
+  BRK-02.
 
 ## Re-raising a settled triage
 

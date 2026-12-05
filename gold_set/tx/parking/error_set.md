@@ -12,7 +12,8 @@ Each example gives the step and the finding id:
 
 Rule ids are as they were at that step, without the PARK- prefix. At a0 (M3), the draft's GEN-02 to GEN-05
 became GEN-01 to GEN-04. a0 findings use the draft's ids, and later steps use the new ones. New rules were
-added at the end of their groups.
+added at the end of their groups. c0 X = the human-only scope check in `c0_freeform_report.md`, run
+after the freeze (2026-12-05). It removed BRK-03 and BRK-04; nothing was renumbered.
 
 The companion list, `allow_list.md`, holds the reported errors that were rejected.
 
@@ -170,8 +171,17 @@ The companion list, `allow_list.md`, holds the reported errors that were rejecte
 - **A rule from another chapter that is about stopping or parking.**
   - a0 M5.2: move off the street to stop or park a bicycle (14.46). Added as BIKE-02.
 - **The rest of a list that the set already takes.**
-  - a0 M5.3, M5.4: the breakdown list (10.51, 10.54). Added as BRK-03 and BRK-04.
+  - a0 M5.3, M5.4: the breakdown list (10.51, 10.54). Added as BRK-03 and BRK-04. Both were removed
+    after c0 as human-only (c0 X1, X2).
   - S3-002: signal before pulling over to the side of the road (7.3, 7.9, 7.13), the counterpart of 7.6
     that LEAVE-03 takes. Added as GEN-05.
 - **A rule split off where one passage was stretched over two situations.**
   - a0 M4: light rail tracks (10.171). Added as NPSS-10.
+
+## Scope: rules a driving model cannot act on
+
+Found after the final check (c0), by reviewer instruction. The gold set guides a driving model, so rules
+that apply only to a human are out of scope (MTO parking c0 X2 and X3, MTO and CA turning).
+- **A physical task that only a person outside the vehicle can do.**
+  - c0 X1: a white cloth on the antenna or door handle, or the hood raised (old BRK-04).
+  - c0 X2: portable warning devices (old BRK-03). Mentioned in BRK-01's note, which had named BRK-03.

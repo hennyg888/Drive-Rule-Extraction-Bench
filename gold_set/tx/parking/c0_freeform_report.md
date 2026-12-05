@@ -65,6 +65,17 @@ There are **no minor findings**.
 **Triage:** nothing to fix, so this check writes only its report. The gold set is frozen as
 `gold_set.json`, an exact copy of `b3_aggregate.json`.
 
+**Human-only scope check (2026-12-05, reviewer instruction):** after the freeze, the set was screened for
+rules a driving model cannot act on because they apply only to a human (see `human_rule_remove.md` at the
+top level, and "Scope: human-only rules" below).
+- **Decisions:** X1 and X2 fixed as proposed. X3 (DIS-03) and X4 (BIKE-01) kept by reviewer decision.
+- **Removed:** BRK-03 and BRK-04. They were the last BRK rules, so nothing was renumbered. No vocabulary
+  term became unused.
+- The fixes were applied to a new `c0_freeform.json`, which started as an exact copy of
+  `b3_aggregate.json` (left unchanged as the b3 record). `gold_set.json` was refrozen as an exact copy
+  of `c0_freeform.json`: 59 rules, 9 vocabulary terms, all 8 format checks pass. sha256
+  `9e882cab85f474b2c78fb3577021897a697554a33e372fc718d3098be125304c`.
+
 Severity: **Major** means the rule says something the handbook does not, or misstates its strength.
 **Minor** covers conflicts and duplicates between rules, coverage gaps, citations, vague terms, notes and
 vocabulary.
@@ -80,6 +91,58 @@ None found.
 ## Minor
 
 None found.
+
+---
+
+## Scope: human-only rules
+
+Added after the freeze, by reviewer instruction. The test is the one used for MTO parking (c0 X2, X3)
+and MTO and CA turning: a rule is out of scope if its trigger is a condition only a human driver has, or
+its action is something only a human can do, such as a body technique or a task outside the vehicle.
+
+### X1. White cloth or raised hood (PARK-BRK-04)
+"WHEN the vehicle has broken down on a HIGHWAY, the DRIVER MUST tie a white cloth to the radio antenna,
+door handle or some other place where it may be easily seen, or raise the hood if there is no white
+cloth."
+- `10.54`. Only a person outside the vehicle can do this. MTO parking leaves "do not raise the hood"
+  (15.10) in PARK-DOOR-04's note.
+- Fix: remove BRK-04. No other note names it.
+- **Proposed triage:** fix as proposed.
+- **Triage: removed, as proposed** (reviewer decision).
+
+### X2. Portable warning devices (PARK-BRK-03)
+"WHEN the vehicle has broken down on a HIGHWAY AND the car cannot be moved off the road, the DRIVER SHOULD
+use portable warning devices to warn oncoming traffic."
+- `10.51`. Setting out warning devices takes a person walking out on the road. MTO parking leaves "set
+  up warning signals or flares" in PARK-COND-09's note.
+- Fix: remove BRK-03, and keep it as a mention in BRK-01's note, which named it.
+- **Proposed triage:** fix as proposed.
+- **Triage: fixed as proposed** (reviewer decision). BRK-03 was removed. BRK-01's note now ends "…10.51
+  says to get everyone out of the car and off the road, and to use portable warning devices to warn
+  oncoming traffic."
+
+### X3. Use of the disabled windshield card (PARK-DIS-03)
+"WHEN the DRIVER has a disabled parking windshield identification card, the DRIVER MUST NOT use the card,
+UNLESS the DRIVER is transporting the disabled person to whom it was issued."
+- This is about a person's use of a permit. Lending and counterfeiting the card were left out at a0 M5.9.
+- Fix: remove DIS-03, and drop its mention from DIS-01's note.
+- **Proposed triage:** fix as proposed.
+- **Triage: rejected — reviewer decision, kept.** The rule bears on occupancy detection: whether the
+  disabled person is in the vehicle decides whether the card may be used. DIS-03 is unchanged.
+
+### X4. A bicycle parked on a sidewalk (PARK-BIKE-01)
+"WHEN the bicycle does not impede the normal and reasonable movement of pedestrian or other traffic on the
+sidewalk, the CYCLIST MAY STOP, STAND or PARK the bicycle on a sidewalk."
+- A cyclist's own conduct, close to CA turning's "a bicyclist's own shoulder check" (a0 S4, old BIKE-06).
+- Fix: remove BIKE-01, and drop its mention from BIKE-02's note.
+- **Proposed triage:** fix as proposed. Reviewer's call.
+- **Triage: rejected — reviewer decision, kept.** BIKE-01 is unchanged.
+
+### Screened and kept
+- **The key** (GEN-03, GEN-04): MTO PARK-GEN-02 kept "remove the key", as securing the vehicle.
+- **GEN-01, look behind before opening the door:** a perception check.
+- **ENF-02 and BRK-02:** vehicle controls (parking position, brake, engine, hazard and interior lights).
+- **CO-01 to CO-03:** kept by `allow_list.md` (S2-080, S2-081).
 
 ---
 

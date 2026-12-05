@@ -27,11 +27,16 @@ Quotations from the handbook are given as `id`: "text", and some are trimmed wit
 
 The triage was accepted as proposed. m1 was applied to `c0_freeform.json` (only EMER-07's note changed), and that file was copied unchanged to **`gold_set.json`**, the frozen CA parking gold set. Stage 1 on it passes all 8 checks with no format errors.
 
+**Human-only scope check (2026-12-05, reviewer instruction):** after the freeze, the set was screened for rules a driving model cannot act on because they apply only to a human (see `human_rule_remove.md` at the top level, and "Scope: human-only rules" below).
+- **Decisions:** X1 fixed as proposed. X2 (EMER-12) and X3 (CURB-04) kept by reviewer decision.
+- **No rule was removed.** GEN-04's and GEN-06's head-only phrase moved to their notes. No vocabulary term changed.
+- The fix was applied to `c0_freeform.json`, and `gold_set.json` was refrozen as an exact copy of it (table below). The sha256 before this check was `a04dcf946878e19414c9f396d73c43fe56b79e30bd10c5622bd13e9d34c4132a`.
+
 | Frozen gold set | |
 |---|---|
 | File | `gold_set/ca/parking/gold_set.json` (identical to `c0_freeform.json`) |
-| SHA-256 | `a04dcf946878e19414c9f396d73c43fe56b79e30bd10c5622bd13e9d34c4132a` |
-| Date | 2026-12-01 |
+| SHA-256 | `4d8ff3d6d01b631a2441ec1d37ec942666afdce0e5d20803307cb52fb3d7fc19` |
+| Date | 2026-12-01; refrozen 2026-12-05 after the human-only scope check |
 | Contents | 64 rules, 6 vocabulary terms; format check passes |
 | Raw draft | `00_raw_rules.json`, identical to `extraction_outputs/anthropic/claude-opus-5.5/ca_parking_full-corpus_2026_11_27.json` (53 rules, 7 vocabulary terms; Opus 5.5, medium effort, $0.73) |
 | Extraction prompt | `formal-rules`, sha256 `a215f1b78c54…` |
@@ -79,6 +84,40 @@ A driver who gets out as EMER-16 advises falls under EMER-08's condition, so mus
 - Fix: add to EMER-16's note: "PARK-EMER-08 says to exit on the right side."
 - Confidence: medium.
 - **Proposed triage: ignore as too minor.** The fix is a note only, but the finding is medium confidence and the rules are correct as they stand: EMER-08's condition already covers a driver who gets out as EMER-16 advises.
+
+---
+
+## Scope: human-only rules
+
+Added after the freeze, by reviewer instruction. The test is the one used for MTO parking (c0 X2, X3, X6) and CA turning (a0 S1–S4): a rule is out of scope if its trigger is a condition only a human driver has, or its action is a human body technique. A human-only step inside a rule that is otherwise kept goes into the note.
+
+**X1. Head-only movement in the blind-spot check (PARK-GEN-04, PARK-GEN-06)**
+- GEN-04: "…the DRIVER MUST check the blind spots by looking over the right and left shoulders out of the side windows, turning only the head and not the whole body or the steering wheel."
+- GEN-06: "…the DRIVER MUST check the blind spots by looking over the right and left shoulders out of the side windows, turning only the head and not the whole body or the steering wheel, look carefully for passing vehicles, bicycles and motorcycles, and exit only when safe."
+- "Turning only the head and not the whole body or the steering wheel" (`15.25`) is a body technique. CA turning moved the same phrase into TURN-GEN-03's note (a0 S3). The shoulder check itself stays, as in CA TURN-GEN-03.
+- Fix: drop the phrase from both actions and statements, and add to both notes: "15.25 adds to turn only the head when looking, not the whole body or the steering wheel." The evidence is unchanged.
+- **Proposed triage: fix as proposed.**
+- **Triage: fixed as proposed** (reviewer decision). GEN-04 now ends "…check the blind spots by looking over the right and left shoulders out of the side windows." GEN-06 now reads "…out of the side windows, look carefully for passing vehicles, bicycles and motorcycles, and exit only when safe." Both notes end with the 15.25 sentence.
+
+**X2. Stay in the vehicle until help arrives (PARK-EMER-12)**
+- "WHEN the DRIVER has stopped because of vehicle trouble, the DRIVER MUST stay in the vehicle until help arrives, UNLESS the vehicle is on a freeway."
+- MTO parking left out "stay in the vehicle" (a0 M10.3) as something a driving model cannot act on. `allow_list.md` keeps the freeway rules (EMER-07, -08, -15, -16) by reviewer decision but does not list EMER-12.
+- Fix: remove EMER-12, and reword EMER-07's note, which names it.
+- **Proposed triage: fix as proposed.** Reviewer's call.
+- **Triage: rejected — reviewer decision, kept.** EMER-12 is unchanged.
+
+**X3. Staying with the vehicle at a yellow curb (PARK-CURB-04)**
+- "WHEN stopped at a yellow painted curb, the DRIVER of a noncommercial vehicle MUST usually stay with the vehicle."
+- Read literally, an occupant action; for a driving model it amounts to not leaving the vehicle unattended at a yellow curb.
+- Fix: none; keep, and record it in `allow_list.md` as close to the human-only test.
+- **Proposed triage: keep.** Reviewer's call.
+- **Triage: kept — reviewer decision.** CURB-04 is unchanged.
+
+**Screened and kept**
+- GEN-07 and GEN-08 (children and animals) and EMER-07, -08, -15, -16: ruled in by reviewer decision (`allow_list.md`).
+- GEN-05 ("turning the head") and PAR-03 ("over the shoulder"): kept, like CA TURN-GEN-04.
+- HILL-01 and HILL-02, "in gear for a manual transmission": selecting a gear when parked, not shifting while driving.
+- PAR-06 and EMER-10: vehicle controls.
 
 ---
 
