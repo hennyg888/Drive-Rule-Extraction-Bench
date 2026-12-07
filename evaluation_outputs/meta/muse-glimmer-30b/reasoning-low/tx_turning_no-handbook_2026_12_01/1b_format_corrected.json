@@ -1,0 +1,278 @@
+{
+ "scope": "turning (right turns, left turns and U-turns, at intersections and elsewhere)",
+ "region": "Texas, United States",
+ "vocabulary": [
+  {
+   "term": "DRIVER",
+   "definition": "The operator of a motor vehicle on a roadway."
+  },
+  {
+   "term": "INTERSECTION",
+   "definition": "The meeting of two or more roadways at grade."
+  },
+  {
+   "term": "ONE-WAY STREET",
+   "definition": "A roadway designated for traffic moving in one direction only."
+  },
+  {
+   "term": "TRAFFIC CONTROL SIGNAL",
+   "definition": "A traffic light operated by a signal device."
+  },
+  {
+   "term": "STOP",
+   "definition": "A complete cessation of movement of a vehicle."
+  },
+  {
+   "term": "PEDESTRIAN",
+   "definition": "A person walking or otherwise moving on foot on a roadway."
+  }
+ ],
+ "rules": [
+  {
+   "id": "TURN-GEN-01",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "01",
+   "title": "Signal before turning",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "intending to turn",
+   "action": "signal intention for at least 100 feet before turning",
+   "unless": "",
+   "statement": "WHEN intending to turn, the DRIVER MUST signal intention for at least 100 feet before turning.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-GEN-02",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "02",
+   "title": "Approach turn in proper lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "intending to turn at an INTERSECTION",
+   "action": "approach the INTERSECTION in the lane designated for the intended turn",
+   "unless": "",
+   "statement": "WHEN intending to turn at an INTERSECTION, the DRIVER MUST approach the INTERSECTION in the lane designated for the intended turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-GEN-03",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "03",
+   "title": "Turn to right side of road",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a turn",
+   "action": "make the turn to the right of the centre of the roadway being entered",
+   "unless": "",
+   "statement": "WHEN making a turn, the DRIVER MUST make the turn to the right of the centre of the roadway being entered.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-RIGHT-01",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "01",
+   "title": "Right on red after stop and yield",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "facing a red signal at an INTERSECTION AND the movement is a right turn AND no sign prohibits a right turn on red",
+   "action": "make a right turn after a STOP and yielding the right of way",
+   "unless": "",
+   "statement": "WHEN facing a red signal at an INTERSECTION AND the movement is a right turn AND no sign prohibits a right turn on red, the DRIVER MAY make a right turn after a STOP and yielding the right of way.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "yielding the right of way",
+     "explanation": "no specific distance or timing given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN-RIGHT-02",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "02",
+   "title": "Right on red prohibited by sign",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a sign prohibits a right turn on red",
+   "action": "make a right turn on a red signal",
+   "unless": "",
+   "statement": "WHEN a sign prohibits a right turn on red, the DRIVER MUST NOT make a right turn on a red signal.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-RIGHT-03",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "03",
+   "title": "Right turn yield to pedestrians",
+   "force": "REQUIREMENT",
+   "modal": "MUST YIELD",
+   "actor": "DRIVER",
+   "when": "making a right turn",
+   "action": "yield the right of way to a PEDESTRIAN in the crosswalk",
+   "unless": "",
+   "statement": "WHEN making a right turn, the DRIVER MUST YIELD the right of way to a PEDESTRIAN in the crosswalk.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-LEFT-01",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "01",
+   "title": "Left turn on red one-way to one-way",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "facing a red signal at an INTERSECTION AND the DRIVER is on a ONE-WAY STREET AND the roadway being entered is a ONE-WAY STREET AND no sign prohibits the turn",
+   "action": "make a left turn after a STOP and yielding the right of way",
+   "unless": "",
+   "statement": "WHEN facing a red signal at an INTERSECTION AND the DRIVER is on a ONE-WAY STREET AND the roadway being entered is a ONE-WAY STREET AND no sign prohibits the turn, the DRIVER MAY make a left turn after a STOP and yielding the right of way.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "yielding the right of way",
+     "explanation": "no specific distance or timing given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN-LEFT-02",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "02",
+   "title": "Left turn on green signal yield to oncoming",
+   "force": "REQUIREMENT",
+   "modal": "MUST YIELD",
+   "actor": "DRIVER",
+   "when": "making a left turn on a green signal",
+   "action": "yield the right of way to oncoming traffic and to PEDESTRIANS",
+   "unless": "",
+   "statement": "WHEN making a left turn on a green signal, the DRIVER MUST YIELD the right of way to oncoming traffic and to PEDESTRIANS.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTURN-01",
+   "topic": "TURN",
+   "group": "UTURN",
+   "number": "01",
+   "title": "U-turn prohibited on curve or hill",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the roadway is on a curve or on a hill",
+   "action": "make a U-turn",
+   "unless": "",
+   "statement": "WHEN the roadway is on a curve or on a hill, the DRIVER MUST NOT make a U-turn.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "on a curve or on a hill",
+     "explanation": "no objective visibility or grade defined"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTURN-02",
+   "topic": "TURN",
+   "group": "UTURN",
+   "number": "02",
+   "title": "U-turn prohibited on bridge or tunnel",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the roadway is on a bridge or in a tunnel",
+   "action": "make a U-turn",
+   "unless": "",
+   "statement": "WHEN the roadway is on a bridge or in a tunnel, the DRIVER MUST NOT make a U-turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTURN-03",
+   "topic": "TURN",
+   "group": "UTURN",
+   "number": "03",
+   "title": "U-turn prohibited where sign posted",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a sign prohibits U-turns",
+   "action": "make a U-turn",
+   "unless": "",
+   "statement": "WHEN a sign prohibits U-turns, the DRIVER MUST NOT make a U-turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTURN-04",
+   "topic": "TURN",
+   "group": "UTURN",
+   "number": "04",
+   "title": "U-turn permitted after stop and yield",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "a U-turn is not prohibited by sign or law",
+   "action": "make a U-turn after a STOP and yielding the right of way",
+   "unless": "",
+   "statement": "WHEN a U-turn is not prohibited by sign or law, the DRIVER MAY make a U-turn after a STOP and yielding the right of way.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "yielding the right of way",
+     "explanation": "no specific distance or timing given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN-ADVICE-01",
+   "topic": "TURN",
+   "group": "ADVICE",
+   "number": "01",
+   "title": "Signal early for turns",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "intending to turn",
+   "action": "signal intention well in advance of the turn",
+   "unless": "",
+   "statement": "WHEN intending to turn, the DRIVER SHOULD signal intention well in advance of the turn.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "well in advance",
+     "explanation": "no specific distance given"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

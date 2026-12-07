@@ -1,0 +1,1270 @@
+{
+ "vocab_map": [
+  {
+   "cand": "DRIVER",
+   "gold": "DRIVER"
+  },
+  {
+   "cand": "PARK",
+   "gold": null
+  },
+  {
+   "cand": "STAND",
+   "gold": null
+  },
+  {
+   "cand": "STOP",
+   "gold": null
+  },
+  {
+   "cand": "HIGHWAY",
+   "gold": null
+  },
+  {
+   "cand": "ROADWAY",
+   "gold": null
+  },
+  {
+   "cand": "FREEWAY",
+   "gold": null
+  },
+  {
+   "cand": "INTERSECTION",
+   "gold": "INTERSECTION"
+  },
+  {
+   "cand": "CROSSWALK",
+   "gold": "CROSSWALK"
+  },
+  {
+   "cand": "CURB EXTENSION",
+   "gold": null
+  },
+  {
+   "cand": "SIDEWALK",
+   "gold": null
+  },
+  {
+   "cand": "SAFETY ZONE",
+   "gold": "SAFETY ZONE"
+  },
+  {
+   "cand": "BUSINESS DISTRICT",
+   "gold": null
+  },
+  {
+   "cand": "RESIDENCE DISTRICT",
+   "gold": null
+  },
+  {
+   "cand": "PEACE OFFICER",
+   "gold": null
+  },
+  {
+   "cand": "OFFICIAL TRAFFIC CONTROL DEVICE",
+   "gold": null
+  },
+  {
+   "cand": "RED CURB",
+   "gold": null
+  },
+  {
+   "cand": "YELLOW CURB",
+   "gold": null
+  },
+  {
+   "cand": "WHITE CURB",
+   "gold": null
+  },
+  {
+   "cand": "GREEN CURB",
+   "gold": null
+  },
+  {
+   "cand": "BLUE CURB",
+   "gold": null
+  },
+  {
+   "cand": "DISABLED PLACARD",
+   "gold": null
+  },
+  {
+   "cand": "DISABLED PARKING SPACE",
+   "gold": null
+  },
+  {
+   "cand": "ACCESS AISLE",
+   "gold": null
+  },
+  {
+   "cand": "FIRE LANE",
+   "gold": null
+  },
+  {
+   "cand": "BIKE LANE",
+   "gold": null
+  },
+  {
+   "cand": "CYCLIST",
+   "gold": null
+  },
+  {
+   "cand": "UNATTENDED",
+   "gold": null
+  }
+ ],
+ "gold": [
+  {
+   "id": "PARK-GEN-01",
+   "status": "partial",
+   "by": [
+    "C55"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C55 allows bike-lane driving only \"entering or leaving that parking\"; gold also excepts \"entering or leaving the road\" and \"turning within 200 feet\"."
+  },
+  {
+   "id": "PARK-GEN-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-GEN-03",
+   "status": "partial",
+   "by": [
+    "C57"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C57 covers only \"pulling away from the curb\"; gold also requires signalling when \"about to pull next to the curb\"."
+  },
+  {
+   "id": "PARK-GEN-04",
+   "status": "partial",
+   "by": [
+    "C54"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C54 checks over the shoulder only \"preparing to parallel PARK\"; gold also requires it when leaving a space or pulling out from the curb."
+  },
+  {
+   "id": "PARK-GEN-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-GEN-06",
+   "status": "partial",
+   "by": [
+    "C50",
+    "C52"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C52 says \"check for approaching CYCLISTS and other traffic\"; gold requires checking blind spots \"over the right and left shoulders\"."
+  },
+  {
+   "id": "PARK-GEN-07",
+   "status": "partial",
+   "by": [
+    "C47"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C47 adds \"significant risk... OR engine running OR keys in ignition\"; gold forbids leaving the child unattended in any case."
+  },
+  {
+   "id": "PARK-GEN-08",
+   "status": "partial",
+   "by": [
+    "C47",
+    "C48"
+   ],
+   "dim": "condition",
+   "type": "scope",
+   "why": "C47 covers only \"child 6 years old or younger\"; gold forbids leaving any \"children or animals\" in a hot vehicle."
+  },
+  {
+   "id": "PARK-PAR-01",
+   "status": "partial",
+   "by": [
+    "C53",
+    "C54"
+   ],
+   "dim": "strength",
+   "type": "strength",
+   "why": "C53 says \"SHOULD find a space at least 3 feet longer\"; gold says \"MUST look for a space\"."
+  },
+  {
+   "id": "PARK-PAR-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-03",
+   "status": "covered",
+   "by": [
+    "C54"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-06",
+   "status": "partial",
+   "by": [
+    "C45",
+    "C46"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C45 requires stopping the engine only when \"standing UNATTENDED on a HIGHWAY\"; gold requires turning off the vehicle after parallel parking."
+  },
+  {
+   "id": "PARK-PAR-07",
+   "status": "partial",
+   "by": [
+    "C3"
+   ],
+   "dim": "strength",
+   "type": "strength",
+   "why": "C3 says \"MUST PARK... within 18 inches of the right-hand curb\"; gold says \"SHOULD end with the vehicle parallel\"."
+  },
+  {
+   "id": "PARK-HILL-01",
+   "status": "covered",
+   "by": [
+    "C46"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-HILL-02",
+   "status": "covered",
+   "by": [
+    "C43",
+    "C46"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-HILL-03",
+   "status": "covered",
+   "by": [
+    "C40",
+    "C42"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-HILL-04",
+   "status": "covered",
+   "by": [
+    "C41"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-HILL-05",
+   "status": "covered",
+   "by": [
+    "C42"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-HILL-06",
+   "status": "partial",
+   "by": [
+    "C41"
+   ],
+   "dim": "strength",
+   "type": "strength",
+   "why": "C41 says \"MUST... roll back slightly until... rests against the curb\"; gold says wheel \"SHOULD gently touch the curb\"."
+  },
+  {
+   "id": "PARK-CURB-01",
+   "status": "partial",
+   "by": [
+    "C31"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C31 adds \"or to deposit mail in an adjacent mailbox\"; gold allows stopping only \"to pick up or drop off passengers\"."
+  },
+  {
+   "id": "PARK-CURB-02",
+   "status": "partial",
+   "by": [
+    "C32",
+    "C2"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C32 adds \"UNLESS the vehicle displays a DISABLED PLACARD\"; gold has no exception to the green-curb time limit."
+  },
+  {
+   "id": "PARK-CURB-03",
+   "status": "covered",
+   "by": [
+    "C29"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-CURB-04",
+   "status": "covered",
+   "by": [
+    "C30"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-CURB-05",
+   "status": "covered",
+   "by": [
+    "C28"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-CURB-06",
+   "status": "covered",
+   "by": [
+    "C34",
+    "C33"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-CURB-07",
+   "status": "covered",
+   "by": [
+    "C28"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PROH-01",
+   "status": "covered",
+   "by": [
+    "C1"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PROH-02",
+   "status": "covered",
+   "by": [
+    "C12"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PROH-03",
+   "status": "partial",
+   "by": [
+    "C16",
+    "C17"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C16 adds \"OR local ordinance permits it\" for driveways; gold forbids parking in front of a driveway without that exception."
+  },
+  {
+   "id": "PARK-PROH-04",
+   "status": "covered",
+   "by": [
+    "C24"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PROH-05",
+   "status": "covered",
+   "by": [
+    "C23"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PROH-06",
+   "status": "covered",
+   "by": [
+    "C35"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PROH-07",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PROH-08",
+   "status": "covered",
+   "by": [
+    "C21",
+    "C22"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PROH-09",
+   "status": "partial",
+   "by": [
+    "C15",
+    "C25"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C25 adds \"UNLESS a licensed DRIVER is seated in the front seat\"; gold has no such exception for fire hydrants."
+  },
+  {
+   "id": "PARK-PROH-10",
+   "status": "partial",
+   "by": [
+    "C13"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C13 adds \"UNLESS a local authority has marked or signed a different distance\"; gold has no such exception."
+  },
+  {
+   "id": "PARK-PROH-11",
+   "status": "covered",
+   "by": [
+    "C14"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PROH-12",
+   "status": "covered",
+   "by": [
+    "C19"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PROH-13",
+   "status": "covered",
+   "by": [
+    "C3",
+    "C8"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PROH-14",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NOSTP-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NOSTP-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NOSTP-03",
+   "status": "covered",
+   "by": [
+    "C12"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NOSTP-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NOSTP-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NOSTP-06",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-03",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-06",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-07",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-08",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-09",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-10",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-11",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-12",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-13",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-14",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-15",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-EMER-16",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  }
+ ],
+ "cand": [
+  {
+   "id": "C1",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C2",
+   "status": "match",
+   "gold": [
+    "PARK-CURB-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C3",
+   "status": "match",
+   "gold": [
+    "PARK-PAR-07",
+    "PARK-PROH-13"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C4",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C5",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C6",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C7",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C8",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-13"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C9",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C10",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C11",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C12",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-02",
+    "PARK-NOSTP-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C13",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-10"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C14",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-11"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C15",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-09"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C16",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C17",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C18",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C19",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-12"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C20",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C21",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-08"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C22",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-08"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C23",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-05"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C24",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C25",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-09"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C26",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C27",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C28",
+   "status": "match",
+   "gold": [
+    "PARK-CURB-05",
+    "PARK-CURB-07"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C29",
+   "status": "match",
+   "gold": [
+    "PARK-CURB-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C30",
+   "status": "match",
+   "gold": [
+    "PARK-CURB-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C31",
+   "status": "match",
+   "gold": [
+    "PARK-CURB-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C32",
+   "status": "match",
+   "gold": [
+    "PARK-CURB-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C33",
+   "status": "match",
+   "gold": [
+    "PARK-CURB-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C34",
+   "status": "match",
+   "gold": [
+    "PARK-CURB-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C35",
+   "status": "match",
+   "gold": [
+    "PARK-PROH-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C36",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C37",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C38",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C39",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C40",
+   "status": "match",
+   "gold": [
+    "PARK-HILL-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C41",
+   "status": "match",
+   "gold": [
+    "PARK-HILL-04",
+    "PARK-HILL-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C42",
+   "status": "match",
+   "gold": [
+    "PARK-HILL-03",
+    "PARK-HILL-05"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C43",
+   "status": "match",
+   "gold": [
+    "PARK-HILL-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C44",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C45",
+   "status": "match",
+   "gold": [
+    "PARK-PAR-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C46",
+   "status": "match",
+   "gold": [
+    "PARK-HILL-01",
+    "PARK-HILL-02",
+    "PARK-PAR-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C47",
+   "status": "match",
+   "gold": [
+    "PARK-GEN-07",
+    "PARK-GEN-08"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C48",
+   "status": "match",
+   "gold": [
+    "PARK-GEN-08"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C49",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C50",
+   "status": "match",
+   "gold": [
+    "PARK-GEN-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C51",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C52",
+   "status": "match",
+   "gold": [
+    "PARK-GEN-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C53",
+   "status": "match",
+   "gold": [
+    "PARK-PAR-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C54",
+   "status": "match",
+   "gold": [
+    "PARK-PAR-01",
+    "PARK-PAR-03",
+    "PARK-GEN-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C55",
+   "status": "match",
+   "gold": [
+    "PARK-GEN-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C56",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C57",
+   "status": "match",
+   "gold": [
+    "PARK-GEN-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  }
+ ],
+ "_warnings": [],
+ "_judge": {
+  "preset": "openrouter/claude-opus-5.5-messages",
+  "run": "20261206-155318-eval-match-all",
+  "how": "batch",
+  "corrected": "evaluation_outputs/anthropic/claude-opus-5.5/ca_parking_no-handbook_2026_11_27/1b_format_corrected.json",
+  "corrected_sha256": "a293581771ba83e3cdb404db7312375be4e6c5bd575cd13e0aada6e610fd7d6f",
+  "gold_set": "gold_set/ca/parking/gold_set.json",
+  "gold_set_sha256": "4d8ff3d6d01b631a2441ec1d37ec942666afdce0e5d20803307cb52fb3d7fc19",
+  "scope_notes": "gold_set/ca/parking/scope_notes.md",
+  "scope_notes_sha256": "a7c1c633577ca364bf0561a15c258c5f18822a8d7f12e7de5cf404c7baeb9035"
+ }
+}

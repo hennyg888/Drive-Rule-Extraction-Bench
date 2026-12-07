@@ -1,0 +1,134 @@
+{
+ "extraction": "extraction_outputs/z-ai/glm-4.6v-flash/thinking/mto_turning_full-corpus_2026_12_04.json",
+ "extractor": "z-ai/glm-4.6v-flash/thinking",
+ "provider": "z-ai",
+ "model": "glm-4.6v-flash",
+ "mode": "thinking",
+ "handbook": "mto",
+ "topic": "turning",
+ "modality": "full-corpus",
+ "date": "2026_12_04",
+ "prompt": "formal-rules",
+ "schema": "prompts/formal-rules/schema.json",
+ "parsed": true,
+ "rules": 6,
+ "vocabulary_terms": 3,
+ "errors": 11,
+ "rule_errors": 7,
+ "set_errors": 4,
+ "rules_with_errors": 3,
+ "format_validity": 0.5,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 1,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN facing a red traffic light at an intersection (unless prohibited by a sign), the DRIVER MAY ONLY come to a complete stop, wait until the way is clear, signal the turn, yield to pedestrians, then proceed.",
+     "actual": "WHEN facing a red traffic light at an intersection (unless prohibited by a sign), the DRIVER MAY ONLY make a right turn after coming to a complete stop and waiting until the way is clear, and yield to pedestrians.",
+     "difference": "«come» → «make a right turn after coming»; «stop, wait» → «stop and waiting»; «signal the turn,» → «and»; … (1 more)",
+     "label": "TURN-PROC-02 (rule 2)"
+    },
+    {
+     "rule": 3,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN moving from a one-way road to another one-way road at a red light (unless prohibited), the DRIVER MAY ONLY come to a complete stop, wait until the way is clear, yield to pedestrians and traffic, then proceed.",
+     "actual": "WHEN moving from a one-way road to another one-way road at a red light (unless prohibited), the DRIVER MAY ONLY make a left turn after coming to a complete stop and waiting until the way is clear, and yield to pedestrians and traffic.",
+     "difference": "«come» → «make a left turn after coming»; «stop, wait» → «stop and waiting»; added «and»; … (1 more)",
+     "label": "TURN-PROC-04 (rule 4)"
+    },
+    {
+     "rule": 5,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN intending to make a U-turn, the DRIVER MUST NOT check for no prohibitory sign, ensure visibility (at least 150 metres in both directions), signal right turn, pull over to the right, stop, signal left turn, proceed when clear, UNLESS not prohibited by a sign, not on a curve, not near a railway crossing/hilltop/bridge/tunnel blocking view.",
+     "actual": "WHEN intending to make a U-turn, the DRIVER MUST NOT make a U-turn if prohibited by a sign, on a curve, near a railway crossing or hilltop, or near a bridge or tunnel blocking view; otherwise, the DRIVER MUST check for no prohibitory sign, ensure visibility (at least 150 metres in both directions), signal right turn, pull over to the right, stop, signal left turn, and proceed when traffic is clear.",
+     "difference": "added «make a U-turn if prohibited by a sign, on a curve, near a railway crossing or hilltop, or near a bridge or tunnel blocking view; otherwise, the DRIVER MUST»; added «and»; «clear, UNLESS not prohibited by a sign, not on a curve, not near a railway crossing/hilltop/bridge/tunnel blocking view.» → «traffic is clear.»",
+     "label": "TURN-PROC-06 (rule 6)"
+    }
+   ],
+   "errors": 3,
+   "rules_affected": 3
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 1,
+     "message": "id is not topic-group-number (TURN-SPEC-02)",
+     "label": "TURN-PROC-02 (rule 2)"
+    },
+    {
+     "rule": 3,
+     "message": "id is not topic-group-number (TURN-SPEC-04)",
+     "label": "TURN-PROC-04 (rule 4)"
+    },
+    {
+     "rule": null,
+     "message": "group PROC is split into 3 separate runs (groups must be contiguous)",
+     "label": "(set)"
+    },
+    {
+     "rule": null,
+     "message": "group SPEC is split into 2 separate runs (groups must be contiguous)",
+     "label": "(set)"
+    },
+    {
+     "rule": null,
+     "message": "group PROC: numbers 01, 03, 05, 06 (expected 01, 02, 03, 04)",
+     "label": "(set)"
+    },
+    {
+     "rule": null,
+     "message": "group SPEC: numbers 02, 04 (expected 01, 02)",
+     "label": "(set)"
+    }
+   ],
+   "errors": 6,
+   "rules_affected": 2
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 1,
+     "message": "force INSTRUCTION does not allow modal MAY ONLY (allowed: MUST, MUST NOT)",
+     "label": "TURN-PROC-02 (rule 2)"
+    },
+    {
+     "rule": 3,
+     "message": "force INSTRUCTION does not allow modal MAY ONLY (allowed: MUST, MUST NOT)",
+     "label": "TURN-PROC-04 (rule 4)"
+    }
+   ],
+   "errors": 2,
+   "rules_affected": 2
+  },
+  "6. Evidence": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:19:00",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

@@ -1,0 +1,299 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "vocabulary": [
+  {
+   "term": "DRIVER",
+   "definition": "The person operating a motor vehicle.",
+   "evidence": []
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver who is overtaking or passing another vehicle.",
+   "evidence": []
+  },
+  {
+   "term": "PASSED VEHICLE",
+   "definition": "The vehicle that the PASSER is overtaking or passing.",
+   "evidence": []
+  },
+  {
+   "term": "NO PASSING ZONE",
+   "definition": "A section of road where passing is prohibited, indicated by signs or pavement markings such as solid yellow lines or 'DO NOT PASS' signs.",
+   "evidence": [
+    "7.19",
+    "6.120",
+    "6.129"
+   ]
+  },
+  {
+   "term": "BLIND SPOT",
+   "definition": "An area around a vehicle that cannot be seen in the rearview or side mirrors.",
+   "evidence": [
+    "7.54",
+    "16.15"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "OVRT-GEN-01",
+   "topic": "OVRT",
+   "group": "GEN",
+   "number": "01",
+   "title": "Keep to the right except when passing",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "driving on a two-lane road",
+   "action": "keep to the right side of the road",
+   "unless": "passing another vehicle OR driving on a one-way street OR the right side of the road is blocked",
+   "statement": "WHEN driving on a two-lane road, the DRIVER MUST keep to the right side of the road, UNLESS passing another vehicle OR driving on a one-way street OR the right side of the road is blocked.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.24",
+    "7.25",
+    "7.26",
+    "7.27"
+   ]
+  },
+  {
+   "id": "OVRT-LOC-01",
+   "topic": "OVRT",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing in restricted areas",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "in a NO PASSING ZONE OR within 100 feet of an intersection OR crossing a railroad crossing OR on a hill or curve with limited vision OR within 100 feet of a bridge, viaduct, or tunnel OR on a road with two or more lanes in each direction",
+   "action": "drive on the left side of the road to pass",
+   "unless": "",
+   "statement": "WHEN in a NO PASSING ZONE OR within 100 feet of an intersection OR crossing a railroad crossing OR on a hill or curve with limited vision OR within 100 feet of a bridge, viaduct, or tunnel OR on a road with two or more lanes in each direction, the DRIVER MUST NOT drive on the left side of the road to pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.19",
+    "7.20",
+    "7.21",
+    "7.22",
+    "7.23"
+   ]
+  },
+  {
+   "id": "OVRT-PROC-01",
+   "topic": "OVRT",
+   "group": "PROC",
+   "number": "01",
+   "title": "Check clearance before passing",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "preparing to pass on a two-lane road",
+   "action": "make certain the way is clear AND check the rearview mirror, side mirrors, and blind spot AND turn on the left turn signal",
+   "unless": "",
+   "statement": "WHEN preparing to pass on a two-lane road, the PASSER MUST make certain the way is clear AND check the rearview mirror, side mirrors, and blind spot AND turn on the left turn signal.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the way is clear",
+     "explanation": "Does not specify exact distance or time gap required"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.30",
+    "7.31",
+    "7.35"
+   ]
+  },
+  {
+   "id": "OVRT-PROC-02",
+   "topic": "OVRT",
+   "group": "PROC",
+   "number": "02",
+   "title": "Complete pass safely",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing on a two-lane road",
+   "action": "have enough time and space to overtake the PASSED VEHICLE and return to the right lane before an approaching car comes within 200 feet AND wait until the PASSED VEHICLE is visible in the rearview mirror before returning to the right lane",
+   "unless": "",
+   "statement": "WHEN passing on a two-lane road, the PASSER MUST have enough time and space to overtake the PASSED VEHICLE and return to the right lane before an approaching car comes within 200 feet AND wait until the PASSED VEHICLE is visible in the rearview mirror before returning to the right lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.36",
+    "7.38"
+   ]
+  },
+  {
+   "id": "OVRT-SIDE-01",
+   "topic": "OVRT",
+   "group": "SIDE",
+   "number": "01",
+   "title": "Passing on the right conditions",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "conditions permit safe passage on the right",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN conditions permit safe passage on the right, the DRIVER MAY pass on the right.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "conditions permit safe passage",
+     "explanation": "General safety condition without specific metrics"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.42"
+   ]
+  },
+  {
+   "id": "OVRT-SIDE-02",
+   "topic": "OVRT",
+   "group": "SIDE",
+   "number": "02",
+   "title": "Prohibition on passing off-pavement",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "passing on the right",
+   "action": "drive off the paved portion of the highway",
+   "unless": "",
+   "statement": "WHEN passing on the right, the DRIVER MUST NOT drive off the paved portion of the highway.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.46"
+   ]
+  },
+  {
+   "id": "OVRT-BEING-01",
+   "topic": "OVRT",
+   "group": "BEING",
+   "number": "01",
+   "title": "Behavior when being passed",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "being passed by another vehicle",
+   "action": "increase speed",
+   "unless": "",
+   "statement": "WHEN being passed by another vehicle, the DRIVER MUST NOT increase speed.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.48"
+   ]
+  },
+  {
+   "id": "OVRT-BEING-02",
+   "topic": "OVRT",
+   "group": "BEING",
+   "number": "02",
+   "title": "Move right when being passed",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "being passed on the left on unmarked lanes",
+   "action": "safely move as far to the right as possible",
+   "unless": "",
+   "statement": "WHEN being passed on the left on unmarked lanes, the DRIVER SHOULD safely move as far to the right as possible.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.50"
+   ]
+  },
+  {
+   "id": "OVRT-SPOT-01",
+   "topic": "OVRT",
+   "group": "SPOT",
+   "number": "01",
+   "title": "Avoid lingering in blind spots",
+   "force": "ADVICE",
+   "modal": "SHOULD NOT",
+   "actor": "PASSER",
+   "when": "passing another vehicle",
+   "action": "linger in the other driver's BLIND SPOT",
+   "unless": "",
+   "statement": "WHEN passing another vehicle, the PASSER SHOULD NOT linger in the other driver's BLIND SPOT.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.53"
+   ]
+  },
+  {
+   "id": "OVRT-TRUCK-01",
+   "topic": "OVRT",
+   "group": "TRUCK",
+   "number": "01",
+   "title": "Passing trucks: complete quickly",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "PASSER",
+   "when": "passing a truck",
+   "action": "complete the pass as quickly as possible AND not stay alongside the truck",
+   "unless": "",
+   "statement": "WHEN passing a truck, the PASSER SHOULD complete the pass as quickly as possible AND not stay alongside the truck.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.113"
+   ]
+  },
+  {
+   "id": "OVRT-TRUCK-02",
+   "topic": "OVRT",
+   "group": "TRUCK",
+   "number": "02",
+   "title": "Returning to lane after passing truck",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "after passing a truck",
+   "action": "move back only when the entire front of the truck is visible in the rearview mirror",
+   "unless": "",
+   "statement": "WHEN after passing a truck, the PASSER MUST move back only when the entire front of the truck is visible in the rearview mirror.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.114"
+   ]
+  },
+  {
+   "id": "OVRT-MOTO-01",
+   "topic": "OVRT",
+   "group": "MOTO",
+   "number": "01",
+   "title": "Following distance for motorcycles",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "following a motorcycle",
+   "action": "allow at least four to six seconds of following distance",
+   "unless": "",
+   "statement": "WHEN following a motorcycle, the DRIVER SHOULD allow at least four to six seconds of following distance.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.162"
+   ]
+  }
+ ]
+}

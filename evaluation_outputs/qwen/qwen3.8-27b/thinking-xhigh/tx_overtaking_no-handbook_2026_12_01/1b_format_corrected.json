@@ -1,0 +1,677 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "region": "Texas, United States",
+ "vocabulary": [
+  {
+   "term": "DRIVER",
+   "definition": "The person legally operating a vehicle on a highway, for whom the rule assigns the action."
+  },
+  {
+   "term": "SCHOOL BUS",
+   "definition": "A vehicle operated as a school bus under the applicable law, with the required red flashing lights and stop-sign arm for loading or unloading children."
+  },
+  {
+   "term": "BICYCLIST",
+   "definition": "A person riding a bicycle on a highway."
+  },
+  {
+   "term": "BICYCLE LANE",
+   "definition": "A lane of the roadway designated exclusively for bicycle traffic by signs or pavement markings."
+  },
+  {
+   "term": "LEFT TURN LANE",
+   "definition": "A lane designated by signs or markings for making left turns, not for through traffic."
+  },
+  {
+   "term": "NO PASSING ZONE",
+   "definition": "A section of roadway indicated by a no-passing sign or by pavement markings on which passing is prohibited."
+  },
+  {
+   "term": "CENTER LINE",
+   "definition": "A pavement marking in or near the center of a two-way roadway separating traffic moving in opposite directions."
+  },
+  {
+   "term": "SOLID YELLOW LINE",
+   "definition": "A continuous yellow center line."
+  },
+  {
+   "term": "BROKEN YELLOW LINE",
+   "definition": "A dashed yellow center line."
+  },
+  {
+   "term": "DOUBLE SOLID YELLOW LINE",
+   "definition": "Two continuous yellow center lines separated by a small gap."
+  },
+  {
+   "term": "SOLID WHITE LINE",
+   "definition": "A continuous white lane line."
+  },
+  {
+   "term": "BROKEN WHITE LINE",
+   "definition": "A dashed white lane line."
+  },
+  {
+   "term": "DIVIDED HIGHWAY",
+   "definition": "A highway whose directions of travel are physically separated by a median, barrier, or other physical separation."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-GEN-01",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "01",
+   "title": "General passing limit",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER intends to pass another vehicle in the same direction",
+   "action": "pass the vehicle",
+   "unless": "the speed of the vehicle being passed is less than the speed of the DRIVER's vehicle AND the pass can be completed safely without interfering with other traffic",
+   "statement": "WHEN the DRIVER intends to pass another vehicle in the same direction, the DRIVER MUST NOT pass the vehicle UNLESS the speed of the vehicle being passed is less than the speed of the DRIVER's vehicle AND the pass can be completed safely without interfering with other traffic.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the pass can be completed safely without interfering with other traffic",
+     "explanation": "no objective distance, time, or speed-differential standard is given"
+    }
+   ],
+   "note": "Texas treats safe passing as a general limitation on overtaking."
+  },
+  {
+   "id": "PASS-GEN-02",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "02",
+   "title": "Signal for lane change",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "the DRIVER changes lanes to pass another vehicle",
+   "action": "signal by a hand or arm signal or by a turn signal for the last 100 feet before the lane change",
+   "unless": "",
+   "statement": "WHEN the DRIVER changes lanes to pass another vehicle, the DRIVER MUST signal by a hand or arm signal or by a turn signal for the last 100 feet before the lane change.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Texas requires the signal for the last 100 feet before the lane change."
+  },
+  {
+   "id": "PASS-GEN-03",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "03",
+   "title": "Oncoming vehicle limit",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a vehicle is approaching from the opposite direction AND the DRIVER intends to pass another vehicle in the same direction",
+   "action": "pass the vehicle",
+   "unless": "the pass can be completed before reaching the approaching vehicle",
+   "statement": "WHEN a vehicle is approaching from the opposite direction AND the DRIVER intends to pass another vehicle in the same direction, the DRIVER MUST NOT pass the vehicle UNLESS the pass can be completed before reaching the approaching vehicle.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the pass can be completed before reaching the approaching vehicle",
+     "explanation": "no closing-speed or distance standard is given"
+    }
+   ],
+   "note": "This is the practical oncoming-traffic limit; the general safe-passing rule also applies."
+  },
+  {
+   "id": "PASS-GEN-04",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "04",
+   "title": "No passing in a left turn lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER is in a LEFT TURN LANE",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN the DRIVER is in a LEFT TURN LANE, the DRIVER MUST NOT pass another vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "A left turn lane is for turning, not for through traffic or passing."
+  },
+  {
+   "id": "PASS-GEN-05",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "05",
+   "title": "No passing on the shoulder",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "passing another vehicle would require driving on the shoulder of the highway",
+   "action": "pass the vehicle by driving on the shoulder",
+   "unless": "",
+   "statement": "WHEN passing another vehicle would require driving on the shoulder of the highway, the DRIVER MUST NOT pass the vehicle by driving on the shoulder.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Texas generally prohibits driving on the shoulder except when stopped or in an emergency."
+  },
+  {
+   "id": "PASS-SIDE-01",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "01",
+   "title": "Pass on the left on two-lane roads",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "the DRIVER passes a vehicle proceeding in the same direction on a highway with one lane for each direction",
+   "action": "pass the vehicle on the left",
+   "unless": "",
+   "statement": "WHEN the DRIVER passes a vehicle proceeding in the same direction on a highway with one lane for each direction, the DRIVER MUST pass the vehicle on the left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "This is the default side for passing on a two-lane, two-way highway."
+  },
+  {
+   "id": "PASS-SIDE-02",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "02",
+   "title": "Passing on the right restriction",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER intends to pass another vehicle in the same direction on the right",
+   "action": "pass the vehicle on the right",
+   "unless": "the DRIVER is in a lane or portion of the highway to the right of the vehicle being passed AND the lane or portion is reserved for traffic moving in the same direction as the DRIVER AND the pass can be completed safely",
+   "statement": "WHEN the DRIVER intends to pass another vehicle in the same direction on the right, the DRIVER MUST NOT pass the vehicle on the right UNLESS the DRIVER is in a lane or portion of the highway to the right of the vehicle being passed AND the lane or portion is reserved for traffic moving in the same direction as the DRIVER AND the pass can be completed safely.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the pass can be completed safely",
+     "explanation": "no objective standard is given"
+    }
+   ],
+   "note": "Texas permits passing on the right only in a lawful same-direction lane or portion to the right of the vehicle being passed."
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Return lane only when seen",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER is completing a pass AND the DRIVER is returning to the original lane",
+   "action": "return to the original lane until the vehicle being passed can be seen in the rearview mirror",
+   "unless": "",
+   "statement": "WHEN the DRIVER is completing a pass AND the DRIVER is returning to the original lane, the DRIVER MUST NOT return to the original lane until the vehicle being passed can be seen in the rearview mirror.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "can be seen in the rearview mirror",
+     "explanation": "mirror type, angle, and required size of image are not defined"
+    }
+   ],
+   "note": "Texas driver's handbook instruction, not a statutory penalty rule."
+  },
+  {
+   "id": "PASS-PROC-02",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "02",
+   "title": "Do not stop in the passing lane",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER is passing another vehicle",
+   "action": "stop the vehicle in the passing lane",
+   "unless": "an emergency requires stopping",
+   "statement": "WHEN the DRIVER is passing another vehicle, the DRIVER MUST NOT stop the vehicle in the passing lane UNLESS an emergency requires stopping.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "an emergency requires stopping",
+     "explanation": "the scope of emergency is not defined"
+    }
+   ],
+   "note": "Handbook instruction; emergency stopping is permitted by general emergency rules."
+  },
+  {
+   "id": "PASS-MARK-01",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "01",
+   "title": "Solid yellow line on driver's side",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the CENTER LINE on the DRIVER's side is a SOLID YELLOW LINE",
+   "action": "pass a vehicle proceeding in the same direction by crossing the CENTER LINE",
+   "unless": "",
+   "statement": "WHEN the CENTER LINE on the DRIVER's side is a SOLID YELLOW LINE, the DRIVER MUST NOT pass a vehicle proceeding in the same direction by crossing the CENTER LINE.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "A solid yellow line on the driver's side indicates a no-passing zone."
+  },
+  {
+   "id": "PASS-MARK-02",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "02",
+   "title": "Double solid yellow line",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the CENTER LINE is a DOUBLE SOLID YELLOW LINE",
+   "action": "pass a vehicle proceeding in the same direction by crossing the CENTER LINE",
+   "unless": "",
+   "statement": "WHEN the CENTER LINE is a DOUBLE SOLID YELLOW LINE, the DRIVER MUST NOT pass a vehicle proceeding in the same direction by crossing the CENTER LINE.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Crossing a double solid yellow line may be allowed for turns, but not for passing."
+  },
+  {
+   "id": "PASS-MARK-03",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "03",
+   "title": "Broken yellow line on driver's side",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "the CENTER LINE on the DRIVER's side is a BROKEN YELLOW LINE AND the opposite lane is clear AND the pass can be completed safely",
+   "action": "pass a vehicle proceeding in the same direction on the left",
+   "unless": "",
+   "statement": "WHEN the CENTER LINE on the DRIVER's side is a BROKEN YELLOW LINE AND the opposite lane is clear AND the pass can be completed safely, the DRIVER MAY pass a vehicle proceeding in the same direction on the left.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the opposite lane is clear",
+     "explanation": "no gap or sight distance is given"
+    },
+    {
+     "term": "the pass can be completed safely",
+     "explanation": "no objective standard is given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-04",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "04",
+   "title": "Solid white lane line",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the lane line to the left of the DRIVER's lane is a SOLID WHITE LINE",
+   "action": "pass a vehicle by crossing the SOLID WHITE LINE",
+   "unless": "",
+   "statement": "WHEN the lane line to the left of the DRIVER's lane is a SOLID WHITE LINE, the DRIVER MUST NOT pass a vehicle by crossing the SOLID WHITE LINE.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Texas generally prohibits crossing a solid white line; turning or other local exceptions may apply."
+  },
+  {
+   "id": "PASS-MARK-05",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "05",
+   "title": "Broken white lane line",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "the lane line to the left of the DRIVER's lane is a BROKEN WHITE LINE AND the adjacent lane is for traffic moving in the same direction AND the pass can be completed safely",
+   "action": "pass a vehicle in the adjacent lane",
+   "unless": "",
+   "statement": "WHEN the lane line to the left of the DRIVER's lane is a BROKEN WHITE LINE AND the adjacent lane is for traffic moving in the same direction AND the pass can be completed safely, the DRIVER MAY pass a vehicle in the adjacent lane.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the pass can be completed safely",
+     "explanation": "no objective standard is given"
+    }
+   ],
+   "note": "This is the normal lane-change permission on multi-lane roadways."
+  },
+  {
+   "id": "PASS-MARK-06",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "06",
+   "title": "No-passing zone",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a NO PASSING ZONE is in effect",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN a NO PASSING ZONE is in effect, the DRIVER MUST NOT pass another vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "A no-passing zone may be shown by a sign and/or pavement markings; signs may limit vehicle classes."
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing near an intersection",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER is within 200 feet of an intersection",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN the DRIVER is within 200 feet of an intersection, the DRIVER MUST NOT pass another vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "No passing near a railroad crossing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER is within 100 feet of a railroad crossing",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN the DRIVER is within 100 feet of a railroad crossing, the DRIVER MUST NOT pass another vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-03",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "03",
+   "title": "No passing on limited-view hill or curve",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER is on a hill or curve where the view is less than 500 feet",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN the DRIVER is on a hill or curve where the view is less than 500 feet, the DRIVER MUST NOT pass another vehicle.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the view is less than 500 feet",
+     "explanation": "the method for measuring view is not defined"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-04",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "04",
+   "title": "No passing near signals or stop signs",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER is within 100 feet of the nearest end of an overhead or stand-mounted traffic signal or stop sign",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN the DRIVER is within 100 feet of the nearest end of an overhead or stand-mounted traffic signal or stop sign, the DRIVER MUST NOT pass another vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-05",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "05",
+   "title": "No passing a vehicle stopped for a pedestrian",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a vehicle is stopped at a crosswalk or sidewalk crossing to yield the right-of-way to a pedestrian",
+   "action": "pass the vehicle",
+   "unless": "",
+   "statement": "WHEN a vehicle is stopped at a crosswalk or sidewalk crossing to yield the right-of-way to a pedestrian, the DRIVER MUST NOT pass the vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Texas prohibits passing a vehicle stopped to yield to a pedestrian at a crosswalk or sidewalk crossing."
+  },
+  {
+   "id": "PASS-LOC-06",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "06",
+   "title": "No passing a vehicle stopped at a railroad crossing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a vehicle is stopped at a railroad crossing",
+   "action": "pass the vehicle",
+   "unless": "",
+   "statement": "WHEN a vehicle is stopped at a railroad crossing, the DRIVER MUST NOT pass the vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Texas prohibits passing a vehicle stopped at a railroad crossing."
+  },
+  {
+   "id": "PASS-USER-01",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "01",
+   "title": "School bus: stop from behind",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from behind the SCHOOL BUS",
+   "action": "stop and remain stopped until the red lights stop flashing and the stop-sign arm is withdrawn",
+   "unless": "",
+   "statement": "WHEN a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from behind the SCHOOL BUS, the DRIVER MUST stop and remain stopped until the red lights stop flashing and the stop-sign arm is withdrawn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Texas requires stopping for a stopped school bus with red lights and stop-sign arm from behind on any highway."
+  },
+  {
+   "id": "PASS-USER-02",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "02",
+   "title": "School bus: no pass from behind",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from behind the SCHOOL BUS",
+   "action": "pass the SCHOOL BUS",
+   "unless": "the red lights have stopped flashing AND the stop-sign arm has been withdrawn",
+   "statement": "WHEN a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from behind the SCHOOL BUS, the DRIVER MUST NOT pass the SCHOOL BUS UNLESS the red lights have stopped flashing AND the stop-sign arm has been withdrawn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-03",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "03",
+   "title": "School bus: stop from front on undivided highway",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from the front of the SCHOOL BUS on a highway that is not a DIVIDED HIGHWAY",
+   "action": "stop and remain stopped until the red lights stop flashing and the stop-sign arm is withdrawn",
+   "unless": "",
+   "statement": "WHEN a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from the front of the SCHOOL BUS on a highway that is not a DIVIDED HIGHWAY, the DRIVER MUST stop and remain stopped until the red lights stop flashing and the stop-sign arm is withdrawn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "On an undivided highway, vehicles approaching from the front must also stop."
+  },
+  {
+   "id": "PASS-USER-04",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "04",
+   "title": "School bus: no pass from front on undivided highway",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from the front of the SCHOOL BUS on a highway that is not a DIVIDED HIGHWAY",
+   "action": "pass the SCHOOL BUS",
+   "unless": "the red lights have stopped flashing AND the stop-sign arm has been withdrawn",
+   "statement": "WHEN a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from the front of the SCHOOL BUS on a highway that is not a DIVIDED HIGHWAY, the DRIVER MUST NOT pass the SCHOOL BUS UNLESS the red lights have stopped flashing AND the stop-sign arm has been withdrawn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-05",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "05",
+   "title": "School bus: front on divided highway",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from the front of the SCHOOL BUS on a DIVIDED HIGHWAY AND the pass can be completed safely",
+   "action": "pass the SCHOOL BUS",
+   "unless": "",
+   "statement": "WHEN a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from the front of the SCHOOL BUS on a DIVIDED HIGHWAY AND the pass can be completed safely, the DRIVER MAY pass the SCHOOL BUS.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the pass can be completed safely",
+     "explanation": "no objective standard is given"
+    }
+   ],
+   "note": "On a divided highway, vehicles approaching from the front are not required to stop, but must still pass safely."
+  },
+  {
+   "id": "PASS-USER-06",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "06",
+   "title": "Bicyclist: three feet",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "the DRIVER of a motor vehicle overtakes and passes a BICYCLIST proceeding in the same direction",
+   "action": "keep at least 3 feet between the vehicle and the BICYCLIST",
+   "unless": "",
+   "statement": "WHEN the DRIVER of a motor vehicle overtakes and passes a BICYCLIST proceeding in the same direction, the DRIVER of a motor vehicle MUST keep at least 3 feet between the vehicle and the BICYCLIST.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Texas sets a minimum 3-foot passing distance for bicycles."
+  },
+  {
+   "id": "PASS-USER-07",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "07",
+   "title": "Bicyclist: no resume lane until pass complete",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "the DRIVER of a motor vehicle overtakes and passes a BICYCLIST proceeding in the same direction",
+   "action": "resume travel in the same lane as the BICYCLIST until the pass is complete",
+   "unless": "",
+   "statement": "WHEN the DRIVER of a motor vehicle overtakes and passes a BICYCLIST proceeding in the same direction, the DRIVER of a motor vehicle MUST NOT resume travel in the same lane as the BICYCLIST until the pass is complete.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "until the pass is complete",
+     "explanation": "the exact point of completion is not defined"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-08",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "08",
+   "title": "Bicyclist: no pass in bicycle lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "a BICYCLIST is proceeding in a BICYCLE LANE AND the DRIVER of a motor vehicle intends to pass the BICYCLIST in that BICYCLE LANE",
+   "action": "pass the BICYCLIST in the BICYCLE LANE",
+   "unless": "",
+   "statement": "WHEN a BICYCLIST is proceeding in a BICYCLE LANE AND the DRIVER of a motor vehicle intends to pass the BICYCLIST in that BICYCLE LANE, the DRIVER of a motor vehicle MUST NOT pass the BICYCLIST in the BICYCLE LANE.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Keep right when being passed",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "another vehicle is passing the DRIVER's vehicle",
+   "action": "keep to the right until the pass is complete",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing the DRIVER's vehicle, the DRIVER MUST keep to the right until the pass is complete.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "until the pass is complete",
+     "explanation": "the exact point of completion is not defined"
+    }
+   ],
+   "note": "Texas requires the vehicle being passed to keep to the right until the pass is complete."
+  },
+  {
+   "id": "PASS-BEING-02",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "02",
+   "title": "No speed increase when being passed",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "another vehicle is passing the DRIVER's vehicle",
+   "action": "increase the speed of the vehicle until the pass is complete",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing the DRIVER's vehicle, the DRIVER MUST NOT increase the speed of the vehicle until the pass is complete.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "until the pass is complete",
+     "explanation": "the exact point of completion is not defined"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-03",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "03",
+   "title": "Keep rightmost lane on multi-lane roads",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "the highway has more than one lane for traffic moving in the same direction as the DRIVER",
+   "action": "keep to the rightmost lane",
+   "unless": "the DRIVER is passing another vehicle OR the DRIVER is preparing to turn left OR the rightmost lane is closed",
+   "statement": "WHEN the highway has more than one lane for traffic moving in the same direction as the DRIVER, the DRIVER MUST keep to the rightmost lane UNLESS the DRIVER is passing another vehicle OR the DRIVER is preparing to turn left OR the rightmost lane is closed.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "preparing to turn left",
+     "explanation": "the point at which a turn is prepared is not defined"
+    },
+    {
+     "term": "the rightmost lane is closed",
+     "explanation": "closed condition is not defined"
+    }
+   ],
+   "note": "Texas keep-right-except-to-pass-or-turn-left rule; local lane-use restrictions can add limits."
+  }
+ ]
+}

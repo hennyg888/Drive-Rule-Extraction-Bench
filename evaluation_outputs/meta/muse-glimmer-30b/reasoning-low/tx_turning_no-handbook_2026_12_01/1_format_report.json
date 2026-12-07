@@ -1,0 +1,112 @@
+{
+ "extraction": "extraction_outputs/meta/muse-glimmer-30b/reasoning-low/tx_turning_no-handbook_2026_12_01.json",
+ "extractor": "meta/muse-glimmer-30b/reasoning-low",
+ "provider": "meta",
+ "model": "muse-glimmer-30b",
+ "mode": "reasoning-low",
+ "handbook": "tx",
+ "topic": "turning",
+ "modality": "no-handbook",
+ "date": "2026_12_01",
+ "prompt": "no-handbook-rules",
+ "schema": "prompts/no-handbook-rules/schema.json",
+ "parsed": true,
+ "rules": 13,
+ "vocabulary_terms": 6,
+ "errors": 7,
+ "rule_errors": 7,
+ "set_errors": 0,
+ "rules_with_errors": 3,
+ "format_validity": 0.7692,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 5,
+     "message": "modal: \"MUST YIELD\" is not one of MUST, MUST NOT, SHOULD, SHOULD NOT, MAY, MAY ONLY",
+     "label": "TURN-RIGHT-03 (rule 6)"
+    },
+    {
+     "rule": 7,
+     "message": "modal: \"MUST YIELD\" is not one of MUST, MUST NOT, SHOULD, SHOULD NOT, MAY, MAY ONLY",
+     "label": "TURN-LEFT-02 (rule 8)"
+    }
+   ],
+   "errors": 2,
+   "rules_affected": 2
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 5,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN making a right turn, the DRIVER MUST YIELD yield the right of way to a PEDESTRIAN in the crosswalk.",
+     "actual": "WHEN making a right turn, the DRIVER MUST YIELD the right of way to a PEDESTRIAN in the crosswalk.",
+     "difference": "dropped «yield»",
+     "label": "TURN-RIGHT-03 (rule 6)"
+    },
+    {
+     "rule": 7,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN making a left turn on a green signal, the DRIVER MUST YIELD yield the right of way to oncoming traffic and to PEDESTRIANS.",
+     "actual": "WHEN making a left turn on a green signal, the DRIVER MUST YIELD the right of way to oncoming traffic and to PEDESTRIANS.",
+     "difference": "dropped «yield»",
+     "label": "TURN-LEFT-02 (rule 8)"
+    }
+   ],
+   "errors": 2,
+   "rules_affected": 2
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 12,
+     "message": "group code 'ADVICE' is not 2-5 capital letters",
+     "label": "TURN-ADVICE-01 (rule 13)"
+    }
+   ],
+   "errors": 1,
+   "rules_affected": 1
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 5,
+     "message": "force REQUIREMENT does not allow modal MUST YIELD (allowed: MUST, MUST NOT)",
+     "label": "TURN-RIGHT-03 (rule 6)"
+    },
+    {
+     "rule": 7,
+     "message": "force REQUIREMENT does not allow modal MUST YIELD (allowed: MUST, MUST NOT)",
+     "label": "TURN-LEFT-02 (rule 8)"
+    }
+   ],
+   "errors": 2,
+   "rules_affected": 2
+  },
+  "6. Evidence": {
+   "applicable": false,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:18:55",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

@@ -1,0 +1,218 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "vocabulary": [
+  {
+   "term": "PASS",
+   "definition": "Changing lanes to move past a slower vehicle, then returning to the original lane.",
+   "evidence": [
+    "10.14"
+   ]
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver making a PASS.",
+   "evidence": []
+  },
+  {
+   "term": "PEDESTRIAN CROSSOVER",
+   "definition": "Designated area for pedestrians to cross, marked by specific pavement markings.",
+   "evidence": [
+    "21.16"
+   ]
+  },
+  {
+   "term": "CYCLIST",
+   "definition": "A person riding a bicycle or limited-speed motorcycle/moped.",
+   "evidence": [
+    "6.24"
+   ]
+  },
+  {
+   "term": "STREETCAR",
+   "definition": "A public transit vehicle that runs on rails.",
+   "evidence": [
+    "10.42"
+   ]
+  },
+  {
+   "term": "LEFT-TURNING VEHICLE",
+   "definition": "A vehicle intending to turn left at an intersection.",
+   "evidence": [
+    "10.39"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-GEN-01",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "01",
+   "title": "Prohibition against unsafe passing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "passing another vehicle",
+   "action": "overtake and pass",
+   "unless": "it is safe to do so",
+   "statement": "WHEN passing another vehicle, the DRIVER MUST NOT overtake and pass unless it is safe to do so.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "it is safe to do so",
+     "explanation": "no specific criteria given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "10.15"
+   ]
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Required signaling and checks before passing",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "preparing to pass another vehicle",
+   "action": "use the left-turn signal, check mirrors and blind spots, and ensure the way is clear",
+   "unless": "",
+   "statement": "WHEN preparing to pass another vehicle, the DRIVER MUST use the left-turn signal, check mirrors and blind spots, and ensure the way is clear.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.17"
+   ]
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing within 30 metres of a pedestrian crossover",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 30 metres of a PEDESTRIAN CROSSOVER",
+   "action": "pass any vehicle",
+   "unless": "",
+   "statement": "WHEN within 30 metres of a PEDESTRIAN CROSSOVER, the PASSER MUST NOT pass any vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.22",
+    "8.37"
+   ]
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "No passing left of centreline within 30 metres of a bridge, viaduct or tunnel",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 30 metres of a bridge, viaduct or tunnel",
+   "action": "pass left of the centreline",
+   "unless": "",
+   "statement": "WHEN within 30 metres of a bridge, viaduct or tunnel, the PASSER MUST NOT pass left of the centreline.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.22"
+   ]
+  },
+  {
+   "id": "PASS-LOC-03",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "03",
+   "title": "No passing on crests of hills or curves with obstructed vision",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "approaching the crest of a hill or on a curve where vision of oncoming traffic is obstructed",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN approaching the crest of a hill or on a curve where vision of oncoming traffic is obstructed, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.22"
+   ]
+  },
+  {
+   "id": "PASS-SIDE-01",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "01",
+   "title": "Passing on the right allowed on multi-lane/one-way roads or when overtaking a streetcar/left-turning vehicle",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "on multi-lane or one-way roads OR overtaking a STREETCAR or a left-turning vehicle",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN on multi-lane or one-way roads OR overtaking a STREETCAR or a left-turning vehicle, the DRIVER MAY pass on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.39"
+   ]
+  },
+  {
+   "id": "PASS-USER-01",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "01",
+   "title": "Minimum distance when passing cyclists",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "passing a CYCLIST",
+   "action": "keep at least 1 metre between the vehicle and the CYCLIST, where practical",
+   "unless": "",
+   "statement": "WHEN passing a CYCLIST, the DRIVER of a motor vehicle MUST keep at least 1 metre between the vehicle and the CYCLIST, where practical.",
+   "penalty": "A fine and two demerit points.",
+   "vague_terms": [
+    {
+     "term": "where practical",
+     "explanation": "does not specify when 1 metre is impractical"
+    }
+   ],
+   "note": "The same block states the penalty, and advises changing lanes to pass whenever possible; that is a separate ADVICE rule. It also points to Diagram 2-11, which is not given.",
+   "evidence": [
+    "6.32"
+   ]
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Move to the right to allow faster traffic to pass",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "being passed by faster traffic",
+   "action": "move to the right to allow the faster traffic to pass",
+   "unless": "",
+   "statement": "WHEN being passed by faster traffic, the DRIVER SHOULD move to the right to allow the faster traffic to pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.25"
+   ]
+  }
+ ]
+}

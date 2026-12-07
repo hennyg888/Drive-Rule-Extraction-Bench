@@ -1,0 +1,748 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "vocabulary": [
+  {
+   "term": "PASS",
+   "definition": "The act of overtaking another vehicle.",
+   "evidence": [
+    "16.106"
+   ]
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver who is performing a PASS.",
+   "evidence": []
+  },
+  {
+   "term": "PASSING VEHICLE",
+   "definition": "The vehicle being overtaken by the PASSER.",
+   "evidence": []
+  },
+  {
+   "term": "BLIND SPOT",
+   "definition": "An area rearview mirrors cannot show.",
+   "evidence": [
+    "16.15"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-GEN-01",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "01",
+   "title": "Keep to the right",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "the DRIVER is not performing a PASS AND is not driving on a one-way street AND the right side of the road is not blocked",
+   "action": "keep to the right side of the road",
+   "unless": "",
+   "statement": "WHEN the DRIVER is not performing a PASS AND is not driving on a one-way street AND the right side of the road is not blocked, the DRIVER MUST keep to the right side of the road.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.24"
+   ]
+  },
+  {
+   "id": "PASS-GEN-02",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "02",
+   "title": "Wait for the right time",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "PASSER",
+   "when": "considering a PASS",
+   "action": "be patient and wait until the time is right",
+   "unless": "",
+   "statement": "WHEN considering a PASS, the PASSER SHOULD be patient and wait until the time is right.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the time is right",
+     "explanation": "no specific criteria provided"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.29"
+   ]
+  },
+  {
+   "id": "PASS-GEN-03",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "03",
+   "title": "Ensure way is clear",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "performing a PASS",
+   "action": "make certain the way is clear",
+   "unless": "",
+   "statement": "WHEN performing a PASS, the PASSER MUST make certain the way is clear.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the way is clear",
+     "explanation": "no distance or visibility requirement specified"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.30"
+   ]
+  },
+  {
+   "id": "PASS-GEN-04",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "04",
+   "title": "Signal before changing lanes",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "before changing lanes to PASS",
+   "action": "give the proper signal",
+   "unless": "",
+   "statement": "WHEN before changing lanes to PASS, the PASSER MUST give the proper signal.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.31"
+   ]
+  },
+  {
+   "id": "PASS-GEN-05",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "05",
+   "title": "Use horn to avoid surprise",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "necessary to avoid surprising the driver of the PASSING VEHICLE",
+   "action": "tap the horn",
+   "unless": "",
+   "statement": "WHEN necessary to avoid surprising the driver of the PASSING VEHICLE, the PASSER MUST tap the horn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.32"
+   ]
+  },
+  {
+   "id": "PASS-GEN-06",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "06",
+   "title": "Avoid cutting in quickly",
+   "force": "ADVICE",
+   "modal": "SHOULD NOT",
+   "actor": "PASSER",
+   "when": "returning to the original lane after a PASS",
+   "action": "cut in too quickly",
+   "unless": "",
+   "statement": "WHEN returning to the original lane after a PASS, the PASSER SHOULD NOT cut in too quickly.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "too quickly",
+     "explanation": "no distance or time interval provided"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.33"
+   ]
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "Prohibited by markings or signs",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "pavement markings or signs prohibit driving on the left",
+   "action": "drive on the left side of the road to PASS",
+   "unless": "",
+   "statement": "WHEN pavement markings or signs prohibit driving on the left, the DRIVER MUST NOT drive on the left side of the road to PASS.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Explicitly mentions 'No Passing Zone' or solid lane lines.",
+   "evidence": [
+    "7.19"
+   ]
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "Prohibited on multi-lane roads",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "there are two or more traffic lanes in each direction",
+   "action": "drive on the left side of the road to PASS",
+   "unless": "",
+   "statement": "WHEN there are two or more traffic lanes in each direction, the DRIVER MUST NOT drive on the left side of the road to PASS.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.20"
+   ]
+  },
+  {
+   "id": "PASS-LOC-03",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "03",
+   "title": "No passing near intersections or railroad crossings",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "within 100 feet of or crossing an intersection or railroad crossing",
+   "action": "drive on the left side of the road to PASS",
+   "unless": "",
+   "statement": "WHEN within 100 feet of or crossing an intersection or railroad crossing, the DRIVER MUST NOT drive on the left side of the road to PASS.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.21"
+   ]
+  },
+  {
+   "id": "PASS-LOC-04",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "04",
+   "title": "No passing on hills or curves",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "on a hill, curve, or any other place where vision is limited",
+   "action": "drive on the left side of the road to PASS",
+   "unless": "",
+   "statement": "WHEN on a hill, curve, or any other place where vision is limited, the DRIVER MUST NOT drive on the left side of the road to PASS.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "vision is limited",
+     "explanation": "no specific distance or visibility measure provided"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.22"
+   ]
+  },
+  {
+   "id": "PASS-LOC-05",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "05",
+   "title": "No passing near bridges, viaducts, or tunnels",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "within 100 feet of a bridge, viaduct, or tunnel",
+   "action": "drive on the left side of the road to PASS",
+   "unless": "",
+   "statement": "WHEN within 100 feet of a bridge, viaduct, or tunnel, the DRIVER MUST NOT drive on the left side of the road to PASS.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.23"
+   ]
+  },
+  {
+   "id": "PASS-LOC-06",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "06",
+   "title": "No passing on solid yellow lines",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "there is a solid yellow line on the DRIVER's side of the road",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN there is a solid yellow line on the DRIVER's side of the road, the DRIVER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Based on both the regulatory sign descriptions and pavement marking sections.",
+   "evidence": [
+    "6.120",
+    "6.187",
+    "6.199"
+   ]
+  },
+  {
+   "id": "PASS-LOC-07",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "07",
+   "title": "No passing on double yellow lines",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "there is a double yellow line",
+   "action": "cross the line to pass",
+   "unless": "",
+   "statement": "WHEN there is a double yellow line, the DRIVER MUST NOT cross the line to pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "6.197"
+   ]
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Preparation for passing on two-lane road",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "preparing to PASS on a two-lane road",
+   "action": "check the rearview mirror, side mirrors, and blind spot to ensure the roadway is clear and no other vehicles are passing the PASSER, and turn on the left turn signal",
+   "unless": "",
+   "statement": "WHEN preparing to PASS on a two-lane road, the PASSER MUST check the rearview mirror, side mirrors, and blind spot to ensure the roadway is clear and no other vehicles are passing the PASSER, and turn on the left turn signal.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.35"
+   ]
+  },
+  {
+   "id": "PASS-PROC-02",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "02",
+   "title": "Ensuring safe space to return",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing on a two-lane road",
+   "action": "ensure there is enough time and space to overtake the PASSING VEHICLE and return to the right lane before an approaching car comes within 200 feet",
+   "unless": "",
+   "statement": "WHEN passing on a two-lane road, the PASSER MUST ensure there is enough time and space to overtake the PASSING VEHICLE and return to the right lane before an approaching car comes within 200 feet.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "enough time and space",
+     "explanation": "no specific numerical value given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.36"
+   ]
+  },
+  {
+   "id": "PASS-PROC-03",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "03",
+   "title": "Executing the pass and returning",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "executing a PASS on a two-lane road",
+   "action": "pass on the left and not return to the right lane until the PASSING VEHICLE is safely cleared and visible in the rearview mirror",
+   "unless": "",
+   "statement": "WHEN executing a PASS on a two-lane road, the PASSER MUST pass on the left and not return to the right lane until the PASSING VEHICLE is safely cleared and visible in the rearview mirror.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safely cleared",
+     "explanation": "no specific distance given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.38"
+   ]
+  },
+  {
+   "id": "PASS-PROC-04",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "04",
+   "title": "Signaling return to lane",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "returning to the right lane after a PASS",
+   "action": "turn on the right turn signal and turn the signal off after the lane change is complete",
+   "unless": "",
+   "statement": "WHEN returning to the right lane after a PASS, the PASSER MUST turn on the right turn signal and turn the signal off after the lane change is complete.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.39"
+   ]
+  },
+  {
+   "id": "PASS-SIDE-01",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "01",
+   "title": "Safe passing on the right",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "conditions permit the PASSER to do so safely",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN conditions permit the PASSER to do so safely, the PASSER MAY pass on the right.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "conditions permit the PASSER to do so safely",
+     "explanation": "no specific conditions listed for general safety"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.42"
+   ]
+  },
+  {
+   "id": "PASS-SIDE-02",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "02",
+   "title": "Passing on the right: multi-lane",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "the road is clear of parked vehicles or other lane obstructions AND is wide enough for two or more lanes in each direction",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN the road is clear of parked vehicles or other lane obstructions AND is wide enough for two or more lanes in each direction, the PASSER MAY pass on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.43"
+   ]
+  },
+  {
+   "id": "PASS-SIDE-03",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "03",
+   "title": "Passing on the right: one-way road",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "the PASSER is on a one-way road",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN the PASSER is on a one-way road, the PASSER MAY pass on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.44"
+   ]
+  },
+  {
+   "id": "PASS-SIDE-04",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "04",
+   "title": "Passing on the right: paved shoulder",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "the PASSING VEHICLE is slowing, stopped on the main traveled portion of the highway, disabled, or preparing to make a left turn",
+   "action": "pass on a paved shoulder",
+   "unless": "",
+   "statement": "WHEN the PASSING VEHICLE is slowing, stopped on the main traveled portion of the highway, disabled, or preparing to make a left turn, the PASSER MAY pass on a paved shoulder.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.45"
+   ]
+  },
+  {
+   "id": "PASS-SIDE-05",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "05",
+   "title": "No passing on unpaved shoulder",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "passing on the right",
+   "action": "drive off the paved portion of the highway",
+   "unless": "",
+   "statement": "WHEN passing on the right, the PASSER MUST NOT drive off the paved portion of the highway.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.46"
+   ]
+  },
+  {
+   "id": "PASS-SIDE-06",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "06",
+   "title": "No passing trucks on the right during turns",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "there is a possibility that a truck might make a right turn",
+   "action": "pass the truck on the right",
+   "unless": "",
+   "statement": "WHEN there is a possibility that a truck might make a right turn, the PASSER MUST NOT pass the truck on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.123"
+   ]
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Do not speed up when being passed",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER of the PASSING VEHICLE",
+   "when": "another vehicle is passing",
+   "action": "increase speed",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing, the DRIVER of the PASSING VEHICLE MUST NOT increase speed.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.48"
+   ]
+  },
+  {
+   "id": "PASS-BEING-02",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "02",
+   "title": "Stay in lane when being passed",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER of the PASSING VEHICLE",
+   "when": "another vehicle is passing",
+   "action": "stay in the lane",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing, the DRIVER of the PASSING VEHICLE MUST stay in the lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.49"
+   ]
+  },
+  {
+   "id": "PASS-BEING-03",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "03",
+   "title": "Move right when being passed on unmarked lanes",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER of the PASSING VEHICLE",
+   "when": "being passed on the left AND the lanes are not marked",
+   "action": "move as far to the right as possible",
+   "unless": "",
+   "statement": "WHEN being passed on the left AND the lanes are not marked, the DRIVER of the PASSING VEHICLE MUST move as far to the right as possible.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.50"
+   ]
+  },
+  {
+   "id": "PASS-BEING-04",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "04",
+   "title": "Assist the passer",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER of the PASSING VEHICLE",
+   "when": "another vehicle is passing",
+   "action": "make it as safe and easy as possible for the other driver to pass",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing, the DRIVER of the PASSING VEHICLE SHOULD make it as safe and easy as possible for the other driver to pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.51"
+   ]
+  },
+  {
+   "id": "PASS-BEING-05",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "05",
+   "title": "Assist a truck passing",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER of the PASSING VEHICLE",
+   "when": "a truck is passing",
+   "action": "keep to the far side of the lane AND slightly reduce speed",
+   "unless": "",
+   "statement": "WHEN a truck is passing, the DRIVER of the PASSING VEHICLE MUST keep to the far side of the lane AND slightly reduce speed.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.115"
+   ]
+  },
+  {
+   "id": "PASS-BLIND-01",
+   "topic": "PASS",
+   "group": "BLIND",
+   "number": "01",
+   "title": "Avoid blind spots",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "performing a PASS",
+   "action": "drive or linger in the other driver's BLIND SPOT",
+   "unless": "",
+   "statement": "WHEN performing a PASS, the PASSER MUST NOT drive or linger in the other driver's BLIND SPOT.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.52"
+   ]
+  },
+  {
+   "id": "PASS-TRUK-01",
+   "topic": "PASS",
+   "group": "TRUK",
+   "number": "01",
+   "title": "Safe passing of trucks",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing a truck",
+   "action": "check front, rear, mirrors, and BLIND SPOT, move into the passing lane only if it is clear and in a legal passing zone, and flash headlights to alert the truck driver",
+   "unless": "",
+   "statement": "WHEN passing a truck, the PASSER MUST check front, rear, mirrors, and BLIND SPOT, move into the passing lane only if it is clear and in a legal passing zone, and flash headlights to alert the truck driver.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Flash headlights especially at night.",
+   "evidence": [
+    "10.112"
+   ]
+  },
+  {
+   "id": "PASS-TRUK-02",
+   "topic": "PASS",
+   "group": "TRUK",
+   "number": "02",
+   "title": "Timing for passing trucks",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "PASSER",
+   "when": "passing a truck on a level highway",
+   "action": "allow three to five seconds longer than when passing a car",
+   "unless": "",
+   "statement": "WHEN passing a truck on a level highway, the PASSER SHOULD allow three to five seconds longer than when passing a car.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.113"
+   ]
+  },
+  {
+   "id": "PASS-TRUK-03",
+   "topic": "PASS",
+   "group": "TRUK",
+   "number": "03",
+   "title": "Returning after passing a truck",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "returning to the lane after passing a truck",
+   "action": "wait until the truck driver flashes lights (if applicable) AND the PASSER can see the entire front of the truck in the rearview mirror",
+   "unless": "",
+   "statement": "WHEN returning to the lane after passing a truck, the PASSER MUST wait until the truck driver flashes lights (if applicable) AND the PASSER can see the entire front of the truck in the rearview mirror.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.114"
+   ]
+  },
+  {
+   "id": "PASS-TRUK-04",
+   "topic": "PASS",
+   "group": "TRUK",
+   "number": "04",
+   "title": "Meeting oncoming trucks",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "meeting a truck coming from the opposite direction",
+   "action": "keep as far to the side as possible",
+   "unless": "",
+   "statement": "WHEN meeting a truck coming from the opposite direction, the DRIVER MUST keep as far to the side as possible.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "To avoid sideswipe crash and reduce wind turbulence.",
+   "evidence": [
+    "10.116"
+   ]
+  },
+  {
+   "id": "PASS-TRUK-05",
+   "topic": "PASS",
+   "group": "TRUK",
+   "number": "05",
+   "title": "No cutting off trucks",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "passing a truck or bus",
+   "action": "cut in front of the vehicle",
+   "unless": "",
+   "statement": "WHEN passing a truck or bus, the PASSER MUST NOT cut in front of the vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.129"
+   ]
+  }
+ ]
+}

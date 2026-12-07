@@ -1,0 +1,98 @@
+{
+ "extraction": "extraction_outputs/z-ai/glm-4.6v-flash/no-thinking/ca_overtaking_no-images_2026_12_02.json",
+ "extractor": "z-ai/glm-4.6v-flash/no-thinking",
+ "provider": "z-ai",
+ "model": "glm-4.6v-flash",
+ "mode": "no-thinking",
+ "handbook": "ca",
+ "topic": "overtaking",
+ "modality": "no-images",
+ "date": "2026_12_02",
+ "prompt": "no-image-rules",
+ "schema": "prompts/no-image-rules/schema.json",
+ "parsed": true,
+ "rules": 5,
+ "vocabulary_terms": 2,
+ "errors": 4,
+ "rule_errors": 4,
+ "set_errors": 0,
+ "rules_with_errors": 4,
+ "format_validity": 0.2,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN going to pass on an open highway, the PASSER MUST signal, check blind spots, drive into passing lane, speed up, signal and return to original lane.",
+     "actual": "WHEN going to pass on an open highway, the PASSER MUST signal, check blind spots, drive into the passing lane, speed up to pass the vehicle, and signal and return to the original lane.",
+     "difference": "added «the»; «up,» → «up to pass the vehicle, and»; added «the»",
+     "label": "PASS-PROC-01 (rule 1)"
+    },
+    {
+     "rule": 3,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN anytime, the PASSER MUST NOT drive off the paved or main-traveled part of the road to pass.",
+     "actual": "WHENEVER, the PASSER MUST NOT drive off the paved or main-traveled part of the road to pass.",
+     "difference": "«WHEN anytime,» → «WHENEVER,»",
+     "label": "PASS-LOC-02 (rule 4)"
+    },
+    {
+     "rule": 4,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN a vehicle is passing you or signals that they plan on passing, the DRIVER of a motor vehicle MUST maintain lane position and speed.",
+     "actual": "WHEN a vehicle is passing you or signals that they plan on passing, the DRIVER of a motor vehicle MUST maintain their lane position and speed.",
+     "difference": "added «their»",
+     "label": "PASS-BEING-01 (rule 5)"
+    }
+   ],
+   "errors": 3,
+   "rules_affected": 3
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 1,
+     "message": "force REQUIREMENT does not allow modal MAY ONLY (allowed: MUST, MUST NOT)",
+     "label": "PASS-SIDE-01 (rule 2)"
+    }
+   ],
+   "errors": 1,
+   "rules_affected": 1
+  },
+  "6. Evidence": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:19:00",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

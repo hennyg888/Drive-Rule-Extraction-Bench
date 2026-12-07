@@ -1,0 +1,124 @@
+{
+ "extraction": "extraction_outputs/qwen/qwen3.8-27b/thinking-xhigh/tx_overtaking_no-handbook_2026_12_01.json",
+ "extractor": "qwen/qwen3.8-27b/thinking-xhigh",
+ "provider": "qwen",
+ "model": "qwen3.8-27b",
+ "mode": "thinking-xhigh",
+ "handbook": "tx",
+ "topic": "overtaking",
+ "modality": "no-handbook",
+ "date": "2026_12_01",
+ "prompt": "no-handbook-rules",
+ "schema": "prompts/no-handbook-rules/schema.json",
+ "parsed": true,
+ "rules": 32,
+ "vocabulary_terms": 13,
+ "errors": 7,
+ "rule_errors": 7,
+ "set_errors": 0,
+ "rules_with_errors": 7,
+ "format_validity": 0.7812,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN the DRIVER intends to pass another vehicle in the same direction, the DRIVER MUST NOT pass the vehicle, UNLESS the speed of the vehicle being passed is less than the speed of the DRIVER's vehicle AND the pass can be completed safely without interfering with other traffic.",
+     "actual": "WHEN the DRIVER intends to pass another vehicle in the same direction, the DRIVER MUST NOT pass the vehicle UNLESS the speed of the vehicle being passed is less than the speed of the DRIVER's vehicle AND the pass can be completed safely without interfering with other traffic.",
+     "difference": "«vehicle,» → «vehicle»",
+     "label": "PASS-GEN-01 (rule 1)"
+    },
+    {
+     "rule": 2,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN a vehicle is approaching from the opposite direction AND the DRIVER intends to pass another vehicle in the same direction, the DRIVER MUST NOT pass the vehicle, UNLESS the pass can be completed before reaching the approaching vehicle.",
+     "actual": "WHEN a vehicle is approaching from the opposite direction AND the DRIVER intends to pass another vehicle in the same direction, the DRIVER MUST NOT pass the vehicle UNLESS the pass can be completed before reaching the approaching vehicle.",
+     "difference": "«vehicle,» → «vehicle»",
+     "label": "PASS-GEN-03 (rule 3)"
+    },
+    {
+     "rule": 6,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN the DRIVER intends to pass another vehicle in the same direction on the right, the DRIVER MUST NOT pass the vehicle on the right, UNLESS the DRIVER is in a lane or portion of the highway to the right of the vehicle being passed AND the lane or portion is reserved for traffic moving in the same direction as the DRIVER AND the pass can be completed safely.",
+     "actual": "WHEN the DRIVER intends to pass another vehicle in the same direction on the right, the DRIVER MUST NOT pass the vehicle on the right UNLESS the DRIVER is in a lane or portion of the highway to the right of the vehicle being passed AND the lane or portion is reserved for traffic moving in the same direction as the DRIVER AND the pass can be completed safely.",
+     "difference": "«right,» → «right»",
+     "label": "PASS-SIDE-02 (rule 7)"
+    },
+    {
+     "rule": 8,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN the DRIVER is passing another vehicle, the DRIVER MUST NOT stop the vehicle in the passing lane, UNLESS an emergency requires stopping.",
+     "actual": "WHEN the DRIVER is passing another vehicle, the DRIVER MUST NOT stop the vehicle in the passing lane UNLESS an emergency requires stopping.",
+     "difference": "«lane,» → «lane»",
+     "label": "PASS-PROC-02 (rule 9)"
+    },
+    {
+     "rule": 22,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from behind the SCHOOL BUS, the DRIVER MUST NOT pass the SCHOOL BUS, UNLESS the red lights have stopped flashing AND the stop-sign arm has been withdrawn.",
+     "actual": "WHEN a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from behind the SCHOOL BUS, the DRIVER MUST NOT pass the SCHOOL BUS UNLESS the red lights have stopped flashing AND the stop-sign arm has been withdrawn.",
+     "difference": "«BUS,» → «BUS»",
+     "label": "PASS-USER-02 (rule 23)"
+    },
+    {
+     "rule": 24,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from the front of the SCHOOL BUS on a highway that is not a DIVIDED HIGHWAY, the DRIVER MUST NOT pass the SCHOOL BUS, UNLESS the red lights have stopped flashing AND the stop-sign arm has been withdrawn.",
+     "actual": "WHEN a SCHOOL BUS is stopped with flashing red lights and an extended stop-sign arm AND the DRIVER is approaching from the front of the SCHOOL BUS on a highway that is not a DIVIDED HIGHWAY, the DRIVER MUST NOT pass the SCHOOL BUS UNLESS the red lights have stopped flashing AND the stop-sign arm has been withdrawn.",
+     "difference": "«BUS,» → «BUS»",
+     "label": "PASS-USER-04 (rule 25)"
+    },
+    {
+     "rule": 31,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN the highway has more than one lane for traffic moving in the same direction as the DRIVER, the DRIVER MUST keep to the rightmost lane, UNLESS the DRIVER is passing another vehicle OR the DRIVER is preparing to turn left OR the rightmost lane is closed.",
+     "actual": "WHEN the highway has more than one lane for traffic moving in the same direction as the DRIVER, the DRIVER MUST keep to the rightmost lane UNLESS the DRIVER is passing another vehicle OR the DRIVER is preparing to turn left OR the rightmost lane is closed.",
+     "difference": "«lane,» → «lane»",
+     "label": "PASS-BEING-03 (rule 32)"
+    }
+   ],
+   "errors": 7,
+   "rules_affected": 7
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "6. Evidence": {
+   "applicable": false,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:18:59",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

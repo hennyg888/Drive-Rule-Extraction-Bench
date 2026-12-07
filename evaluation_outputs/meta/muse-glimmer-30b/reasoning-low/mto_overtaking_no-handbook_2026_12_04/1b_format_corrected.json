@@ -1,0 +1,272 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "region": "Ontario, Canada",
+ "vocabulary": [
+  {
+   "term": "PASS",
+   "definition": "Changing lanes to move past a slower vehicle, then returning to the original lane."
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver making a PASS."
+  },
+  {
+   "term": "PEDESTRIAN CROSSOVER",
+   "definition": "A marked crossing for pedestrians that is not at an intersection."
+  },
+  {
+   "term": "SCHOOL CROSSING",
+   "definition": "A crossing designated for school children by signs or markings."
+  },
+  {
+   "term": "RAILWAY CROSSING",
+   "definition": "A place where a roadway crosses a railway track at grade."
+  },
+  {
+   "term": "CYCLIST",
+   "definition": "A person riding a bicycle on the roadway."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-GEN-01",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "01",
+   "title": "Pass on left only",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "the PASSER intends to PASS a vehicle ahead in the same direction",
+   "action": "PASS on the left of the vehicle being passed",
+   "unless": "",
+   "statement": "WHEN the PASSER intends to PASS a vehicle ahead in the same direction, the PASSER MUST PASS on the left of the vehicle being passed.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-02",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "02",
+   "title": "Do not pass if unsafe",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "the PASSER cannot complete the PASS safely",
+   "action": "PASS",
+   "unless": "",
+   "statement": "WHEN the PASSER cannot complete the PASS safely, the PASSER MUST NOT PASS.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safely",
+     "explanation": "no specific criteria given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing near pedestrian crossover",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 30 metres of a PEDESTRIAN CROSSOVER",
+   "action": "pass any vehicle",
+   "unless": "",
+   "statement": "WHEN within 30 metres of a PEDESTRIAN CROSSOVER, the PASSER MUST NOT pass any vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "No passing at intersection",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "at an intersection",
+   "action": "PASS",
+   "unless": "the intersection is controlled by a traffic control signal AND the PASSER is on a through highway",
+   "statement": "WHEN at an intersection, the PASSER MUST NOT PASS, UNLESS the intersection is controlled by a traffic control signal AND the PASSER is on a through highway.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-03",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "03",
+   "title": "No passing at school crossing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 30 metres of a SCHOOL CROSSING when the crossing is in use",
+   "action": "PASS",
+   "unless": "",
+   "statement": "WHEN within 30 metres of a SCHOOL CROSSING when the crossing is in use, the PASSER MUST NOT PASS.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-04",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "04",
+   "title": "No passing on railway crossing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "on a RAILWAY CROSSING or within 30 metres of a RAILWAY CROSSING",
+   "action": "PASS",
+   "unless": "",
+   "statement": "WHEN on a RAILWAY CROSSING or within 30 metres of a RAILWAY CROSSING, the PASSER MUST NOT PASS.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-05",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "05",
+   "title": "No passing on bridge or in tunnel",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "on a bridge or in a tunnel",
+   "action": "PASS",
+   "unless": "",
+   "statement": "WHEN on a bridge or in a tunnel, the PASSER MUST NOT PASS.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-06",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "06",
+   "title": "No passing on hill or curve",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "on a hill or on a curve where the PASSER cannot see a distance of at least 150 metres ahead",
+   "action": "PASS",
+   "unless": "",
+   "statement": "WHEN on a hill or on a curve where the PASSER cannot see a distance of at least 150 metres ahead, the PASSER MUST NOT PASS.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-01",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "01",
+   "title": "Solid line prohibits passing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "a solid centre line is on the PASSER's side of the roadway",
+   "action": "PASS",
+   "unless": "",
+   "statement": "WHEN a solid centre line is on the PASSER's side of the roadway, the PASSER MUST NOT PASS.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-02",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "02",
+   "title": "Broken line allows passing",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "there is a broken centre line on the PASSER's side of the roadway AND the way is clear AND enough broken line remains ahead to complete the PASS",
+   "action": "PASS",
+   "unless": "",
+   "statement": "WHEN there is a broken centre line on the PASSER's side of the roadway AND the way is clear AND enough broken line remains ahead to complete the PASS, the PASSER MAY PASS.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the way is clear",
+     "explanation": "no gap or sight distance given"
+    },
+    {
+     "term": "enough broken line remains ahead",
+     "explanation": "length not given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-01",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "01",
+   "title": "Pass cyclist with 1 metre",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "passing a CYCLIST",
+   "action": "keep at least 1 metre between the vehicle and the CYCLIST, where practical",
+   "unless": "",
+   "statement": "WHEN passing a CYCLIST, the DRIVER of a motor vehicle MUST keep at least 1 metre between the vehicle and the CYCLIST, where practical.",
+   "penalty": "A fine and two demerit points.",
+   "vague_terms": [
+    {
+     "term": "where practical",
+     "explanation": "does not say when 1 metre is impractical"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-02",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "02",
+   "title": "No passing stopped school bus",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a school bus ahead is stopped with alternating red lights flashing",
+   "action": "PASS the school bus",
+   "unless": "",
+   "statement": "WHEN a school bus ahead is stopped with alternating red lights flashing, the DRIVER MUST NOT PASS the school bus.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Do not speed up when being passed",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER is being passed",
+   "action": "increase speed or otherwise impede the PASSER",
+   "unless": "",
+   "statement": "WHEN the DRIVER is being passed, the DRIVER MUST NOT increase speed or otherwise impede the PASSER.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  }
+ ]
+}

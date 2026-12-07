@@ -1,0 +1,192 @@
+{
+ "extraction": "extraction_outputs/z-ai/glm-4.6v-flash/no-thinking/ca_turning_no-images_2026_12_02.json",
+ "extractor": "z-ai/glm-4.6v-flash/no-thinking",
+ "provider": "z-ai",
+ "model": "glm-4.6v-flash",
+ "mode": "no-thinking",
+ "handbook": "ca",
+ "topic": "turning",
+ "modality": "no-images",
+ "date": "2026_12_02",
+ "prompt": "no-image-rules",
+ "schema": "prompts/no-image-rules/schema.json",
+ "parsed": true,
+ "rules": 7,
+ "vocabulary_terms": 6,
+ "errors": 20,
+ "rule_errors": 19,
+ "set_errors": 1,
+ "rules_with_errors": 7,
+ "format_validity": 0.0,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN making a right turn, the DRIVER MUST drive close to the right edge of the road, watch for pedestrians/bicyclists/motorcyclists, start signaling about 100 feet before the turn, look over the right shoulder and reduce speed, stop behind the limit line or before the crosswalk/intersection, look both ways and turn when safe, complete the turn in the right lane.",
+     "actual": "WHEN making a right turn, the DRIVER MUST drive close to the right edge of the road, watch for pedestrians, bicyclists, or motorcyclists between the vehicle and the curb, start signaling about 100 feet before the turn, look over the right shoulder and reduce speed, stop behind the limit line. If there is no limit line, stop before you enter the crosswalk. If there is no crosswalk, stop before you enter the intersection, look both ways (left-right-left) and turn when it is safe, complete your turn in the right lane.",
+     "difference": "«pedestrians/bicyclists/motorcyclists,» → «pedestrians, bicyclists, or motorcyclists between the vehicle and the curb,»; «line or» → «line. If there is no limit line, stop»; added «you enter»; … (4 more)",
+     "label": "TURN-RIGHT-01 (rule 1)"
+    },
+    {
+     "rule": 1,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN stopped at a red light for a right turn, the DRIVER MAY ONLY turn right after a complete stop, unless there is a 'No Turn on Red' sign, UNLESS there is a 'No Turn on Red' sign posted.",
+     "actual": "WHEN stopped at a red light for a right turn, the DRIVER MAY ONLY turn right after a complete stop, UNLESS there is a 'No Turn on Red' sign posted.",
+     "difference": "dropped «unless there is a 'No Turn on Red' sign,»",
+     "label": "TURN-RIGHT-02 (rule 2)"
+    },
+    {
+     "rule": 2,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN stopped at a red arrow light for a right turn, the DRIVER MUST NOT do not turn right.",
+     "actual": "WHEN stopped at a red arrow light for a right turn, the DRIVER MUST NOT turn right.",
+     "difference": "dropped «do not»",
+     "label": "TURN-RIGHT-03 (rule 3)"
+    },
+    {
+     "rule": 3,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN making a right turn onto a road with a dedicated right turn lane, the DRIVER MAY ONLY make the turn even if there is a red light for vehicles going straight, obey the traffic light or sign on the right curb of the right turn lane, yield to pedestrians in a crosswalk.",
+     "actual": "WHEN making a right turn onto a road with a dedicated right turn lane, the DRIVER MAY ONLY make the turn even if there is a red light for vehicles going straight through the intersection, obey the traffic light or sign on the right curb of the right turn lane, and yield to pedestrians in a crosswalk.",
+     "difference": "«straight,» → «straight through the intersection,»; added «and»",
+     "label": "TURN-RIGHT-04 (rule 4)"
+    },
+    {
+     "rule": 4,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN making a left turn, the DRIVER MUST drive close to the center divider or into the left turn lane, start signaling 100 feet before the turn, look over the left shoulder and reduce speed, stop behind the limit line or before the crosswalk/intersection, look both ways and begin the turn when safe, proceed into the intersection while turning to complete the turn in the left lane, keep wheels pointed straight ahead until it is safe to start the turn, accelerate smoothly during and after the turn, allow the steering wheel to straighten in the new lane.",
+     "actual": "WHEN making a left turn, the DRIVER MUST drive close to the center divider or into the left turn lane, start signaling 100 feet before the turn, look over the left shoulder and reduce speed, stop behind the limit line. If there is no limit line, stop before you enter the crosswalk. If there is no crosswalk, stop before you enter the intersection, look both ways (left-right-left) and begin your turn when it is safe, proceed into the intersection while turning to complete your turn in the left lane, keep your wheels pointed straight ahead until it is safe to start your turn, accelerate smoothly during and after the turn, allow the steering wheel to straighten in the new lane.",
+     "difference": "«line or» → «line. If there is no limit line, stop»; added «you enter»; «crosswalk/intersection,» → «crosswalk. If there is no crosswalk, stop before you enter the intersection,»; … (6 more)",
+     "label": "TURN-LEFT-01 (rule 5)"
+    },
+    {
+     "rule": 5,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN turning from a one-way street onto a one-way street, the DRIVER MAY ONLY turn left after a complete stop, yield to other vehicles/pedestrians/bicyclists, look both ways and turn when safe, UNLESS there is a sign prohibiting the turn.",
+     "actual": "WHEN turning from a one-way street onto a one-way street, the DRIVER MAY ONLY turn left after a complete stop, yield to other vehicles, pedestrians, or bicyclists who have a green light, look both ways and turn when it is safe, UNLESS there is a sign prohibiting the turn.",
+     "difference": "«vehicles/pedestrians/bicyclists,» → «vehicles, pedestrians, or bicyclists who have a green light,»; added «it is»",
+     "label": "TURN-LEFT-02 (rule 6)"
+    },
+    {
+     "rule": 6,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN making a U-turn, the DRIVER MAY ONLY signal and use the left turn lane or far-left lane, may make a U-turn across a double yellow line, in a residential district if no vehicles are approaching within 200 feet, at an intersection on a green traffic light or green arrow unless a 'NO U-TURN' sign is posted, on a divided highway if a center divider opening is provided, UNLESS a 'NO U-TURN' sign is posted, at or on a railroad crossing, on a divided highway by crossing a dividing section, curb, strip of land, or two sets of double yellow lines, when you cannot see clearly for 200 feet in each direction, on a one-way street, in front of a fire station.",
+     "actual": "WHEN making a U-turn, the DRIVER MAY ONLY signal and use the left turn lane or far-left lane, make a U-turn across a double yellow line, in a residential district if no vehicles are approaching you within 200 feet, at an intersection on a green traffic light or green arrow UNLESS a 'NO U-TURN' sign is posted, on a divided highway if a center divider opening is provided, UNLESS a 'NO U-TURN' sign is posted, at or on a railroad crossing, on a divided highway by crossing a dividing section, curb, strip of land, or two sets of double yellow lines, when you cannot see clearly for 200 feet in each direction, on a one-way street, in front of a fire station.",
+     "difference": "dropped «may»; added «you»; «unless» → «UNLESS»",
+     "label": "TURN-U-TURN-01 (rule 7)"
+    }
+   ],
+   "errors": 7,
+   "rules_affected": 7
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "id is not topic-group-number (turning-PROC-01)",
+     "label": "TURN-RIGHT-01 (rule 1)"
+    },
+    {
+     "rule": 1,
+     "message": "id is not topic-group-number (turning-PROC-02)",
+     "label": "TURN-RIGHT-02 (rule 2)"
+    },
+    {
+     "rule": 2,
+     "message": "id is not topic-group-number (turning-PROC-03)",
+     "label": "TURN-RIGHT-03 (rule 3)"
+    },
+    {
+     "rule": 3,
+     "message": "id is not topic-group-number (turning-PROC-04)",
+     "label": "TURN-RIGHT-04 (rule 4)"
+    },
+    {
+     "rule": 4,
+     "message": "id is not topic-group-number (turning-PROC-01)",
+     "label": "TURN-LEFT-01 (rule 5)"
+    },
+    {
+     "rule": 5,
+     "message": "id is not topic-group-number (turning-PROC-02)",
+     "label": "TURN-LEFT-02 (rule 6)"
+    },
+    {
+     "rule": 6,
+     "message": "id is not topic-group-number (turning-PROC-01)",
+     "label": "TURN-U-TURN-01 (rule 7)"
+    },
+    {
+     "rule": null,
+     "message": "group PROC: numbers 01, 02, 03, 04, 01, 02, 01 (expected 01, 02, 03, 04, 05, 06, 07)",
+     "label": "(set)"
+    }
+   ],
+   "errors": 8,
+   "rules_affected": 7
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 1,
+     "message": "force INSTRUCTION does not allow modal MAY ONLY (allowed: MUST, MUST NOT)",
+     "label": "TURN-RIGHT-02 (rule 2)"
+    },
+    {
+     "rule": 3,
+     "message": "force INSTRUCTION does not allow modal MAY ONLY (allowed: MUST, MUST NOT)",
+     "label": "TURN-RIGHT-04 (rule 4)"
+    },
+    {
+     "rule": 5,
+     "message": "force INSTRUCTION does not allow modal MAY ONLY (allowed: MUST, MUST NOT)",
+     "label": "TURN-LEFT-02 (rule 6)"
+    },
+    {
+     "rule": 6,
+     "message": "force INSTRUCTION does not allow modal MAY ONLY (allowed: MUST, MUST NOT)",
+     "label": "TURN-U-TURN-01 (rule 7)"
+    }
+   ],
+   "errors": 4,
+   "rules_affected": 4
+  },
+  "6. Evidence": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 4,
+     "message": "vague term 'about 100 feet' is not in the statement",
+     "label": "TURN-LEFT-01 (rule 5)"
+    }
+   ],
+   "errors": 1,
+   "rules_affected": 1
+  }
+ },
+ "checked_at": "2026-12-05T21:19:00",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

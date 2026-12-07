@@ -1,0 +1,106 @@
+{
+ "extraction": "extraction_outputs/qwen/qwen3.8-27b/no-thinking/ca_parking_no-images_2026_12_01.json",
+ "extractor": "qwen/qwen3.8-27b/no-thinking",
+ "provider": "qwen",
+ "model": "qwen3.8-27b",
+ "mode": "no-thinking",
+ "handbook": "ca",
+ "topic": "parking",
+ "modality": "no-images",
+ "date": "2026_12_01",
+ "prompt": "no-image-rules",
+ "schema": "prompts/no-image-rules/schema.json",
+ "parsed": true,
+ "rules": 26,
+ "vocabulary_terms": 6,
+ "errors": 5,
+ "rule_errors": 5,
+ "set_errors": 0,
+ "rules_with_errors": 5,
+ "format_validity": 0.8077,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 2,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN the CURB is painted YELLOW AND the DRIVER is in a noncommercial vehicle, the DRIVER of a noncommercial vehicle MUST NOT leave the vehicle while STOPPING to load or unload passengers or freight.",
+     "actual": "WHEN the CURB is painted YELLOW AND the DRIVER is in a noncommercial vehicle, the DRIVER MUST NOT leave the vehicle while STOPPING to load or unload passengers or freight.",
+     "difference": "dropped «of a noncommercial vehicle»",
+     "label": "PKNG-CURB-03 (rule 3)"
+    },
+    {
+     "rule": 3,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN the CURB is painted RED, the DRIVER MUST NOT STOP, STAND, or PARK, UNLESS the area is marked for buses only AND the DRIVER is operating a bus.",
+     "actual": "WHEN the CURB is painted RED, the DRIVER MUST NOT STOP, STAND, or PARK UNLESS the area is marked for buses only AND the DRIVER is operating a bus.",
+     "difference": "«PARK,» → «PARK»",
+     "label": "PKNG-CURB-04 (rule 4)"
+    },
+    {
+     "rule": 12,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN in a tunnel or on a bridge, the DRIVER MUST NOT PARK or leave the vehicle, UNLESS permitted by signs.",
+     "actual": "WHEN in a tunnel or on a bridge, the DRIVER MUST NOT PARK or leave the vehicle UNLESS permitted by signs.",
+     "difference": "«vehicle,» → «vehicle»",
+     "label": "PKNG-LOC-08 (rule 13)"
+    },
+    {
+     "rule": 17,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN on the wrong side of the street or on a freeway, the DRIVER MUST NOT PARK or leave the vehicle, UNLESS it is an emergency OR a law enforcement officer requires a stop OR a stop is specifically permitted.",
+     "actual": "WHEN on the wrong side of the street or on a freeway, the DRIVER MUST NOT PARK or leave the vehicle UNLESS it is an emergency OR a law enforcement officer requires a stop OR a stop is specifically permitted.",
+     "difference": "«vehicle,» → «vehicle»",
+     "label": "PKNG-LOC-13 (rule 18)"
+    }
+   ],
+   "errors": 4,
+   "rules_affected": 4
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 18,
+     "message": "group code 'FREEWAY' is not 2-5 capital letters",
+     "label": "PKNG-FREEWAY-01 (rule 19)"
+    }
+   ],
+   "errors": 1,
+   "rules_affected": 1
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "6. Evidence": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:18:59",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

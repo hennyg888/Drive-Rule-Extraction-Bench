@@ -1,0 +1,667 @@
+{
+ "scope": "turning (right turns, left turns and U-turns, at intersections and elsewhere)",
+ "vocabulary": [
+  {
+   "term": "DRIVER",
+   "definition": "The person operating a motor vehicle.",
+   "evidence": []
+  },
+  {
+   "term": "PROPER LANE",
+   "definition": "The lane designated for the intended turn or movement.",
+   "evidence": []
+  },
+  {
+   "term": "TURN",
+   "definition": "A vehicle maneuver to change direction to the left or right.",
+   "evidence": [
+    "16.164"
+   ]
+  },
+  {
+   "term": "PROTECTED LEFT TURN",
+   "definition": "A left turn made on a left-turn, green arrow, or delayed green light while oncoming traffic is stopped.",
+   "evidence": [
+    "16.121"
+   ]
+  },
+  {
+   "term": "UNPROTECTED LEFT TURN",
+   "definition": "A left turn made at a signal-controlled intersection without a special left turn light.",
+   "evidence": [
+    "16.170"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "TURN-GEN-01",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "01",
+   "title": "Decision before turn",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "preparing to make a TURN",
+   "action": "decide the turn before reaching the turning point",
+   "unless": "",
+   "statement": "WHEN preparing to make a TURN, the DRIVER MUST decide the turn before reaching the turning point.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.58"
+   ]
+  },
+  {
+   "id": "TURN-GEN-02",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "02",
+   "title": "Check surroundings before lane change",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "changing lanes to prepare for a TURN",
+   "action": "look behind and to both sides to see other vehicles",
+   "unless": "",
+   "statement": "WHEN changing lanes to prepare for a TURN, the DRIVER MUST look behind and to both sides to see other vehicles.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.59"
+   ]
+  },
+  {
+   "id": "TURN-GEN-03",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "03",
+   "title": "Deadline for entering proper lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "the DRIVER cannot move into the PROPER LANE within one-half block before the TURN",
+   "action": "turn",
+   "unless": "",
+   "statement": "WHEN the DRIVER cannot move into the PROPER LANE within one-half block before the TURN, the DRIVER MUST NOT turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.60"
+   ]
+  },
+  {
+   "id": "TURN-GEN-04",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "04",
+   "title": "Signaling distance",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "turning or stopping",
+   "action": "signal continuously for at least 100 feet before the TURN",
+   "unless": "",
+   "statement": "WHEN turning or stopping, the DRIVER MUST signal continuously for at least 100 feet before the TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.13",
+    "7.61"
+   ]
+  },
+  {
+   "id": "TURN-GEN-05",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "05",
+   "title": "Cancel signal after turn",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "the TURN is complete",
+   "action": "turn off the signal lights",
+   "unless": "",
+   "statement": "WHEN the TURN is complete, the DRIVER MUST turn off the signal lights.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.13"
+   ]
+  },
+  {
+   "id": "TURN-GEN-06",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "06",
+   "title": "Turning speed",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "prior to making a TURN",
+   "action": "slow down to a reasonable turning speed",
+   "unless": "",
+   "statement": "WHEN prior to making a TURN, the DRIVER MUST slow down to a reasonable turning speed.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "reasonable turning speed",
+     "explanation": "no specific speed given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.62"
+   ]
+  },
+  {
+   "id": "TURN-GEN-07",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "07",
+   "title": "Brake and clutch use during turn",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "making a TURN",
+   "action": "use the brake or clutch",
+   "unless": "",
+   "statement": "WHEN making a TURN, the DRIVER MUST NOT use the brake or clutch.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.62"
+   ]
+  },
+  {
+   "id": "TURN-GEN-08",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "08",
+   "title": "Maintaining turn lane",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "executing a TURN",
+   "action": "stay in the PROPER LANE at all times",
+   "unless": "",
+   "statement": "WHEN executing a TURN, the DRIVER MUST stay in the PROPER LANE at all times.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.63"
+   ]
+  },
+  {
+   "id": "TURN-GEN-09",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "09",
+   "title": "Finishing the turn",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "completing a TURN",
+   "action": "finish the turn in the PROPER LANE",
+   "unless": "",
+   "statement": "WHEN completing a TURN, the DRIVER MUST finish the turn in the PROPER LANE.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.64"
+   ]
+  },
+  {
+   "id": "TURN-GEN-10",
+   "topic": "TURN",
+   "group": "GEN",
+   "number": "10",
+   "title": "Hands on wheel during turn",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a TURN",
+   "action": "use both hands on the wheel",
+   "unless": "",
+   "statement": "WHEN making a TURN, the DRIVER MUST use both hands on the wheel.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Handbook states a driver should not hold the signal while making the turn because both hands are needed on the wheel.",
+   "evidence": [
+    "7.61",
+    "7.70"
+   ]
+  },
+  {
+   "id": "TURN-RIGHT-01",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "01",
+   "title": "Right turn lane positioning",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "preparing to turn right",
+   "action": "signal for a lane change and move the vehicle to the far right lane when it is safe",
+   "unless": "",
+   "statement": "WHEN preparing to turn right, the DRIVER MUST signal for a lane change and move the vehicle to the far right lane when it is safe.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.66"
+   ]
+  },
+  {
+   "id": "TURN-RIGHT-02",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "02",
+   "title": "Right turn signaling and speed",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a right turn",
+   "action": "use the right turn signal and slow down at least 100 feet from the corner",
+   "unless": "",
+   "statement": "WHEN making a right turn, the DRIVER MUST use the right turn signal and slow down at least 100 feet from the corner.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.67"
+   ]
+  },
+  {
+   "id": "TURN-RIGHT-03",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "03",
+   "title": "Right turn observation",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "starting to turn right",
+   "action": "look both ways",
+   "unless": "",
+   "statement": "WHEN starting to turn right, the DRIVER MUST look both ways.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.68"
+   ]
+  },
+  {
+   "id": "TURN-RIGHT-04",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "04",
+   "title": "Right turn road positioning",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a right turn",
+   "action": "keep as close as possible to the right edge of the road",
+   "unless": "",
+   "statement": "WHEN making a right turn, the DRIVER MUST keep as close as possible to the right edge of the road.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.69"
+   ]
+  },
+  {
+   "id": "TURN-RIGHT-05",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "05",
+   "title": "Right turn on red signal",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "turning right when the red signal is on",
+   "action": "come to a complete stop before the crosswalk, intersection, or stop sign, yield to pedestrians or other vehicles, and then proceed carefully",
+   "unless": "prohibited by law",
+   "statement": "WHEN turning right when the red signal is on, the DRIVER MUST come to a complete stop before the crosswalk, intersection, or stop sign, yield to pedestrians or other vehicles, and then proceed carefully, UNLESS prohibited by law.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "proceed carefully",
+     "explanation": "no specific speed or manner of proceeding defined"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "16.138"
+   ]
+  },
+  {
+   "id": "TURN-RIGHT-06",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "06",
+   "title": "Right turn and bicycles",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "preparing for a right turn",
+   "action": "slow down and merge with the bicycle traffic",
+   "unless": "",
+   "statement": "WHEN preparing for a right turn, the DRIVER SHOULD slow down and merge with the bicycle traffic.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.179",
+    "10.188"
+   ]
+  },
+  {
+   "id": "TURN-RIGHT-07",
+   "topic": "TURN",
+   "group": "RIGHT",
+   "number": "07",
+   "title": "Mandatory right turn sign",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "driving in the right lane and a 'RIGHT LANE MUST TURN RIGHT' sign is posted",
+   "action": "turn right at the next intersection",
+   "unless": "the sign indicates a different turning point",
+   "statement": "WHEN driving in the right lane and a 'RIGHT LANE MUST TURN RIGHT' sign is posted, the DRIVER MUST turn right at the next intersection, UNLESS the sign indicates a different turning point.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "6.151"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-01",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "01",
+   "title": "Left turn lane positioning",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "preparing to turn left",
+   "action": "signal for a lane change and move into the center lane when it is safe",
+   "unless": "",
+   "statement": "WHEN preparing to turn left, the DRIVER MUST signal for a lane change and move into the center lane when it is safe.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.73"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-02",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "02",
+   "title": "Left turn signaling and speed",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a left turn",
+   "action": "use the left turn signal and slow down at least 100 feet from the corner",
+   "unless": "",
+   "statement": "WHEN making a left turn, the DRIVER MUST use the left turn signal and slow down at least 100 feet from the corner.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.74"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-03",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "03",
+   "title": "Left turn observation",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "starting to turn left",
+   "action": "look in all directions",
+   "unless": "",
+   "statement": "WHEN starting to turn left, the DRIVER MUST look in all directions.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.75"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-04",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "04",
+   "title": "Left turn road positioning",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "entering the intersection for a left turn",
+   "action": "stay to the right of the center line",
+   "unless": "",
+   "statement": "WHEN entering the intersection for a left turn, the DRIVER MUST stay to the right of the center line.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.75"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-05",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "05",
+   "title": "Yielding when turning left",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "turning left",
+   "action": "yield the right-of-way to any vehicle coming straight through from the other direction",
+   "unless": "",
+   "statement": "WHEN turning left, the DRIVER MUST yield the right-of-way to any vehicle coming straight through from the other direction.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "5.18",
+    "7.75"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-06",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "06",
+   "title": "Completing a left turn",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "completing a left turn",
+   "action": "turn to the right of the center line of the road into which the DRIVER is turning by entering the lane in which the DRIVER will interfere the least with other traffic",
+   "unless": "",
+   "statement": "WHEN completing a left turn, the DRIVER MUST turn to the right of the center line of the road into which the DRIVER is turning by entering the lane in which the DRIVER will interfere the least with other traffic.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "interfere the least",
+     "explanation": "judgment call on lane selection based on traffic flow"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.76"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-07",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "07",
+   "title": "Left turn: one-way to two-way",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "turning left from a one-way street onto a two-way street",
+   "action": "turn from the left lane into the right lane, moving in the same direction",
+   "unless": "",
+   "statement": "WHEN turning left from a one-way street onto a two-way street, the DRIVER MUST turn from the left lane into the right lane, moving in the same direction.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "7.80"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-08",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "08",
+   "title": "Left turn: two-way to one-way",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "turning left onto a one-way street",
+   "action": "enter the street in the lane in which the DRIVER will interfere the least with other traffic",
+   "unless": "",
+   "statement": "WHEN turning left onto a one-way street, the DRIVER MUST enter the street in the lane in which the DRIVER will interfere the least with other traffic.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "interfere the least",
+     "explanation": "judgment call on lane selection based on traffic flow"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "7.83"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-09",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "09",
+   "title": "Left turn on green light",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "turning left on a green light",
+   "action": "yield the right-of-way to all traffic that is approaching from the opposite direction before turning",
+   "unless": "",
+   "statement": "WHEN turning left on a green light, the DRIVER MUST yield the right-of-way to all traffic that is approaching from the opposite direction before turning.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "This is an UNPROTECTED LEFT TURN.",
+   "evidence": [
+    "6.24"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-10",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "10",
+   "title": "Left turn on green arrow",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "a green arrow is displayed at the same time as a red light",
+   "action": "proceed carefully in the direction of the arrow after yielding the right-of-way to other vehicles and pedestrians",
+   "unless": "",
+   "statement": "WHEN a green arrow is displayed at the same time as a red light, the DRIVER MAY proceed carefully in the direction of the arrow after yielding the right-of-way to other vehicles and pedestrians.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "proceed carefully",
+     "explanation": "no specific speed or manner of proceeding defined"
+    }
+   ],
+   "note": "This is a PROTECTED LEFT TURN.",
+   "evidence": [
+    "6.21"
+   ]
+  },
+  {
+   "id": "TURN-LEFT-11",
+   "topic": "TURN",
+   "group": "LEFT",
+   "number": "11",
+   "title": "Multiple lanes turning left",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "two lanes of traffic are permitted to turn left and the DRIVER is in the left lane",
+   "action": "turn left",
+   "unless": "",
+   "statement": "WHEN two lanes of traffic are permitted to turn left and the DRIVER is in the left lane, the DRIVER MUST turn left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The handbook states traffic in the other lane has a choice.",
+   "evidence": [
+    "6.121"
+   ]
+  },
+  {
+   "id": "TURN-UTURN-01",
+   "topic": "TURN",
+   "group": "UTURN",
+   "number": "01",
+   "title": "Prohibited U-turn sign",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a no U-turn sign is posted at an intersection",
+   "action": "make a U-turn",
+   "unless": "",
+   "statement": "WHEN a no U-turn sign is posted at an intersection, the DRIVER MUST NOT make a U-turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "6.124"
+   ]
+  },
+  {
+   "id": "TURN-SIGN-01",
+   "topic": "TURN",
+   "group": "SIGN",
+   "number": "01",
+   "title": "No left turn sign",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a no left turn sign is posted at an intersection",
+   "action": "turn left",
+   "unless": "",
+   "statement": "WHEN a no left turn sign is posted at an intersection, the DRIVER MUST NOT turn left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "6.123"
+   ]
+  }
+ ]
+}

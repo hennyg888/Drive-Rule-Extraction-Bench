@@ -1,0 +1,227 @@
+{
+ "extraction": "extraction_outputs/z-ai/glm-4.6v-flash/thinking/mto_turning_no-handbook_2026_12_04.json",
+ "extractor": "z-ai/glm-4.6v-flash/thinking",
+ "provider": "z-ai",
+ "model": "glm-4.6v-flash",
+ "mode": "thinking",
+ "handbook": "mto",
+ "topic": "turning",
+ "modality": "no-handbook",
+ "date": "2026_12_04",
+ "prompt": "no-handbook-rules",
+ "schema": "prompts/no-handbook-rules/schema.json",
+ "parsed": true,
+ "rules": 11,
+ "vocabulary_terms": 8,
+ "errors": 28,
+ "rule_errors": 28,
+ "set_errors": 0,
+ "rules_with_errors": 11,
+ "format_validity": 0.0,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN within a PEDESTRIAN CROSSING, the DRIVER turning right MUST NOT enter the crosswalk.",
+     "actual": "WHEN within a PEDESTRIAN CROSSING, the DRIVER turning right MUST NOT enter the crosswalk until all pedestrians have cleared it.",
+     "difference": "«crosswalk.» → «crosswalk until all pedestrians have cleared it.»",
+     "label": "TURN_RIGHT-PED_CROSS-01 (rule 1)"
+    },
+    {
+     "rule": 1,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN at a STOP SIGN CONTROLLED INTERSECTION, the DRIVER turning right MUST yield to oncoming traffic before entering the intersection.",
+     "actual": "WHEN at a STOP SIGN CONTROLLED INTERSECTION, the DRIVER turning right MUST yield to ONCOMING TRAFFIC before entering the intersection.",
+     "difference": "«oncoming traffic» → «ONCOMING TRAFFIC»",
+     "label": "TURN_RIGHT-STOP_SIGN-01 (rule 2)"
+    },
+    {
+     "rule": 3,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN at a TRAFFIC LIGHT CONTROLLED INTERSECTION after the traffic light has turned red, the DRIVER MUST NOT turn right, UNLESS a sign permits right turn on red.",
+     "actual": "WHEN at a TRAFFIC LIGHT CONTROLLED INTERSECTION after the traffic light has turned red, the DRIVER MUST NOT turn right UNLESS a sign permits right turn on red.",
+     "difference": "«right,» → «right»",
+     "label": "TURN_RIGHT-ON_RED-01 (rule 4)"
+    },
+    {
+     "rule": 5,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN at a STOP SIGN CONTROLLED INTERSECTION, the DRIVER turning left MUST yield to oncoming traffic and pedestrians before entering the intersection.",
+     "actual": "WHEN at a STOP SIGN CONTROLLED INTERSECTION, the DRIVER turning left MUST yield to ONCOMING TRAFFIC and PEDESTRIANS before entering the intersection.",
+     "difference": "«oncoming traffic» → «ONCOMING TRAFFIC»; «pedestrians» → «PEDESTRIANS»",
+     "label": "TURN_LEFT-STOP_SIGN-01 (rule 6)"
+    },
+    {
+     "rule": 6,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN within a PEDESTRIAN CROSSING, the DRIVER turning left MUST NOT enter the crosswalk.",
+     "actual": "WHEN within a PEDESTRIAN CROSSING, the DRIVER turning left MUST NOT enter the crosswalk until all pedestrians have cleared it.",
+     "difference": "«crosswalk.» → «crosswalk until all pedestrians have cleared it.»",
+     "label": "TURN_LEFT-PED_CROSS-01 (rule 7)"
+    },
+    {
+     "rule": 7,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN at a TRAFFIC LIGHT CONTROLLED INTERSECTION after the traffic light has turned red, the DRIVER MUST NOT turn left, UNLESS a sign permits left turn on red.",
+     "actual": "WHEN at a TRAFFIC LIGHT CONTROLLED INTERSECTION after the traffic light has turned red, the DRIVER MUST NOT turn left UNLESS a sign permits left turn on red.",
+     "difference": "«left,» → «left»",
+     "label": "TURN_LEFT-ON_RED-01 (rule 8)"
+    }
+   ],
+   "errors": 6,
+   "rules_affected": 6
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "id is not topic-group-number (TURN-TURN_RIGHT-01)",
+     "label": "TURN_RIGHT-PED_CROSS-01 (rule 1)"
+    },
+    {
+     "rule": 0,
+     "message": "group code 'TURN_RIGHT' is not 2-5 capital letters",
+     "label": "TURN_RIGHT-PED_CROSS-01 (rule 1)"
+    },
+    {
+     "rule": 1,
+     "message": "id is not topic-group-number (TURN-TURN_RIGHT-02)",
+     "label": "TURN_RIGHT-STOP_SIGN-01 (rule 2)"
+    },
+    {
+     "rule": 1,
+     "message": "group code 'TURN_RIGHT' is not 2-5 capital letters",
+     "label": "TURN_RIGHT-STOP_SIGN-01 (rule 2)"
+    },
+    {
+     "rule": 2,
+     "message": "id is not topic-group-number (TURN-TURN_RIGHT-03)",
+     "label": "TURN_RIGHT-LIGHT-01 (rule 3)"
+    },
+    {
+     "rule": 2,
+     "message": "group code 'TURN_RIGHT' is not 2-5 capital letters",
+     "label": "TURN_RIGHT-LIGHT-01 (rule 3)"
+    },
+    {
+     "rule": 3,
+     "message": "id is not topic-group-number (TURN-TURN_RIGHT-04)",
+     "label": "TURN_RIGHT-ON_RED-01 (rule 4)"
+    },
+    {
+     "rule": 3,
+     "message": "group code 'TURN_RIGHT' is not 2-5 capital letters",
+     "label": "TURN_RIGHT-ON_RED-01 (rule 4)"
+    },
+    {
+     "rule": 4,
+     "message": "id is not topic-group-number (TURN-TURN_LEFT-01)",
+     "label": "TURN_LEFT-LIGHT-01 (rule 5)"
+    },
+    {
+     "rule": 4,
+     "message": "group code 'TURN_LEFT' is not 2-5 capital letters",
+     "label": "TURN_LEFT-LIGHT-01 (rule 5)"
+    },
+    {
+     "rule": 5,
+     "message": "id is not topic-group-number (TURN-TURN_LEFT-02)",
+     "label": "TURN_LEFT-STOP_SIGN-01 (rule 6)"
+    },
+    {
+     "rule": 5,
+     "message": "group code 'TURN_LEFT' is not 2-5 capital letters",
+     "label": "TURN_LEFT-STOP_SIGN-01 (rule 6)"
+    },
+    {
+     "rule": 6,
+     "message": "id is not topic-group-number (TURN-TURN_LEFT-03)",
+     "label": "TURN_LEFT-PED_CROSS-01 (rule 7)"
+    },
+    {
+     "rule": 6,
+     "message": "group code 'TURN_LEFT' is not 2-5 capital letters",
+     "label": "TURN_LEFT-PED_CROSS-01 (rule 7)"
+    },
+    {
+     "rule": 7,
+     "message": "id is not topic-group-number (TURN-TURN_LEFT-04)",
+     "label": "TURN_LEFT-ON_RED-01 (rule 8)"
+    },
+    {
+     "rule": 7,
+     "message": "group code 'TURN_LEFT' is not 2-5 capital letters",
+     "label": "TURN_LEFT-ON_RED-01 (rule 8)"
+    },
+    {
+     "rule": 8,
+     "message": "id is not topic-group-number (TURN-U_TURN-01)",
+     "label": "U_TURN-LIGHT-01 (rule 9)"
+    },
+    {
+     "rule": 8,
+     "message": "group code 'U_TURN' is not 2-5 capital letters",
+     "label": "U_TURN-LIGHT-01 (rule 9)"
+    },
+    {
+     "rule": 9,
+     "message": "id is not topic-group-number (TURN-U_TURN-02)",
+     "label": "U_TURN-STOP_SIGN-01 (rule 10)"
+    },
+    {
+     "rule": 9,
+     "message": "group code 'U_TURN' is not 2-5 capital letters",
+     "label": "U_TURN-STOP_SIGN-01 (rule 10)"
+    },
+    {
+     "rule": 10,
+     "message": "id is not topic-group-number (TURN-SIGNALING-01)",
+     "label": "SIGNALING-BEFORE_TURNS-01 (rule 11)"
+    },
+    {
+     "rule": 10,
+     "message": "group code 'SIGNALING' is not 2-5 capital letters",
+     "label": "SIGNALING-BEFORE_TURNS-01 (rule 11)"
+    }
+   ],
+   "errors": 22,
+   "rules_affected": 11
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "6. Evidence": {
+   "applicable": false,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:19:00",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

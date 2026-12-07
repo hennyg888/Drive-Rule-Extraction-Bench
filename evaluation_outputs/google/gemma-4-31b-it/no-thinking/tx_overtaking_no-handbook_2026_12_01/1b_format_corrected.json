@@ -1,0 +1,223 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "region": "Texas, United States",
+ "vocabulary": [
+  {
+   "term": "PASS",
+   "definition": "The act of proceeding past a vehicle traveling in the same direction."
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver who is overtaking another vehicle."
+  },
+  {
+   "term": "SOLID LINE",
+   "definition": "A continuous, unbroken pavement marking indicating that lane changes or passing are prohibited."
+  },
+  {
+   "term": "BROKEN LINE",
+   "definition": "A dashed pavement marking indicating that lane changes or passing are permitted when safe."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-GEN-01",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "01",
+   "title": "Passing on the left",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "the PASSER intends to PASS another vehicle",
+   "action": "pass on the left",
+   "unless": "",
+   "statement": "WHEN the PASSER intends to PASS another vehicle, the PASSER MAY pass on the left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-02",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "02",
+   "title": "Passing on the right",
+   "force": "PERMISSION",
+   "modal": "MAY ONLY",
+   "actor": "PASSER",
+   "when": "the vehicle being passed is moving forward in the same direction AND is making or about to make a left turn OR there is a separate lane for traffic moving in the same direction",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN the vehicle being passed is moving forward in the same direction AND is making or about to make a left turn OR there is a separate lane for traffic moving in the same direction, the PASSER MAY ONLY pass on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing on double solid lines",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "the road is marked with a double SOLID LINE",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN the road is marked with a double SOLID LINE, the PASSER MUST NOT pass.",
+   "penalty": "Fine",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "No passing on bridges or viaducts",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "the PASSER is on a bridge, viaduct, or tunnel",
+   "action": "pass",
+   "unless": "the road has two or more lanes of traffic in the same direction",
+   "statement": "WHEN the PASSER is on a bridge, viaduct, or tunnel, the PASSER MUST NOT pass, UNLESS the road has two or more lanes of traffic in the same direction.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-03",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "03",
+   "title": "No passing at intersections",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "the PASSER is approaching or crossing an intersection",
+   "action": "pass",
+   "unless": "passing is permitted by official signs or pavement markings",
+   "statement": "WHEN the PASSER is approaching or crossing an intersection, the PASSER MUST NOT pass, UNLESS passing is permitted by official signs or pavement markings.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-04",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "04",
+   "title": "No passing on curves or hills",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "the PASSER is on a curve or crest of a hill AND the view is obstructed",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN the PASSER is on a curve or crest of a hill AND the view is obstructed, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the view is obstructed",
+     "explanation": "no specific sight distance provided"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Safe passing requirement",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "the PASSER is making a PASS",
+   "action": "ensure the PASS can be completed safely without interfering with the safe operation of the vehicle being passed or any vehicle approaching from the opposite direction",
+   "unless": "",
+   "statement": "WHEN the PASSER is making a PASS, the PASSER MUST ensure the PASS can be completed safely without interfering with the safe operation of the vehicle being passed or any vehicle approaching from the opposite direction.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safely",
+     "explanation": "subjective judgment of risk"
+    },
+    {
+     "term": "without interfering with the safe operation",
+     "explanation": "no specific distance or speed defined"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-02",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "02",
+   "title": "Returning to lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "the PASSER has completed the PASS",
+   "action": "return to the original lane of travel after the vehicle being passed is clearly visible in the rearview mirror",
+   "unless": "",
+   "statement": "WHEN the PASSER has completed the PASS, the PASSER MUST return to the original lane of travel after the vehicle being passed is clearly visible in the rearview mirror.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "clearly visible",
+     "explanation": "no specific distance defined"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Duty of vehicle being passed",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a vehicle being passed",
+   "when": "a PASSER is overtaking the vehicle",
+   "action": "continue in the current lane and maintain a steady speed",
+   "unless": "a decrease in speed is necessary for safety",
+   "statement": "WHEN a PASSER is overtaking the vehicle, the DRIVER of a vehicle being passed MUST continue in the current lane and maintain a steady speed, UNLESS a decrease in speed is necessary for safety.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "necessary for safety",
+     "explanation": "no specific criteria for safety emergency"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-01",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "01",
+   "title": "Broken line passing",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "there is a BROKEN LINE at the left of the lane AND the way is clear",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN there is a BROKEN LINE at the left of the lane AND the way is clear, the PASSER MAY pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the way is clear",
+     "explanation": "no specific sight distance given"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

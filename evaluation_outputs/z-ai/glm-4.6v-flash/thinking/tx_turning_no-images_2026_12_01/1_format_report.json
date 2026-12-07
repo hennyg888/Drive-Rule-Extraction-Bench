@@ -1,0 +1,131 @@
+{
+ "extraction": "extraction_outputs/z-ai/glm-4.6v-flash/thinking/tx_turning_no-images_2026_12_01.json",
+ "extractor": "z-ai/glm-4.6v-flash/thinking",
+ "provider": "z-ai",
+ "model": "glm-4.6v-flash",
+ "mode": "thinking",
+ "handbook": "tx",
+ "topic": "turning",
+ "modality": "no-images",
+ "date": "2026_12_01",
+ "prompt": "no-image-rules",
+ "schema": "prompts/no-image-rules/schema.json",
+ "parsed": true,
+ "rules": 4,
+ "vocabulary_terms": 4,
+ "errors": 10,
+ "rule_errors": 10,
+ "set_errors": 0,
+ "rules_with_errors": 4,
+ "format_validity": 0.0,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN When preparing to make a right turn., the DRIVER MUST Signal for a lane change well ahead of the turning point, move the vehicle to the far right lane, use the right turn signal, slow down at least 100 feet from the corner, look both ways before starting to turn, keep as close as possible to the right edge of the road, turn using both hands on the wheel..",
+     "actual": "WHEN preparing to make a right turn, the DRIVER MUST signal for a lane change well ahead of the turning point, move the vehicle to the far right lane, use the right turn signal, slow down at least 100 feet from the corner, look both ways before starting to turn, keep as close as possible to the right edge of the road, and turn using both hands on the wheel.",
+     "difference": "dropped «When»; «turn.,» → «turn,»; «Signal» → «signal»; … (2 more)",
+     "label": "TURN-PROC-RT-01 (rule 1)"
+    },
+    {
+     "rule": 1,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN When preparing to make a left turn., the DRIVER MUST Signal for lane change well ahead of the turning point, move into the center lane, use the left turn signal, slow down at least 100 feet from the corner, look in all directions before starting to turn, stay to the right of the center line as you enter the intersection, yield the right-of-way to any vehicle approaching from the opposite direction, turn to the right of the center line into the lane that interferes the least with other traffic, and once completed, signal and change lanes if necessary..",
+     "actual": "WHEN preparing to make a left turn, the DRIVER MUST signal for lane change well ahead of the turning point, move into the center lane, use the left turn signal, slow down at least 100 feet from the corner, look in all directions before starting to turn, stay to the right of the center line as you enter the intersection, yield the right-of-way to any vehicle approaching from the opposite direction, turn to the right of the center line into the lane that interferes the least with other traffic, and once completed, signal and change lanes if necessary.",
+     "difference": "dropped «When»; «turn.,» → «turn,»; «Signal» → «signal»; … (1 more)",
+     "label": "TURN-PROC-LT-01 (rule 2)"
+    },
+    {
+     "rule": 2,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN At an intersection where a sign prohibits turning left., the DRIVER MUST NOT Turn left..",
+     "actual": "WHEN at an intersection where a sign prohibits turning left, the DRIVER MUST NOT turn left.",
+     "difference": "«At» → «at»; «left.,» → «left,»; «Turn left..» → «turn left.»",
+     "label": "TURN-PROH-LT-01 (rule 3)"
+    },
+    {
+     "rule": 3,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN At an intersection where a sign prohibits a U-turn., the DRIVER MUST NOT Make a U-turn..",
+     "actual": "WHEN at an intersection where a sign prohibits a U-turn, the DRIVER MUST NOT make a U-turn.",
+     "difference": "«At» → «at»; «U-turn.,» → «U-turn,»; «Make» → «make»; … (1 more)",
+     "label": "TURN-PROH-UT-01 (rule 4)"
+    }
+   ],
+   "errors": 4,
+   "rules_affected": 4
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "id is not topic-group-number (TURN-PROC-01)",
+     "label": "TURN-PROC-RT-01 (rule 1)"
+    },
+    {
+     "rule": 1,
+     "message": "id is not topic-group-number (TURN-PROC-02)",
+     "label": "TURN-PROC-LT-01 (rule 2)"
+    },
+    {
+     "rule": 2,
+     "message": "id is not topic-group-number (TURN-PROHIB-01)",
+     "label": "TURN-PROH-LT-01 (rule 3)"
+    },
+    {
+     "rule": 2,
+     "message": "group code 'PROHIB' is not 2-5 capital letters",
+     "label": "TURN-PROH-LT-01 (rule 3)"
+    },
+    {
+     "rule": 3,
+     "message": "id is not topic-group-number (TURN-PROHIB-02)",
+     "label": "TURN-PROH-UT-01 (rule 4)"
+    },
+    {
+     "rule": 3,
+     "message": "group code 'PROHIB' is not 2-5 capital letters",
+     "label": "TURN-PROH-UT-01 (rule 4)"
+    }
+   ],
+   "errors": 6,
+   "rules_affected": 4
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "6. Evidence": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:19:01",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

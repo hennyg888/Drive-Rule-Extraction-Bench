@@ -1,0 +1,30 @@
+# Format check: mto_overtaking_no-images_2026_11_27
+
+Stage 1 of the candidate check pipeline, on the extraction as written. Vocabulary use is not checked here (it is wording, not format).
+
+| | |
+|---|---|
+| Extraction | `extraction_outputs/anthropic/claude-opus-5.5/mto_overtaking_no-images_2026_11_27.json` |
+| Extractor | anthropic / claude-opus-5.5 |
+| Handbook · topic · modality | mto · overtaking · no-images |
+| Prompt (schema) | no-image-rules (`prompts/no-image-rules/schema.json`) |
+| Rules · vocabulary terms | 60 · 17 |
+| **Format validity** | **59 of 60 rules without a format error (98.3%)** |
+| Errors | 1 (1 in rules, 0 in the set as a whole) |
+| Checked | 2026-12-05T21:18:53 |
+
+## Summary
+
+| Check | What it tests | Errors | Rules affected | Result |
+|---|---|---:|---:|---|
+| 1. JSON | the file parses as JSON | 0 | 0 | pass |
+| 2. Schema | matches the prompt's schema | 0 | 0 | pass |
+| 3. Statement | statement is the fields filled into the grammar | 0 | 0 | pass |
+| 4. Ids | ids and numbering | 0 | 0 | pass |
+| 5. Force/modal | the force allows the modal | 0 | 0 | pass |
+| 6. Evidence | every rule cites existing corpus ids | 0 | 0 | pass |
+| 7. Vague terms | vague terms appear in the statement | 1 | 1 | **fail** |
+
+## 7. Vague terms: vague terms appear in the statement (1)
+
+- **PASS-USER-11 (rule 32)**: vague term 'as much distance as possible' is not in the statement

@@ -11,7 +11,13 @@ Params (in models.yaml or --set):
                       on a fallback model chosen by Anthropic (Opus and Sonnet only)
     cache             true: cache the prompt, so a second run on the same pages reads it at a tenth of
                       the price (the first run pays 1.25 times for writing it)
+    extra_body        extra request fields for an Anthropic-compatible API (e.g. OpenRouter's
+                      {provider: {only: [anthropic]}})
+
+Settings: base_url and api_key_env point the SDK at an Anthropic-compatible API such as OpenRouter's
+(base_url https://openrouter.ai/api, api_key_env OPENROUTER_API_KEY: the key is sent as a Bearer token).
 """
+import os
 import time
 
 import anthropic
@@ -48,6 +54,11 @@ class ClaudeModel(ChatModel):
             opts = {"max_retries": self.settings.get("max_retries", 2), "timeout": self.settings.get("timeout", 3600)}
             if self.settings.get("base_url"):
                 opts["base_url"] = self.settings["base_url"]
+            if self.settings.get("api_key_env"):   # another service's key, sent as a Bearer token (e.g. OpenRouter)
+                key = os.environ.get(self.settings["api_key_env"])
+                if not key:
+                    raise ModelError(f"{self.name}: set {self.settings['api_key_env']} in .env")
+                opts["auth_token"] = key
             self._client = anthropic.Anthropic(**opts)
         return self._client
 
@@ -68,6 +79,8 @@ class ClaudeModel(ChatModel):
             kw["output_config"] = output_config
         if p.get("cache"):
             kw["cache_control"] = {"type": "ephemeral"}
+        if p.get("extra_body"):   # extra fields for a compatible API, e.g. OpenRouter's provider routing
+            kw["extra_body"] = p["extra_body"]
         return kw
 
     def count_tokens(self, content, system=None):

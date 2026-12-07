@@ -1,0 +1,110 @@
+{
+ "extraction": "extraction_outputs/meta/muse-glimmer-30b/reasoning-low/ca_parking_no-handbook_2026_12_02.json",
+ "extractor": "meta/muse-glimmer-30b/reasoning-low",
+ "provider": "meta",
+ "model": "muse-glimmer-30b",
+ "mode": "reasoning-low",
+ "handbook": "ca",
+ "topic": "parking",
+ "modality": "no-handbook",
+ "date": "2026_12_02",
+ "prompt": "no-handbook-rules",
+ "schema": "prompts/no-handbook-rules/schema.json",
+ "parsed": true,
+ "rules": 13,
+ "vocabulary_terms": 8,
+ "errors": 7,
+ "rule_errors": 7,
+ "set_errors": 0,
+ "rules_with_errors": 6,
+ "format_validity": 0.5385,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 3,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN PARK within 15 feet of an intersection, the DRIVER MUST NOT PARK, UNLESS the intersection is controlled by a traffic control device and PARK is on the far side.",
+     "actual": "WHEN PARK within 15 feet of an intersection, the DRIVER MUST NOT PARK UNLESS the intersection is controlled by a traffic control device and PARK is on the far side.",
+     "difference": "«PARK,» → «PARK»",
+     "label": "PARK-LOC-04 (rule 4)"
+    },
+    {
+     "rule": 9,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN STOP within an intersection, the DRIVER MUST NOT STOP, UNLESS STOP is necessary for safety or compliance with law.",
+     "actual": "WHEN STOP within an intersection, the DRIVER MUST NOT STOP UNLESS STOP is necessary for safety or compliance with law.",
+     "difference": "«STOP,» → «STOP»",
+     "label": "STOP-LOC-02 (rule 10)"
+    }
+   ],
+   "errors": 2,
+   "rules_affected": 2
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 8,
+     "message": "id is not topic-group-number (PARK-STOP-01)",
+     "label": "STOP-LOC-01 (rule 9)"
+    },
+    {
+     "rule": 9,
+     "message": "id is not topic-group-number (PARK-STOP-02)",
+     "label": "STOP-LOC-02 (rule 10)"
+    },
+    {
+     "rule": 10,
+     "message": "id is not topic-group-number (PARK-STOP-03)",
+     "label": "STOP-LOC-03 (rule 11)"
+    },
+    {
+     "rule": 11,
+     "message": "id is not topic-group-number (PARK-STAND-01)",
+     "label": "STAND-LOC-01 (rule 12)"
+    },
+    {
+     "rule": 12,
+     "message": "id is not topic-group-number (PARK-GEN-01)",
+     "label": "PARK-ATTEND-01 (rule 13)"
+    }
+   ],
+   "errors": 5,
+   "rules_affected": 5
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "6. Evidence": {
+   "applicable": false,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:18:55",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

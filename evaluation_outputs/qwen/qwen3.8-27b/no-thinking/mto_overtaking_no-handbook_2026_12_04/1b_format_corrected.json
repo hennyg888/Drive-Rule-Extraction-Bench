@@ -1,0 +1,224 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "region": "Ontario, Canada",
+ "vocabulary": [
+  {
+   "term": "PASS",
+   "definition": "Changing lanes to move past a slower vehicle, then returning to the original lane."
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver making a PASS."
+  },
+  {
+   "term": "PEDESTRIAN CROSSOVER",
+   "definition": "A marked area on the roadway for pedestrians to cross, indicated by signs or markings."
+  },
+  {
+   "term": "CYCLIST",
+   "definition": "A person riding a bicycle or other non-motorized human-powered vehicle."
+  },
+  {
+   "term": "BROKEN LINE",
+   "definition": "A road marking consisting of dashed lines indicating that lane changes are permitted when safe."
+  },
+  {
+   "term": "SOLID LINE",
+   "definition": "A continuous road marking indicating that lane changes are prohibited or discouraged."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-GEN-01",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "01",
+   "title": "General requirement to keep left",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "driving on a two-lane highway",
+   "action": "keep as near to the right-hand edge of the highway as is practicable",
+   "unless": "",
+   "statement": "WHEN driving on a two-lane highway, the DRIVER MUST keep as near to the right-hand edge of the highway as is practicable.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "as is practicable",
+     "explanation": "depends on road conditions, traffic, and vehicle size"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Pass on the left only",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "passing another vehicle",
+   "action": "pass on the right side of the vehicle being passed",
+   "unless": "the vehicle being passed has given a signal to turn right AND the PASSER can pass safely",
+   "statement": "WHEN passing another vehicle, the PASSER MUST NOT pass on the right side of the vehicle being passed UNLESS the vehicle being passed has given a signal to turn right AND the PASSER can pass safely.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "can pass safely",
+     "explanation": "no specific distance or speed limit defined"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-02",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "02",
+   "title": "Ensure clear view before passing",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "preparing to pass another vehicle",
+   "action": "ensure there is a clear view of the oncoming traffic",
+   "unless": "",
+   "statement": "WHEN preparing to pass another vehicle, the PASSER MUST ensure there is a clear view of the oncoming traffic.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "clear view",
+     "explanation": "subjective judgment of visibility"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing near a pedestrian crossover",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 30 metres of a PEDESTRIAN CROSSOVER",
+   "action": "pass any vehicle",
+   "unless": "",
+   "statement": "WHEN within 30 metres of a PEDESTRIAN CROSSOVER, the PASSER MUST NOT pass any vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "No passing on a hill or curve",
+   "force": "ADVICE",
+   "modal": "SHOULD NOT",
+   "actor": "PASSER",
+   "when": "on a hill or curve where oncoming traffic cannot be seen",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN on a hill or curve where oncoming traffic cannot be seen, the PASSER SHOULD NOT pass another vehicle.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "cannot be seen",
+     "explanation": "depends on sight distance and road geometry"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-01",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "01",
+   "title": "Solid line: no passing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "there is a SOLID LINE at the left of the PASSER's lane",
+   "action": "cross the SOLID LINE to pass",
+   "unless": "",
+   "statement": "WHEN there is a SOLID LINE at the left of the PASSER's lane, the PASSER MUST NOT cross the SOLID LINE to pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-02",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "02",
+   "title": "Broken line: passing allowed",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "there is a BROKEN LINE at the left of the PASSER's lane AND the way is clear AND enough broken line remains ahead to complete the PASS",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN there is a BROKEN LINE at the left of the PASSER's lane AND the way is clear AND enough broken line remains ahead to complete the PASS, the PASSER MAY pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "the way is clear",
+     "explanation": "no gap or sight distance given"
+    },
+    {
+     "term": "enough broken line remains ahead",
+     "explanation": "length not given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-01",
+   "topic": "PASS",
+   "group": "USER",
+   "number": "01",
+   "title": "Cyclists: one metre",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER of a motor vehicle",
+   "when": "passing a CYCLIST",
+   "action": "keep at least 1 metre between the vehicle and the CYCLIST, where practical",
+   "unless": "",
+   "statement": "WHEN passing a CYCLIST, the DRIVER of a motor vehicle MUST keep at least 1 metre between the vehicle and the CYCLIST, where practical.",
+   "penalty": "A fine and two demerit points.",
+   "vague_terms": [
+    {
+     "term": "where practical",
+     "explanation": "does not say when 1 metre is impractical"
+    }
+   ],
+   "note": "Changing lanes to pass a cyclist whenever possible is advised as well; that is a separate ADVICE rule."
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Do not slow down when being passed",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER being passed",
+   "when": "being passed by another vehicle",
+   "action": "increase speed or take any action that would interfere with the PASS",
+   "unless": "",
+   "statement": "WHEN being passed by another vehicle, the DRIVER being passed MUST NOT increase speed or take any action that would interfere with the PASS.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "interfere with the PASS",
+     "explanation": "subjective judgment of interference"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

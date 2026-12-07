@@ -1,0 +1,1569 @@
+{
+ "vocab_map": [
+  {
+   "cand": "DRIVER",
+   "gold": "DRIVER"
+  },
+  {
+   "cand": "CYCLIST",
+   "gold": "CYCLIST"
+  },
+  {
+   "cand": "HIGHWAY",
+   "gold": null
+  },
+  {
+   "cand": "ROADWAY",
+   "gold": null
+  },
+  {
+   "cand": "INTERSECTION",
+   "gold": null
+  },
+  {
+   "cand": "CROSSWALK",
+   "gold": "CROSSWALK"
+  },
+  {
+   "cand": "PEDESTRIAN CROSSOVER",
+   "gold": null
+  },
+  {
+   "cand": "BLIND SPOT",
+   "gold": "BLIND SPOT"
+  },
+  {
+   "cand": "U-TURN",
+   "gold": "U-TURN"
+  },
+  {
+   "cand": "TWO-WAY LEFT-TURN LANE",
+   "gold": "TWO-WAY LEFT-TURN LANE"
+  },
+  {
+   "cand": "ROUNDABOUT",
+   "gold": null
+  }
+ ],
+ "gold": [
+  {
+   "id": "TURN-GEN-01",
+   "status": "covered",
+   "by": [
+    "C1",
+    "C4"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-02",
+   "status": "covered",
+   "by": [
+    "C2",
+    "C4"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-03",
+   "status": "covered",
+   "by": [
+    "C1"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-04",
+   "status": "partial",
+   "by": [
+    "C19",
+    "C22"
+   ],
+   "dim": "condition",
+   "type": "granularity",
+   "why": "C19 and C22 yield only to \"approaching vehicle\" and \"pedestrian lawfully crossing\"; gold says \"MUST yield the RIGHT-OF-WAY\" generally."
+  },
+  {
+   "id": "TURN-GEN-05",
+   "status": "partial",
+   "by": [
+    "C6"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C6 applies only \"approaching an INTERSECTION to turn\"; gold applies whenever \"about to turn\"."
+  },
+  {
+   "id": "TURN-GEN-06",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-07",
+   "status": "partial",
+   "by": [
+    "C4",
+    "C6"
+   ],
+   "dim": "condition",
+   "type": "faithfulness",
+   "why": "C4 checks mirrors and blind spot \"approaching a turn\"; gold requires checks \"before slowing down\", including the three-point-turn approach."
+  },
+  {
+   "id": "TURN-GEN-08",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-09",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-10",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-11",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-12",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-13",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-14",
+   "status": "partial",
+   "by": [
+    "C28",
+    "C36"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C28/C36 add \"UNLESS directed otherwise by a police officer\" and omit the sidewalk-edge stopping point; gold has no exception."
+  },
+  {
+   "id": "TURN-GEN-15",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-16",
+   "status": "covered",
+   "by": [
+    "C6"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-17",
+   "status": "covered",
+   "by": [
+    "C4"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-18",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-19",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-20",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-21",
+   "status": "partial",
+   "by": [
+    "C14"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C14 applies only \"from one of two or more lanes designated for turns\"; gold applies to every turn into the corresponding lane."
+  },
+  {
+   "id": "TURN-GEN-22",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-23",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-24",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-25",
+   "status": "covered",
+   "by": [
+    "C5"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-GEN-26",
+   "status": "covered",
+   "by": [
+    "C25",
+    "C26"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-RT-01",
+   "status": "partial",
+   "by": [
+    "C8",
+    "C9"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C8 adds \"UNLESS ... the length of the commercial motor vehicle ... necessitates a departure\"; gold excepts only signs or markings."
+  },
+  {
+   "id": "TURN-RT-02",
+   "status": "partial",
+   "by": [
+    "C8"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C8 adds a commercial-vehicle length exception; gold's only exception is \"signs or pavement markings indicate otherwise\"."
+  },
+  {
+   "id": "TURN-RT-03",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-RT-04",
+   "status": "covered",
+   "by": [
+    "C40"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-RT-05",
+   "status": "covered",
+   "by": [
+    "C40"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-RT-06",
+   "status": "partial",
+   "by": [
+    "C22"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C22 covers only pedestrians \"lawfully crossing in the turning path\"; gold includes pedestrians \"in or approaching the DRIVER's path\"."
+  },
+  {
+   "id": "TURN-RT-07",
+   "status": "partial",
+   "by": [
+    "C8"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C8 lacks gold's \"UNLESS that lane is blocked by parked vehicles\" exception and adds a commercial-vehicle one."
+  },
+  {
+   "id": "TURN-RT-08",
+   "status": "covered",
+   "by": [
+    "C41"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-RT-09",
+   "status": "covered",
+   "by": [
+    "C37"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-RT-10",
+   "status": "partial",
+   "by": [
+    "C36",
+    "C37"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C36/C37 require stop and yield but omit gold's \"signal the turn\" requirement for right turns on red."
+  },
+  {
+   "id": "TURN-RT-11",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-RT-12",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-RT-13",
+   "status": "covered",
+   "by": [
+    "C42"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-RT-14",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-01",
+   "status": "covered",
+   "by": [
+    "C10",
+    "C11",
+    "C12",
+    "C13"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-02",
+   "status": "partial",
+   "by": [
+    "C4",
+    "C10"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C4/C10 cover the lane move, mirrors and blind spot but omit gold's \"look ahead, behind, left, right and left again\"."
+  },
+  {
+   "id": "TURN-LT-03",
+   "status": "partial",
+   "by": [
+    "C19",
+    "C22"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C22 covers pedestrians \"lawfully crossing in the turning path\"; gold also requires waiting for pedestrians \"approaching the DRIVER's path\"."
+  },
+  {
+   "id": "TURN-LT-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-05",
+   "status": "covered",
+   "by": [
+    "C20"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-06",
+   "status": "partial",
+   "by": [
+    "C21"
+   ],
+   "dim": "strength",
+   "type": "strength",
+   "why": "C21 says \"MUST turn to the left of the centre\"; gold says \"SHOULD turn to the left of the other vehicle\"."
+  },
+  {
+   "id": "TURN-LT-07",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-08",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-09",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-10",
+   "status": "partial",
+   "by": [
+    "C10",
+    "C12"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C10/C12 give the lanes but omit gold's \"then move into the right curb lane when possible\"."
+  },
+  {
+   "id": "TURN-LT-11",
+   "status": "covered",
+   "by": [
+    "C10",
+    "C13"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-12",
+   "status": "partial",
+   "by": [
+    "C11",
+    "C12"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C11/C12 give the lanes but omit gold's \"then move into the right curb lane when possible\"."
+  },
+  {
+   "id": "TURN-LT-13",
+   "status": "covered",
+   "by": [
+    "C11",
+    "C13"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-14",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-15",
+   "status": "covered",
+   "by": [
+    "C38"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-16",
+   "status": "covered",
+   "by": [
+    "C36",
+    "C38"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-17",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LT-18",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LTL-01",
+   "status": "partial",
+   "by": [
+    "C14"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C14 applies only to \"two or more lanes designated for turns\"; gold applies wherever \"left-turn lanes are marked on the pavement\"."
+  },
+  {
+   "id": "TURN-LTL-02",
+   "status": "partial",
+   "by": [
+    "C18"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C18 says signal and enter shortly before the turn but omits gold's \"and slow down\"."
+  },
+  {
+   "id": "TURN-LTL-03",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LTL-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-LTL-05",
+   "status": "covered",
+   "by": [
+    "C18"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-SIG-01",
+   "status": "covered",
+   "by": [
+    "C30"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-SIG-02",
+   "status": "covered",
+   "by": [
+    "C22"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-SIG-03",
+   "status": "covered",
+   "by": [
+    "C32"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-SIG-04",
+   "status": "covered",
+   "by": [
+    "C31"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-SIG-05",
+   "status": "partial",
+   "by": [
+    "C35"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C35 lets the driver \"otherwise proceed with caution\"; gold says absolutely \"MUST NOT start a left turn\" on the yellow arrow."
+  },
+  {
+   "id": "TURN-SIG-06",
+   "status": "covered",
+   "by": [
+    "C35"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-SIG-07",
+   "status": "partial",
+   "by": [
+    "C33"
+   ],
+   "dim": "condition",
+   "type": "faithfulness",
+   "why": "C33 requires yielding only \"to opposing traffic\"; gold allows the turn when \"clear of traffic and PEDESTRIANS\"."
+  },
+  {
+   "id": "TURN-SIG-08",
+   "status": "covered",
+   "by": [
+    "C39"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-SIG-09",
+   "status": "covered",
+   "by": [
+    "C31"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-SIG-10",
+   "status": "partial",
+   "by": [
+    "C34"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C34 adds \"UNLESS directed otherwise by a police officer\"; gold \"MUST NOT begin turning left\" has no exception."
+  },
+  {
+   "id": "TURN-SIG-11",
+   "status": "covered",
+   "by": [
+    "C39"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-SIG-12",
+   "status": "covered",
+   "by": [
+    "C35"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-SIGN-01",
+   "status": "partial",
+   "by": [
+    "C16"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C16 adds \"UNLESS directed to do so by a police officer\"; gold no-left-turn prohibition has no exception."
+  },
+  {
+   "id": "TURN-SIGN-02",
+   "status": "partial",
+   "by": [
+    "C16"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C16 adds \"UNLESS directed to do so by a police officer\"; gold timed no-left-turn prohibition has no exception."
+  },
+  {
+   "id": "TURN-SIGN-03",
+   "status": "partial",
+   "by": [
+    "C16"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C16 adds \"UNLESS directed to do so by a police officer\"; gold no-right-turn-on-red prohibition has no exception."
+  },
+  {
+   "id": "TURN-SIGN-04",
+   "status": "partial",
+   "by": [
+    "C17"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C17 adds \"UNLESS directed otherwise by a police officer\"; gold \"MUST travel in the direction shown\" has no exception."
+  },
+  {
+   "id": "TURN-RBT-01",
+   "status": "covered",
+   "by": [
+    "C45"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-RBT-02",
+   "status": "covered",
+   "by": [
+    "C45"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-RBT-03",
+   "status": "partial",
+   "by": [
+    "C46"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C46 says \"signal right before taking the intended exit\" but omits gold's \"watch for PEDESTRIANS when exiting\"."
+  },
+  {
+   "id": "TURN-RBT-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-USER-01",
+   "status": "covered",
+   "by": [
+    "C22"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-UT-01",
+   "status": "covered",
+   "by": [
+    "C54"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-UT-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-UT-03",
+   "status": "partial",
+   "by": [
+    "C16"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C16 adds \"UNLESS directed to do so by a police officer\"; gold \"MUST NOT make a U-TURN\" under a sign has no exception."
+  },
+  {
+   "id": "TURN-UT-04",
+   "status": "partial",
+   "by": [
+    "C52",
+    "C47"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C52 requires seeing \"well in both directions\" without the 150 m; C47's 150 m applies only \"on a curve\"."
+  },
+  {
+   "id": "TURN-UT-05",
+   "status": "partial",
+   "by": [
+    "C47",
+    "C48",
+    "C49",
+    "C50"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C47 forbids U-turns on a curve only when \"not a clear view ... 150 metres\"; gold forbids them on any curve."
+  },
+  {
+   "id": "TURN-UT-06",
+   "status": "covered",
+   "by": [
+    "C53"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-UT-07",
+   "status": "partial",
+   "by": [
+    "C53"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C53 says \"turn only when the way is clear\" but omits gold's \"turn quickly and sharply\" and checking while turning."
+  },
+  {
+   "id": "TURN-UT-08",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-UT-09",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-UT-10",
+   "status": "partial",
+   "by": [
+    "C55"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C55 applies only \"on a road too narrow for a U-TURN in one movement\"; gold applies to any three-point turn."
+  },
+  {
+   "id": "TURN-UT-11",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-UT-12",
+   "status": "partial",
+   "by": [
+    "C55"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C55 checks traffic at each stage but omits gold's \"check the mirrors and BLIND SPOT just before starting\"."
+  },
+  {
+   "id": "TURN-TOW-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "TURN-TOW-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  }
+ ],
+ "cand": [
+  {
+   "id": "C1",
+   "status": "match",
+   "gold": [
+    "TURN-GEN-01",
+    "TURN-GEN-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C2",
+   "status": "match",
+   "gold": [
+    "TURN-GEN-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C3",
+   "status": "out_of_scope",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": "hand-and-arm signals are human-only actions"
+  },
+  {
+   "id": "C4",
+   "status": "match",
+   "gold": [
+    "TURN-GEN-01",
+    "TURN-GEN-02",
+    "TURN-GEN-07",
+    "TURN-GEN-17",
+    "TURN-LT-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C5",
+   "status": "match",
+   "gold": [
+    "TURN-GEN-25"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C6",
+   "status": "match",
+   "gold": [
+    "TURN-GEN-05",
+    "TURN-GEN-07",
+    "TURN-GEN-16"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C7",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C8",
+   "status": "match",
+   "gold": [
+    "TURN-RT-01",
+    "TURN-RT-02",
+    "TURN-RT-07"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C9",
+   "status": "match",
+   "gold": [
+    "TURN-RT-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C10",
+   "status": "match",
+   "gold": [
+    "TURN-LT-01",
+    "TURN-LT-02",
+    "TURN-LT-10",
+    "TURN-LT-11"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C11",
+   "status": "match",
+   "gold": [
+    "TURN-LT-01",
+    "TURN-LT-12",
+    "TURN-LT-13"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C12",
+   "status": "match",
+   "gold": [
+    "TURN-LT-01",
+    "TURN-LT-10",
+    "TURN-LT-12"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C13",
+   "status": "match",
+   "gold": [
+    "TURN-LT-01",
+    "TURN-LT-11",
+    "TURN-LT-13"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C14",
+   "status": "match",
+   "gold": [
+    "TURN-GEN-21",
+    "TURN-LTL-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C15",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C16",
+   "status": "match",
+   "gold": [
+    "TURN-SIGN-01",
+    "TURN-SIGN-02",
+    "TURN-SIGN-03",
+    "TURN-UT-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C17",
+   "status": "match",
+   "gold": [
+    "TURN-SIGN-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C18",
+   "status": "match",
+   "gold": [
+    "TURN-LTL-02",
+    "TURN-LTL-05"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C19",
+   "status": "match",
+   "gold": [
+    "TURN-LT-03",
+    "TURN-GEN-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C20",
+   "status": "match",
+   "gold": [
+    "TURN-LT-05"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C21",
+   "status": "match",
+   "gold": [
+    "TURN-LT-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C22",
+   "status": "match",
+   "gold": [
+    "TURN-SIG-02",
+    "TURN-RT-06",
+    "TURN-LT-03",
+    "TURN-USER-01",
+    "TURN-GEN-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C23",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C24",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C25",
+   "status": "match",
+   "gold": [
+    "TURN-GEN-26"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C26",
+   "status": "match",
+   "gold": [
+    "TURN-GEN-26"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C27",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C28",
+   "status": "match",
+   "gold": [
+    "TURN-GEN-14"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C29",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C30",
+   "status": "match",
+   "gold": [
+    "TURN-SIG-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C31",
+   "status": "match",
+   "gold": [
+    "TURN-SIG-04",
+    "TURN-SIG-09"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C32",
+   "status": "match",
+   "gold": [
+    "TURN-SIG-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C33",
+   "status": "match",
+   "gold": [
+    "TURN-SIG-07"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C34",
+   "status": "match",
+   "gold": [
+    "TURN-SIG-10"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C35",
+   "status": "match",
+   "gold": [
+    "TURN-SIG-05",
+    "TURN-SIG-06",
+    "TURN-SIG-12"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C36",
+   "status": "match",
+   "gold": [
+    "TURN-GEN-14",
+    "TURN-RT-10",
+    "TURN-LT-16"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C37",
+   "status": "match",
+   "gold": [
+    "TURN-RT-09",
+    "TURN-RT-10"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C38",
+   "status": "match",
+   "gold": [
+    "TURN-LT-15",
+    "TURN-LT-16"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C39",
+   "status": "match",
+   "gold": [
+    "TURN-SIG-08",
+    "TURN-SIG-11"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C40",
+   "status": "match",
+   "gold": [
+    "TURN-RT-04",
+    "TURN-RT-05"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C41",
+   "status": "match",
+   "gold": [
+    "TURN-RT-08"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C42",
+   "status": "match",
+   "gold": [
+    "TURN-RT-13"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C43",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C44",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C45",
+   "status": "match",
+   "gold": [
+    "TURN-RBT-01",
+    "TURN-RBT-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C46",
+   "status": "match",
+   "gold": [
+    "TURN-RBT-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C47",
+   "status": "match",
+   "gold": [
+    "TURN-UT-04",
+    "TURN-UT-05"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C48",
+   "status": "match",
+   "gold": [
+    "TURN-UT-05"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C49",
+   "status": "match",
+   "gold": [
+    "TURN-UT-05"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C50",
+   "status": "match",
+   "gold": [
+    "TURN-UT-05"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C51",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C52",
+   "status": "match",
+   "gold": [
+    "TURN-UT-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C53",
+   "status": "match",
+   "gold": [
+    "TURN-UT-06",
+    "TURN-UT-07"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C54",
+   "status": "match",
+   "gold": [
+    "TURN-UT-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C55",
+   "status": "match",
+   "gold": [
+    "TURN-UT-10",
+    "TURN-UT-12"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  }
+ ],
+ "_warnings": [],
+ "_judge": {
+  "preset": "openrouter/claude-opus-5.5-messages",
+  "run": "20261207-042006-eval-match-all-mto-turning",
+  "how": "batch",
+  "corrected": "evaluation_outputs/openai/gpt-6.2-astra/reasoning-medium/mto_turning_no-handbook_2026_12_03/1b_format_corrected.json",
+  "corrected_sha256": "cb077e138299371a840814b5dd69d89d39499288d7b7e13948eb618d6d3dcd99",
+  "gold_set": "gold_set/mto/turning/gold_set.json",
+  "gold_set_sha256": "b3c46b40c08fc03908ec3e6fe0be67c8aa4be3cbc5a2b8fe733caebda6eed430",
+  "scope_notes": "gold_set/mto/turning/scope_notes.md",
+  "scope_notes_sha256": "4ec23521f5386bc78edffcf4e72473c299315565ce42374ed20252bb2f54a84c"
+ }
+}

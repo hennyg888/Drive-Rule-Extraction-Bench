@@ -1,0 +1,84 @@
+{
+ "extraction": "extraction_outputs/z-ai/glm-4.6v-flash/no-thinking/ca_overtaking_full-corpus_2026_12_02.json",
+ "extractor": "z-ai/glm-4.6v-flash/no-thinking",
+ "provider": "z-ai",
+ "model": "glm-4.6v-flash",
+ "mode": "no-thinking",
+ "handbook": "ca",
+ "topic": "overtaking",
+ "modality": "full-corpus",
+ "date": "2026_12_02",
+ "prompt": "formal-rules",
+ "schema": "prompts/formal-rules/schema.json",
+ "parsed": true,
+ "rules": 4,
+ "vocabulary_terms": 2,
+ "errors": 2,
+ "rule_errors": 2,
+ "set_errors": 0,
+ "rules_with_errors": 2,
+ "format_validity": 0.5,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN going to pass on an open highway, the PASSER MUST signal, check blind spots, drive into passing lane, speed up to pass, signal and return to original lane.",
+     "actual": "WHEN going to pass on an open highway, the PASSER MUST signal, check blind spots, drive into the passing lane, speed up to pass the vehicle, signal and return to the original lane.",
+     "difference": "added «the»; «pass,» → «pass the vehicle,»; added «the»",
+     "label": "PASS-PROC-01 (rule 1)"
+    },
+    {
+     "rule": 1,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN open highway has two or more lanes going in your direction AND the driver ahead is turning left AND you can safely pass on the right OR you are on a one-way street, the PASSER MAY ONLY pass on the right.",
+     "actual": "WHEN an open highway has two or more lanes going in your direction AND the driver ahead is turning left AND you can safely pass on the right OR you are on a one-way street, the PASSER MAY ONLY pass on the right.",
+     "difference": "added «an»",
+     "label": "PASS-PROC-02 (rule 2)"
+    }
+   ],
+   "errors": 2,
+   "rules_affected": 2
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "6. Evidence": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:19:00",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

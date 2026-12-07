@@ -1,0 +1,192 @@
+{
+ "scope": "turning (right turns, left turns and U-turns, at intersections and elsewhere)",
+ "region": "Texas, United States",
+ "vocabulary": [
+  {
+   "term": "DRIVER",
+   "definition": "The person operating a motor vehicle."
+  },
+  {
+   "term": "CROSSWALK",
+   "definition": "An area of the roadway designated for pedestrians to cross, whether marked or unmarked."
+  },
+  {
+   "term": "INTERSECTION",
+   "definition": "The area where two or more roads meet or cross."
+  },
+  {
+   "term": "U-TURN",
+   "definition": "A turn of a vehicle to reverse its direction of travel by turning 180 degrees."
+  }
+ ],
+ "rules": [
+  {
+   "id": "TURN-SIG-01",
+   "topic": "TURN",
+   "group": "SIG",
+   "number": "01",
+   "title": "Signaling distance",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "intending to turn",
+   "action": "signal the intention to turn at least 100 feet before the turn",
+   "unless": "",
+   "statement": "WHEN intending to turn, the DRIVER MUST signal the intention to turn at least 100 feet before the turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-RGT-01",
+   "topic": "TURN",
+   "group": "RGT",
+   "number": "01",
+   "title": "Right turn lane position",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a right turn",
+   "action": "approach and turn from the rightmost lane and enter the rightmost lane available for the direction of travel",
+   "unless": "",
+   "statement": "WHEN making a right turn, the DRIVER MUST approach and turn from the rightmost lane and enter the rightmost lane available for the direction of travel.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-RGT-02",
+   "topic": "TURN",
+   "group": "RGT",
+   "number": "02",
+   "title": "Right turn on red",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "facing a red traffic signal",
+   "action": "make a right turn after coming to a complete stop and yielding to pedestrians and other traffic",
+   "unless": "a sign prohibits right turns on red",
+   "statement": "WHEN facing a red traffic signal, the DRIVER MAY make a right turn after coming to a complete stop and yielding to pedestrians and other traffic, UNLESS a sign prohibits right turns on red.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-LFT-01",
+   "topic": "TURN",
+   "group": "LFT",
+   "number": "01",
+   "title": "Left turn lane position",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a left turn",
+   "action": "approach and turn from the leftmost lane available for the direction of travel and enter the leftmost lane available for the direction of travel",
+   "unless": "",
+   "statement": "WHEN making a left turn, the DRIVER MUST approach and turn from the leftmost lane available for the direction of travel and enter the leftmost lane available for the direction of travel.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-LFT-02",
+   "topic": "TURN",
+   "group": "LFT",
+   "number": "02",
+   "title": "Left turn yielding",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "making a left turn",
+   "action": "yield the right-of-way to oncoming traffic",
+   "unless": "",
+   "statement": "WHEN making a left turn, the DRIVER MUST yield the right-of-way to oncoming traffic.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "right-of-way",
+     "explanation": "refers to legal precedence of movement, not a physical right"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTU-01",
+   "topic": "TURN",
+   "group": "UTU",
+   "number": "01",
+   "title": "Prohibited U-turns by sign",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "a sign prohibits U-turns",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN a sign prohibits U-turns, the DRIVER MUST NOT make a U-TURN.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN-UTU-02",
+   "topic": "TURN",
+   "group": "UTU",
+   "number": "02",
+   "title": "U-turns and visibility",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "visibility is limited by a curve or hill",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN visibility is limited by a curve or hill, the DRIVER MUST NOT make a U-TURN.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "visibility is limited",
+     "explanation": "no specific distance of sight provided"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN-PED-01",
+   "topic": "TURN",
+   "group": "PED",
+   "number": "01",
+   "title": "Yielding to pedestrians",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "turning at an INTERSECTION",
+   "action": "yield the right-of-way to a pedestrian in a CROSSWALK",
+   "unless": "",
+   "statement": "WHEN turning at an INTERSECTION, the DRIVER MUST yield the right-of-way to a pedestrian in a CROSSWALK.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "right-of-way",
+     "explanation": "refers to legal precedence of movement"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN-ONE-01",
+   "topic": "TURN",
+   "group": "ONE",
+   "number": "01",
+   "title": "Turning from one-way to one-way",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "turning from a one-way road into another one-way road",
+   "action": "turn from the leftmost lane for a left turn AND turn from the rightmost lane for a right turn",
+   "unless": "",
+   "statement": "WHEN turning from a one-way road into another one-way road, the DRIVER MUST turn from the leftmost lane for a left turn AND turn from the rightmost lane for a right turn.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  }
+ ]
+}

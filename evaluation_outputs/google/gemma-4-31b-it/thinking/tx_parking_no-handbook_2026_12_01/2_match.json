@@ -1,0 +1,673 @@
+{
+ "vocab_map": [
+  {
+   "cand": "STOPPING",
+   "gold": "STOP"
+  },
+  {
+   "cand": "STANDING",
+   "gold": "STAND"
+  },
+  {
+   "cand": "PARKING",
+   "gold": "PARK"
+  },
+  {
+   "cand": "FIRE HYDRANT",
+   "gold": null
+  },
+  {
+   "cand": "CROSSWALK",
+   "gold": "CROSSWALK"
+  },
+  {
+   "cand": "FIRE LANE",
+   "gold": null
+  },
+  {
+   "cand": "DRIVER",
+   "gold": "DRIVER"
+  }
+ ],
+ "gold": [
+  {
+   "id": "PARK-GEN-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-GEN-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-GEN-03",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-GEN-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-GEN-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NPSS-01",
+   "status": "partial",
+   "by": [
+    "C9"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C9 only bans \"park parallel to a vehicle already parked\"; gold bans to \"PARK, STOP or allow the vehicle to STAND idling\" there."
+  },
+  {
+   "id": "PARK-NPSS-02",
+   "status": "partial",
+   "by": [
+    "C5",
+    "C6"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C5 bans stopping at a crosswalk with no exception, C6 only bars blocking a sidewalk when parking; gold allows \"stopping temporarily to obey signs\"."
+  },
+  {
+   "id": "PARK-NPSS-03",
+   "status": "partial",
+   "by": [
+    "C5"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C5 bans stopping at \"an intersection\" with no exception; gold adds \"UNLESS stopping temporarily to obey signs, signals\"."
+  },
+  {
+   "id": "PARK-NPSS-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NPSS-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NPSS-06",
+   "status": "partial",
+   "by": [
+    "C10"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C10 adds \"UNLESS directed by a police officer OR in an emergency\"; gold excepts only \"stopping temporarily to obey signs, signals\"."
+  },
+  {
+   "id": "PARK-NPSS-07",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NPSS-08",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NPSS-09",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NPSS-10",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NPS-01",
+   "status": "covered",
+   "by": [
+    "C7"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NPS-02",
+   "status": "covered",
+   "by": [
+    "C3"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NPS-03",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NPS-04",
+   "status": "partial",
+   "by": [
+    "C4"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C4 covers only \"30 feet of a stop sign\"; gold also includes \"flashing signal, yield sign or other traffic control signal\"."
+  },
+  {
+   "id": "PARK-NPS-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NPS-06",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NP-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NP-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NP-03",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-NP-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-HWY-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-HWY-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-HWY-03",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-HWY-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-HWY-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-DIS-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-DIS-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-DIS-03",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-DIS-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-DIS-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-03",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-05",
+   "status": "covered",
+   "by": [
+    "C2"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-06",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-07",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-PAR-08",
+   "status": "partial",
+   "by": [
+    "C2"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C2 says only \"within 18 inches of the curb\"; gold requires \"6 to 18 inches from the curb\"."
+  },
+  {
+   "id": "PARK-HILL-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-HILL-02",
+   "status": "partial",
+   "by": [
+    "C11"
+   ],
+   "dim": "strength",
+   "type": "strength",
+   "why": "C11 says \"SHOULD turn the front wheels away from the curb\"; gold says \"MUST turn the back of the front wheels to the curb\"."
+  },
+  {
+   "id": "PARK-HILL-03",
+   "status": "partial",
+   "by": [
+    "C12"
+   ],
+   "dim": "strength",
+   "type": "strength",
+   "why": "C12 says \"SHOULD turn the front wheels toward the curb\"; gold says \"MUST turn the front wheels to the curb\"."
+  },
+  {
+   "id": "PARK-HILL-04",
+   "status": "partial",
+   "by": [
+    "C13"
+   ],
+   "dim": "strength",
+   "type": "strength",
+   "why": "C13 says \"SHOULD turn the front wheels toward the shoulder\"; gold says \"MUST turn the front wheels to the right\"."
+  },
+  {
+   "id": "PARK-LEAVE-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-LEAVE-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-LEAVE-03",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-ENF-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-ENF-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-BRK-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-BRK-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-CO-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-CO-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-CO-03",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-BIKE-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PARK-BIKE-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  }
+ ],
+ "cand": [
+  {
+   "id": "C1",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C2",
+   "status": "match",
+   "gold": [
+    "PARK-PAR-05",
+    "PARK-PAR-08"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C3",
+   "status": "match",
+   "gold": [
+    "PARK-NPS-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C4",
+   "status": "match",
+   "gold": [
+    "PARK-NPS-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C5",
+   "status": "match",
+   "gold": [
+    "PARK-NPSS-02",
+    "PARK-NPSS-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C6",
+   "status": "match",
+   "gold": [
+    "PARK-NPSS-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C7",
+   "status": "match",
+   "gold": [
+    "PARK-NPS-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C8",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C9",
+   "status": "match",
+   "gold": [
+    "PARK-NPSS-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C10",
+   "status": "match",
+   "gold": [
+    "PARK-NPSS-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C11",
+   "status": "match",
+   "gold": [
+    "PARK-HILL-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C12",
+   "status": "match",
+   "gold": [
+    "PARK-HILL-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C13",
+   "status": "match",
+   "gold": [
+    "PARK-HILL-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  }
+ ],
+ "_warnings": [],
+ "_judge": {
+  "preset": "openrouter/claude-opus-5.5-messages",
+  "run": "20261207-081440-eval-match-all-tx-parking",
+  "how": "batch",
+  "corrected": "evaluation_outputs/google/gemma-4-31b-it/thinking/tx_parking_no-handbook_2026_12_01/1b_format_corrected.json",
+  "corrected_sha256": "45aa920e075fdc34f64c18aa627885b9939553d8c407349c6aac564fd0ede71f",
+  "gold_set": "gold_set/tx/parking/gold_set.json",
+  "gold_set_sha256": "9e882cab85f474b2c78fb3577021897a697554a33e372fc718d3098be125304c",
+  "scope_notes": "gold_set/tx/parking/scope_notes.md",
+  "scope_notes_sha256": "d0360c2a46fafd8f487ee039fa8b24c172fc2d9daf871abbc244430b2d050fae"
+ }
+}

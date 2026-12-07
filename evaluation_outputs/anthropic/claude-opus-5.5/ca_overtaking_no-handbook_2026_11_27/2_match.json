@@ -1,0 +1,1045 @@
+{
+ "vocab_map": [
+  {
+   "cand": "DRIVER",
+   "gold": "DRIVER"
+  },
+  {
+   "cand": "PASS",
+   "gold": "PASS"
+  },
+  {
+   "cand": "PASSER",
+   "gold": "PASSER"
+  },
+  {
+   "cand": "OVERTAKEN VEHICLE",
+   "gold": null
+  },
+  {
+   "cand": "OVERTAKEN DRIVER",
+   "gold": null
+  },
+  {
+   "cand": "HIGHWAY",
+   "gold": null
+  },
+  {
+   "cand": "ROADWAY",
+   "gold": null
+  },
+  {
+   "cand": "TWO-LANE HIGHWAY",
+   "gold": null
+  },
+  {
+   "cand": "ONE-WAY ROADWAY",
+   "gold": null
+  },
+  {
+   "cand": "INTERSECTION",
+   "gold": "INTERSECTION"
+  },
+  {
+   "cand": "RAILROAD GRADE CROSSING",
+   "gold": null
+  },
+  {
+   "cand": "BUSINESS DISTRICT",
+   "gold": null
+  },
+  {
+   "cand": "RESIDENCE DISTRICT",
+   "gold": null
+  },
+  {
+   "cand": "DOUBLE SOLID YELLOW LINES",
+   "gold": null
+  },
+  {
+   "cand": "SOLID LINE",
+   "gold": null
+  },
+  {
+   "cand": "BROKEN LINE",
+   "gold": null
+  },
+  {
+   "cand": "TWO-WAY LEFT-TURN LANE",
+   "gold": "CENTER LEFT TURN LANE"
+  },
+  {
+   "cand": "BICYCLE LANE",
+   "gold": null
+  },
+  {
+   "cand": "BICYCLE",
+   "gold": null
+  },
+  {
+   "cand": "CYCLIST",
+   "gold": "BICYCLIST"
+  },
+  {
+   "cand": "CROSSWALK",
+   "gold": "CROSSWALK"
+  },
+  {
+   "cand": "PEDESTRIAN",
+   "gold": null
+  },
+  {
+   "cand": "SCHOOL BUS",
+   "gold": null
+  },
+  {
+   "cand": "STREETCAR",
+   "gold": "LIGHT RAIL VEHICLE"
+  },
+  {
+   "cand": "SAFETY ZONE",
+   "gold": "SAFETY ZONE"
+  },
+  {
+   "cand": "AUTHORIZED EMERGENCY VEHICLE",
+   "gold": "EMERGENCY VEHICLE"
+  },
+  {
+   "cand": "SLOW-MOVING VEHICLE",
+   "gold": null
+  },
+  {
+   "cand": "TURNOUT",
+   "gold": "TURNOUT"
+  },
+  {
+   "cand": "MOTORCYCLE",
+   "gold": null
+  },
+  {
+   "cand": "MOTORCYCLIST",
+   "gold": "MOTORCYCLIST"
+  },
+  {
+   "cand": "LANE SPLITTING",
+   "gold": null
+  }
+ ],
+ "gold": [
+  {
+   "id": "PASS-GEN-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-GEN-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-GEN-03",
+   "status": "covered",
+   "by": [
+    "C4"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-GEN-04",
+   "status": "partial",
+   "by": [
+    "C6"
+   ],
+   "dim": "strength",
+   "type": "strength",
+   "why": "C6 says \"SHOULD NOT start the PASS\"; gold says \"MUST NOT pass, UNLESS there is enough space to return\"."
+  },
+  {
+   "id": "PASS-GEN-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-MARK-01",
+   "status": "covered",
+   "by": [
+    "C16",
+    "C18"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-MARK-02",
+   "status": "partial",
+   "by": [
+    "C15"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C15 only forbids crossing \"to PASS\"; gold says \"stay to the right of the double solid yellow lines and not pass over them\" generally."
+  },
+  {
+   "id": "PASS-MARK-03",
+   "status": "covered",
+   "by": [
+    "C17"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-MARK-04",
+   "status": "covered",
+   "by": [
+    "C20"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-LOC-01",
+   "status": "partial",
+   "by": [
+    "C9"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C9 adds \"UNLESS on a ONE-WAY ROADWAY\"; gold has no exception to \"MUST NOT pass\" near a hill or curve."
+  },
+  {
+   "id": "PASS-LOC-02",
+   "status": "partial",
+   "by": [
+    "C10",
+    "C11",
+    "C12"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C10 limits bridges/tunnels to \"when the view is obstructed\" and omits \"other hazardous area\"; gold forbids passing within 100 feet regardless."
+  },
+  {
+   "id": "PASS-LOC-03",
+   "status": "partial",
+   "by": [
+    "C12"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C12 covers INTERSECTIONS (crossroads) only; gold also says \"at crossroads or driveways\"."
+  },
+  {
+   "id": "PASS-LOC-04",
+   "status": "covered",
+   "by": [
+    "C30"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-LOC-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-LOC-06",
+   "status": "covered",
+   "by": [
+    "C21"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-LOC-07",
+   "status": "covered",
+   "by": [
+    "C13"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-PROC-01",
+   "status": "partial",
+   "by": [
+    "C3"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C3 only requires \"giving an appropriate signal\"; gold also requires \"look over the shoulder\" and \"speed up to pass\"."
+  },
+  {
+   "id": "PASS-PROC-02",
+   "status": "partial",
+   "by": [
+    "C24"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C24 applies only \"WHEN passing on the right\"; gold forbids driving off the paved road for any pass."
+  },
+  {
+   "id": "PASS-SIDE-01",
+   "status": "partial",
+   "by": [
+    "C23"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C23 omits gold's case \"overtaking a LIGHT RAIL VEHICLE\" among the situations allowing passing on the right."
+  },
+  {
+   "id": "PASS-SIDE-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-03",
+   "status": "covered",
+   "by": [
+    "C38"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-04",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-05",
+   "status": "covered",
+   "by": [
+    "C34"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-06",
+   "status": "covered",
+   "by": [
+    "C40"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-07",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-08",
+   "status": "partial",
+   "by": [
+    "C27"
+   ],
+   "dim": "exception",
+   "type": "conditions and exceptions",
+   "why": "C27 adds \"UNLESS traffic or ROADWAY conditions prevent a three-foot clearance\"; gold says \"not pass until three feet of clearance can be given\"."
+  },
+  {
+   "id": "PASS-USER-09",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-10",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-11",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-12",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-13",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-14",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-15",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-16",
+   "status": "partial",
+   "by": [
+    "C36",
+    "C37"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C36 requires changing lanes with \"due caution\" and slowing only when not moving over; gold says \"MUST move over and slow down\"."
+  },
+  {
+   "id": "PASS-USER-17",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-18",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-19",
+   "status": "covered",
+   "by": [
+    "C26"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-20",
+   "status": "covered",
+   "by": [
+    "C31"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-USER-21",
+   "status": "partial",
+   "by": [
+    "C39"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C39 forbids cutting in \"before there is enough room\"; gold forbids moving in front \"then suddenly slow down or stop, or change lanes\" to exit."
+  },
+  {
+   "id": "PASS-COND-01",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-BEING-01",
+   "status": "partial",
+   "by": [
+    "C43"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C43 says \"MUST NOT increase speed\"; gold says \"allow the vehicle to pass and maintain speed\"."
+  },
+  {
+   "id": "PASS-BEING-02",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-BEING-03",
+   "status": "covered",
+   "by": [
+    "C46"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-BEING-04",
+   "status": "partial",
+   "by": [
+    "C44"
+   ],
+   "dim": "condition",
+   "type": "conditions and exceptions",
+   "why": "C44 applies when overtaker \"gives an audible signal\"; gold applies when another driver is \"close behind\" and \"wishes to drive faster\"."
+  },
+  {
+   "id": "PASS-BEING-05",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-BEING-06",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-BEING-07",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-BEING-08",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-BEING-09",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "PASS-BEING-10",
+   "status": "missing",
+   "by": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  }
+ ],
+ "cand": [
+  {
+   "id": "C1",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C2",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C3",
+   "status": "match",
+   "gold": [
+    "PASS-PROC-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C4",
+   "status": "match",
+   "gold": [
+    "PASS-GEN-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C5",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C6",
+   "status": "match",
+   "gold": [
+    "PASS-GEN-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C7",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C8",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C9",
+   "status": "match",
+   "gold": [
+    "PASS-LOC-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C10",
+   "status": "match",
+   "gold": [
+    "PASS-LOC-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C11",
+   "status": "match",
+   "gold": [
+    "PASS-LOC-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C12",
+   "status": "match",
+   "gold": [
+    "PASS-LOC-02",
+    "PASS-LOC-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C13",
+   "status": "match",
+   "gold": [
+    "PASS-LOC-07"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C14",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C15",
+   "status": "match",
+   "gold": [
+    "PASS-MARK-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C16",
+   "status": "match",
+   "gold": [
+    "PASS-MARK-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C17",
+   "status": "match",
+   "gold": [
+    "PASS-MARK-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C18",
+   "status": "match",
+   "gold": [
+    "PASS-MARK-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C19",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C20",
+   "status": "match",
+   "gold": [
+    "PASS-MARK-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C21",
+   "status": "match",
+   "gold": [
+    "PASS-LOC-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C22",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C23",
+   "status": "match",
+   "gold": [
+    "PASS-SIDE-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C24",
+   "status": "match",
+   "gold": [
+    "PASS-PROC-02"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C25",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C26",
+   "status": "match",
+   "gold": [
+    "PASS-USER-19"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C27",
+   "status": "match",
+   "gold": [
+    "PASS-USER-08"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C28",
+   "status": "conflict",
+   "gold": [
+    "PASS-USER-08"
+   ],
+   "dim": "action",
+   "type": "faithfulness",
+   "why": "C28 \"MAY ONLY pass after slowing\" with under three feet; gold says \"not pass until three feet of clearance can be given\"."
+  },
+  {
+   "id": "C29",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C30",
+   "status": "match",
+   "gold": [
+    "PASS-LOC-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C31",
+   "status": "match",
+   "gold": [
+    "PASS-USER-20"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C32",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C33",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C34",
+   "status": "match",
+   "gold": [
+    "PASS-USER-05"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C35",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C36",
+   "status": "match",
+   "gold": [
+    "PASS-USER-16"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C37",
+   "status": "match",
+   "gold": [
+    "PASS-USER-16"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C38",
+   "status": "match",
+   "gold": [
+    "PASS-USER-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C39",
+   "status": "match",
+   "gold": [
+    "PASS-USER-21"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C40",
+   "status": "match",
+   "gold": [
+    "PASS-USER-06"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C41",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C42",
+   "status": "extra",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C43",
+   "status": "match",
+   "gold": [
+    "PASS-BEING-01"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C44",
+   "status": "match",
+   "gold": [
+    "PASS-BEING-04"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  },
+  {
+   "id": "C45",
+   "status": "out_of_scope",
+   "gold": [],
+   "dim": null,
+   "type": null,
+   "why": "slower traffic keeping right is out of scope per scope notes"
+  },
+  {
+   "id": "C46",
+   "status": "match",
+   "gold": [
+    "PASS-BEING-03"
+   ],
+   "dim": null,
+   "type": null,
+   "why": ""
+  }
+ ],
+ "_warnings": [],
+ "_judge": {
+  "preset": "openrouter/claude-opus-5.5-messages",
+  "run": "20261206-155318-eval-match-all",
+  "how": "batch",
+  "corrected": "evaluation_outputs/anthropic/claude-opus-5.5/ca_overtaking_no-handbook_2026_11_27/1b_format_corrected.json",
+  "corrected_sha256": "1fdca7ad37039bb9da5baa047ef12df4c9118370541db04f532ef4e5d634669c",
+  "gold_set": "gold_set/ca/overtaking/gold_set.json",
+  "gold_set_sha256": "c8392a54b9d7eed67793281e5c0b1a41934b193fbb65c3a2c0f1e26ad922b91a",
+  "scope_notes": "gold_set/ca/overtaking/scope_notes.md",
+  "scope_notes_sha256": "2efd164e2c233b9c3efbe0db0e48ef481c7dc14172932e09b5a7426e48d6d256"
+ }
+}

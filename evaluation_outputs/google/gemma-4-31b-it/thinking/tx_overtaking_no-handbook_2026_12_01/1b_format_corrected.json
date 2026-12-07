@@ -1,0 +1,196 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "region": "Texas, United States",
+ "vocabulary": [
+  {
+   "term": "OVERTAKING",
+   "definition": "The act of moving a vehicle from its current lane to pass a slower vehicle and then returning to the original lane."
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver performing the act of OVERTAKING."
+  },
+  {
+   "term": "SOLID YELLOW LINE",
+   "definition": "A continuous yellow pavement marking that indicates passing is prohibited in the direction the line is facing."
+  },
+  {
+   "term": "OBSTRUCTED VIEW",
+   "definition": "A situation where the road ahead cannot be seen clearly for a sufficient distance due to hills, curves, or other obstacles."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-GEN-01",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "01",
+   "title": "Passing on the left",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "OVERTAKING another vehicle",
+   "action": "pass on the left",
+   "unless": "a condition for passing on the right is met",
+   "statement": "WHEN OVERTAKING another vehicle, the PASSER MUST pass on the left, UNLESS a condition for passing on the right is met.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-02",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "02",
+   "title": "Passing on the right in multi-lane roads",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "there are two or more lanes of traffic moving in the same direction",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN there are two or more lanes of traffic moving in the same direction, the PASSER MAY pass on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-03",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "03",
+   "title": "Passing on the right for turning vehicles",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "the vehicle ahead is signaling a left turn AND there is sufficient paved width to pass safely",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN the vehicle ahead is signaling a left turn AND there is sufficient paved width to pass safely, the PASSER MAY pass on the right.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "sufficient paved width",
+     "explanation": "no specific width measurement given"
+    },
+    {
+     "term": "pass safely",
+     "explanation": "criteria for safety not defined"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "Solid yellow line prohibition",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "there is a SOLID YELLOW LINE marking the left edge of the travel lane",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN there is a SOLID YELLOW LINE marking the left edge of the travel lane, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "Obstructed view prohibition",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "there is an OBSTRUCTED VIEW due to a curve, hill, or other obstacle",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN there is an OBSTRUCTED VIEW due to a curve, hill, or other obstacle, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-03",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "03",
+   "title": "Intersections and railroad crossings",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "approaching an intersection or a railroad crossing AND the view is OBSTRUCTED",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN approaching an intersection or a railroad crossing AND the view is OBSTRUCTED, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Signaling intent to pass",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "initiating an OVERTAKING maneuver",
+   "action": "signal the intention to move left",
+   "unless": "",
+   "statement": "WHEN initiating an OVERTAKING maneuver, the PASSER MUST signal the intention to move left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-02",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "02",
+   "title": "Returning to the lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "completing an OVERTAKING maneuver",
+   "action": "return to the original lane ONLY after ensuring the passed vehicle is far enough behind to avoid cutting them off",
+   "unless": "",
+   "statement": "WHEN completing an OVERTAKING maneuver, the PASSER MUST return to the original lane ONLY after ensuring the passed vehicle is far enough behind to avoid cutting them off.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "far enough behind",
+     "explanation": "no specific distance given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Facilitating a pass",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "DRIVER",
+   "when": "being passed by another vehicle",
+   "action": "maintain speed or slightly reduce speed to allow the PASSER to complete the maneuver safely",
+   "unless": "",
+   "statement": "WHEN being passed by another vehicle, the DRIVER SHOULD maintain speed or slightly reduce speed to allow the PASSER to complete the maneuver safely.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "slightly reduce speed",
+     "explanation": "amount of reduction not specified"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

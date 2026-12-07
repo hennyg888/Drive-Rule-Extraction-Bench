@@ -1,0 +1,51 @@
+{
+  "type": "object",
+  "properties": {
+    "vocab_map": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cand": {"type": "string"},
+          "gold": {"type": "string"}
+        },
+        "required": ["cand", "gold"],
+        "additionalProperties": false
+      }
+    },
+    "gold": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "status": {"type": "string", "enum": ["covered", "partial", "missing"]},
+          "by": {"type": "array", "items": {"type": "string"}},
+          "dim": {"type": "string", "enum": ["none", "condition", "exception", "actor", "action", "strength"]},
+          "type": {"type": "string", "enum": ["none", "faithfulness", "conditions and exceptions", "strength", "granularity", "scope", "other"]},
+          "why": {"type": "string"}
+        },
+        "required": ["id", "status", "by", "dim", "type", "why"],
+        "additionalProperties": false
+      }
+    },
+    "cand": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "status": {"type": "string", "enum": ["match", "conflict", "duplicate", "out_of_scope", "extra"]},
+          "gold": {"type": "array", "items": {"type": "string"}},
+          "dim": {"type": "string", "enum": ["none", "condition", "exception", "actor", "action", "strength"]},
+          "type": {"type": "string", "enum": ["none", "faithfulness", "conditions and exceptions", "strength", "granularity", "scope", "other"]},
+          "why": {"type": "string"}
+        },
+        "required": ["id", "status", "gold", "dim", "type", "why"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["vocab_map", "gold", "cand"],
+  "additionalProperties": false
+}

@@ -1,0 +1,225 @@
+{
+ "extraction": "extraction_outputs/z-ai/glm-4.6v-flash/no-thinking/mto_turning_no-handbook_2026_12_04.json",
+ "extractor": "z-ai/glm-4.6v-flash/no-thinking",
+ "provider": "z-ai",
+ "model": "glm-4.6v-flash",
+ "mode": "no-thinking",
+ "handbook": "mto",
+ "topic": "turning",
+ "modality": "no-handbook",
+ "date": "2026_12_04",
+ "prompt": "no-handbook-rules",
+ "schema": "prompts/no-handbook-rules/schema.json",
+ "parsed": true,
+ "rules": 10,
+ "vocabulary_terms": 2,
+ "errors": 28,
+ "rule_errors": 26,
+ "set_errors": 2,
+ "rules_with_errors": 10,
+ "format_validity": 0.0,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 3,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN turning right at an INTERSECTION, the DRIVER MUST NOT yield to all pedestrians crossing the intersection and to any oncoming traffic before proceeding.",
+     "actual": "WHEN turning right at an INTERSECTION, the DRIVER MUST NOT proceed until all pedestrians crossing the intersection and any oncoming traffic have been yielded to.",
+     "difference": "«yield to» → «proceed until»; dropped «to»; «before proceeding.» → «have been yielded to.»",
+     "label": "TURN-YIELD-04 (rule 4)"
+    },
+    {
+     "rule": 4,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN turning left at an INTERSECTION, the DRIVER MUST NOT yield to all pedestrians crossing the intersection and to any oncoming traffic before proceeding.",
+     "actual": "WHEN turning left at an INTERSECTION, the DRIVER MUST NOT proceed until all pedestrians crossing the intersection and any oncoming traffic have been yielded to.",
+     "difference": "«yield to» → «proceed until»; dropped «to»; «before proceeding.» → «have been yielded to.»",
+     "label": "TURN-YIELD-05 (rule 5)"
+    },
+    {
+     "rule": 5,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN at an INTERSECTION, the DRIVER MUST NOT make a U-turn, UNLESS on a road specifically designated for U-turns or where a U-turn sign permits it.",
+     "actual": "WHEN at an INTERSECTION, the DRIVER MUST NOT make a U-turn UNLESS on a road specifically designated for U-turns or where a U-turn sign permits it.",
+     "difference": "«U-turn,» → «U-turn»",
+     "label": "TURN-U-TURN-06 (rule 6)"
+    },
+    {
+     "rule": 8,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN at an INTERSECTION with a PEDESTRIAN CROSSOVER and the traffic light shows a green left turn arrow, the DRIVER MUST NOT proceed without stopping.",
+     "actual": "WHEN at an INTERSECTION with a PEDESTRIAN CROSSOVER and the traffic light shows a green left turn arrow, the DRIVER MUST NOT proceed without stopping to yield to pedestrians.",
+     "difference": "«stopping.» → «stopping to yield to pedestrians.»",
+     "label": "TURN-PEDESTRIAN-CROSS-09 (rule 9)"
+    },
+    {
+     "rule": 9,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN at an INTERSECTION with a PEDESTRIAN CROSSOVER and the traffic light shows a green right turn arrow, the DRIVER MUST NOT proceed without stopping.",
+     "actual": "WHEN at an INTERSECTION with a PEDESTRIAN CROSSOVER and the traffic light shows a green right turn arrow, the DRIVER MUST NOT proceed without stopping to yield to pedestrians.",
+     "difference": "«stopping.» → «stopping to yield to pedestrians.»",
+     "label": "TURN-PEDESTRIAN-CROSS-10 (rule 10)"
+    }
+   ],
+   "errors": 5,
+   "rules_affected": 5
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "id is not topic-group-number (turning-lane_position-01)",
+     "label": "TURN-LANE-POS-01 (rule 1)"
+    },
+    {
+     "rule": 0,
+     "message": "group code 'lane_position' is not 2-5 capital letters",
+     "label": "TURN-LANE-POS-01 (rule 1)"
+    },
+    {
+     "rule": 1,
+     "message": "id is not topic-group-number (turning-signalling-02)",
+     "label": "TURN-SIGNAL-02 (rule 2)"
+    },
+    {
+     "rule": 1,
+     "message": "group code 'signalling' is not 2-5 capital letters",
+     "label": "TURN-SIGNAL-02 (rule 2)"
+    },
+    {
+     "rule": 2,
+     "message": "id is not topic-group-number (turning-signalling-03)",
+     "label": "TURN-SIGNAL-03 (rule 3)"
+    },
+    {
+     "rule": 2,
+     "message": "group code 'signalling' is not 2-5 capital letters",
+     "label": "TURN-SIGNAL-03 (rule 3)"
+    },
+    {
+     "rule": 3,
+     "message": "id is not topic-group-number (turning-yielding-04)",
+     "label": "TURN-YIELD-04 (rule 4)"
+    },
+    {
+     "rule": 3,
+     "message": "group code 'yielding' is not 2-5 capital letters",
+     "label": "TURN-YIELD-04 (rule 4)"
+    },
+    {
+     "rule": 4,
+     "message": "id is not topic-group-number (turning-yielding-05)",
+     "label": "TURN-YIELD-05 (rule 5)"
+    },
+    {
+     "rule": 4,
+     "message": "group code 'yielding' is not 2-5 capital letters",
+     "label": "TURN-YIELD-05 (rule 5)"
+    },
+    {
+     "rule": 5,
+     "message": "id is not topic-group-number (turning-u_turn-01)",
+     "label": "TURN-U-TURN-06 (rule 6)"
+    },
+    {
+     "rule": 5,
+     "message": "group code 'u_turn' is not 2-5 capital letters",
+     "label": "TURN-U-TURN-06 (rule 6)"
+    },
+    {
+     "rule": 6,
+     "message": "id is not topic-group-number (turning-pedestrian_crossings-01)",
+     "label": "TURN-PEDESTRIAN-CROSS-07 (rule 7)"
+    },
+    {
+     "rule": 6,
+     "message": "group code 'pedestrian_crossings' is not 2-5 capital letters",
+     "label": "TURN-PEDESTRIAN-CROSS-07 (rule 7)"
+    },
+    {
+     "rule": 7,
+     "message": "id is not topic-group-number (turning-pedestrian_crossings-02)",
+     "label": "TURN-PEDESTRIAN-CROSS-08 (rule 8)"
+    },
+    {
+     "rule": 7,
+     "message": "group code 'pedestrian_crossings' is not 2-5 capital letters",
+     "label": "TURN-PEDESTRIAN-CROSS-08 (rule 8)"
+    },
+    {
+     "rule": 8,
+     "message": "id is not topic-group-number (turning-pedestrian_crossings-03)",
+     "label": "TURN-PEDESTRIAN-CROSS-09 (rule 9)"
+    },
+    {
+     "rule": 8,
+     "message": "group code 'pedestrian_crossings' is not 2-5 capital letters",
+     "label": "TURN-PEDESTRIAN-CROSS-09 (rule 9)"
+    },
+    {
+     "rule": 9,
+     "message": "id is not topic-group-number (turning-pedestrian_crossings-04)",
+     "label": "TURN-PEDESTRIAN-CROSS-10 (rule 10)"
+    },
+    {
+     "rule": 9,
+     "message": "group code 'pedestrian_crossings' is not 2-5 capital letters",
+     "label": "TURN-PEDESTRIAN-CROSS-10 (rule 10)"
+    },
+    {
+     "rule": null,
+     "message": "group signalling: numbers 02, 03 (expected 01, 02)",
+     "label": "(set)"
+    },
+    {
+     "rule": null,
+     "message": "group yielding: numbers 04, 05 (expected 01, 02)",
+     "label": "(set)"
+    }
+   ],
+   "errors": 22,
+   "rules_affected": 10
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "force INSTRUCTION does not allow modal SHOULD (allowed: MUST, MUST NOT)",
+     "label": "TURN-LANE-POS-01 (rule 1)"
+    }
+   ],
+   "errors": 1,
+   "rules_affected": 1
+  },
+  "6. Evidence": {
+   "applicable": false,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:19:00",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

@@ -1,0 +1,116 @@
+{
+ "extraction": "extraction_outputs/z-ai/glm-4.6v-flash/thinking/mto_overtaking_full-corpus_2026_11_29.json",
+ "extractor": "z-ai/glm-4.6v-flash/thinking",
+ "provider": "z-ai",
+ "model": "glm-4.6v-flash",
+ "mode": "thinking",
+ "handbook": "mto",
+ "topic": "overtaking",
+ "modality": "full-corpus",
+ "date": "2026_11_29",
+ "prompt": "formal-rules",
+ "schema": "prompts/formal-rules/schema.json",
+ "parsed": true,
+ "rules": 7,
+ "vocabulary_terms": 2,
+ "errors": 7,
+ "rule_errors": 4,
+ "set_errors": 3,
+ "rules_with_errors": 4,
+ "format_validity": 0.4286,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 0,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN the driver intends to overtake another vehicle, the PASSER MUST NOT pass the vehicle, UNLESS they are sure it can be done safely without danger to themselves or others.",
+     "actual": "WHEN the driver intends to overtake another vehicle, the PASSER MUST NOT pass the vehicle UNLESS they are sure it can be done safely without danger to themselves or others.",
+     "difference": "«vehicle,» → «vehicle»",
+     "label": "PASS-PROC-01 (rule 1)"
+    },
+    {
+     "rule": 4,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN faster traffic wants to pass, the DRIVER SHOULD move to the right to allow passing.",
+     "actual": "WHEN faster traffic wants to pass, the DRIVER SHOULD move to the right to allow the passing vehicle to do so safely.",
+     "difference": "«passing.» → «the passing vehicle to do so safely.»",
+     "label": "PASS-BEING-01 (rule 5)"
+    },
+    {
+     "rule": 5,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN passing a vehicle turning left AND the right shoulder is paved, the PASSER MAY drive on the right shoulder to pass, UNLESS cannot pass on the left shoulder.",
+     "actual": "WHEN passing a vehicle turning left AND the right shoulder is paved, the PASSER MAY drive on the right shoulder to pass, UNLESS they cannot pass on the left shoulder.",
+     "difference": "added «they»",
+     "label": "PASS-SIDE-02 (rule 6)"
+    },
+    {
+     "rule": 6,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN passing a STREETCAR AND not on a one-way road, the PASSER MUST pass on the right, UNLESS on a one-way road.",
+     "actual": "WHEN passing a STREETCAR AND not on a one-way road, the PASSER MUST pass on the right.",
+     "difference": "«right, UNLESS on a one-way road.» → «right.»",
+     "label": "PASS-USER-03 (rule 7)"
+    }
+   ],
+   "errors": 4,
+   "rules_affected": 4
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": null,
+     "message": "group USER is split into 2 separate runs (groups must be contiguous)",
+     "label": "(set)"
+    },
+    {
+     "rule": null,
+     "message": "group SIDE is split into 2 separate runs (groups must be contiguous)",
+     "label": "(set)"
+    },
+    {
+     "rule": null,
+     "message": "group USER: numbers 01, 03 (expected 01, 02)",
+     "label": "(set)"
+    }
+   ],
+   "errors": 3,
+   "rules_affected": 0
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "6. Evidence": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:19:00",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

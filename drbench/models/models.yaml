@@ -19,6 +19,8 @@
 #   mode         the preset's thinking mode (thinking-xhigh, no-thinking ...); --save-to keeps each mode in
 #                its own folder, extraction_outputs/<model>/<mode>/
 #   folder       where --save-to puts the answers, in place of <model>: extraction_outputs/<folder>/[<mode>/]
+#   batch        which batch API a script may use with this preset: anthropic (Message Batches) or
+#                openrouter (OpenRouter's Batch API); see error_check_pipelines/candidate/run_match.py
 #
 # Keys go in .env at the repository root (ignored by git):
 #   ANTHROPIC_API_KEY=...      OPENAI_API_KEY=...      OPENROUTER_API_KEY=...
@@ -170,6 +172,16 @@ openrouter/claude-opus-5.5:            # Claude Opus 5.5 through OpenRouter, set
   price: [4.00, 20.00]
   cache_control: true                  # parts marked "cache" become prompt-cache breakpoints
   params: {max_tokens: 128000, extra_body: {reasoning: {effort: medium}, provider: {order: [anthropic]}}}  # the cache lives at one provider
+
+openrouter/claude-opus-5.5-messages:   # Claude Opus 5.5 through OpenRouter's Anthropic-compatible Messages API
+  provider: anthropic                  # the anthropic SDK, pointed at OpenRouter (key sent as a Bearer token)
+  base_url: https://openrouter.ai/api
+  api_key_env: OPENROUTER_API_KEY
+  model: anthropic/claude-opus-5.5
+  batch: openrouter                    # batches go to OpenRouter's Batch API (POST /api/v1/batches, endpoint /v1/messages)
+  price: [4.00, 20.00, 0.40]           # OpenRouter bills Claude cache reads at 0.1x input; batch requests at about half
+  # no fallbacks: an Anthropic beta, which OpenRouter's Batch API rejects
+  params: {max_tokens: 128000, effort: medium, extra_body: {provider: {only: [anthropic]}}}  # one provider, so the cache is found
 
 openrouter/claude-haiku-5.5:           # the same Claude model through OpenRouter, for comparison
   provider: openai

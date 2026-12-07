@@ -1,0 +1,237 @@
+{
+ "scope": "turning (right turns, left turns and U-turns, at intersections and elsewhere)",
+ "region": "Ontario, Canada",
+ "vocabulary": [
+  {
+   "term": "INTERSECTION",
+   "definition": "Any place where two or more roads meet."
+  },
+  {
+   "term": "RIGHT TURN",
+   "definition": "A maneuver where a driver steers the vehicle from a lane towards the right side of the road."
+  },
+  {
+   "term": "LEFT TURN",
+   "definition": "A maneuver where a driver steers the vehicle from a lane towards the left side of the road."
+  },
+  {
+   "term": "U-TURN",
+   "definition": "A maneuver where a driver makes a 180-degree turn around the vehicle's longitudinal axis to travel back along the road it originated from."
+  },
+  {
+   "term": "PEDESTRIAN CROSSING",
+   "definition": "A designated area for pedestrians to cross a road, typically marked by white lines or signage."
+  },
+  {
+   "term": "ONCOMING TRAFFIC",
+   "definition": "Vehicles traveling in the opposite direction of the driver."
+  },
+  {
+   "term": "STOP SIGN CONTROLLED INTERSECTION",
+   "definition": "An intersection regulated by stop signs for all approaches."
+  },
+  {
+   "term": "TRAFFIC LIGHT CONTROLLED INTERSECTION",
+   "definition": "An intersection regulated by traffic signals for all approaches."
+  }
+ ],
+ "rules": [
+  {
+   "id": "TURN_RIGHT-PED_CROSS-01",
+   "topic": "TURN",
+   "group": "TURN_RIGHT",
+   "number": "01",
+   "title": "Yield to pedestrians at right turn crosswalk",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER turning right",
+   "when": "within a PEDESTRIAN CROSSING",
+   "action": "enter the crosswalk",
+   "unless": "",
+   "statement": "WHEN within a PEDESTRIAN CROSSING, the DRIVER turning right MUST NOT enter the crosswalk until all pedestrians have cleared it.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN_RIGHT-STOP_SIGN-01",
+   "topic": "TURN",
+   "group": "TURN_RIGHT",
+   "number": "02",
+   "title": "Yield to oncoming traffic at stop sign right turn",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER turning right",
+   "when": "at a STOP SIGN CONTROLLED INTERSECTION",
+   "action": "yield to oncoming traffic before entering the intersection",
+   "unless": "",
+   "statement": "WHEN at a STOP SIGN CONTROLLED INTERSECTION, the DRIVER turning right MUST yield to ONCOMING TRAFFIC before entering the intersection.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN_RIGHT-LIGHT-01",
+   "topic": "TURN",
+   "group": "TURN_RIGHT",
+   "number": "03",
+   "title": "Obey traffic light for right turn",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "approaching a TRAFFIC LIGHT CONTROLLED INTERSECTION to turn right",
+   "action": "obey the traffic signal for the right turn lane",
+   "unless": "",
+   "statement": "WHEN approaching a TRAFFIC LIGHT CONTROLLED INTERSECTION to turn right, the DRIVER MUST obey the traffic signal for the right turn lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN_RIGHT-ON_RED-01",
+   "topic": "TURN",
+   "group": "TURN_RIGHT",
+   "number": "04",
+   "title": "Prohibit right turn on red unless permitted",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "at a TRAFFIC LIGHT CONTROLLED INTERSECTION after the traffic light has turned red",
+   "action": "turn right",
+   "unless": "a sign permits right turn on red",
+   "statement": "WHEN at a TRAFFIC LIGHT CONTROLLED INTERSECTION after the traffic light has turned red, the DRIVER MUST NOT turn right UNLESS a sign permits right turn on red.",
+   "penalty": "Fine and potential license suspension.",
+   "vague_terms": [
+    {
+     "term": "after the traffic light has turned red",
+     "explanation": "specific timing relative to the light cycle"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "TURN_LEFT-LIGHT-01",
+   "topic": "TURN",
+   "group": "TURN_LEFT",
+   "number": "01",
+   "title": "Obey traffic light for left turn",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "approaching a TRAFFIC LIGHT CONTROLLED INTERSECTION to turn left",
+   "action": "obey the traffic signal for the left turn lane",
+   "unless": "",
+   "statement": "WHEN approaching a TRAFFIC LIGHT CONTROLLED INTERSECTION to turn left, the DRIVER MUST obey the traffic signal for the left turn lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN_LEFT-STOP_SIGN-01",
+   "topic": "TURN",
+   "group": "TURN_LEFT",
+   "number": "02",
+   "title": "Yield to oncoming traffic and pedestrians at stop sign left turn",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER turning left",
+   "when": "at a STOP SIGN CONTROLLED INTERSECTION",
+   "action": "yield to oncoming traffic and pedestrians before entering the intersection",
+   "unless": "",
+   "statement": "WHEN at a STOP SIGN CONTROLLED INTERSECTION, the DRIVER turning left MUST yield to ONCOMING TRAFFIC and PEDESTRIANS before entering the intersection.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN_LEFT-PED_CROSS-01",
+   "topic": "TURN",
+   "group": "TURN_LEFT",
+   "number": "03",
+   "title": "Yield to pedestrians at left turn crosswalk",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER turning left",
+   "when": "within a PEDESTRIAN CROSSING",
+   "action": "enter the crosswalk",
+   "unless": "",
+   "statement": "WHEN within a PEDESTRIAN CROSSING, the DRIVER turning left MUST NOT enter the crosswalk until all pedestrians have cleared it.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "TURN_LEFT-ON_RED-01",
+   "topic": "TURN",
+   "group": "TURN_LEFT",
+   "number": "04",
+   "title": "Prohibit left turn on red unless permitted",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "at a TRAFFIC LIGHT CONTROLLED INTERSECTION after the traffic light has turned red",
+   "action": "turn left",
+   "unless": "a sign permits left turn on red",
+   "statement": "WHEN at a TRAFFIC LIGHT CONTROLLED INTERSECTION after the traffic light has turned red, the DRIVER MUST NOT turn left UNLESS a sign permits left turn on red.",
+   "penalty": "Fine and potential license suspension.",
+   "vague_terms": [
+    {
+     "term": "after the traffic light has turned red",
+     "explanation": "specific timing relative to the light cycle"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "U_TURN-LIGHT-01",
+   "topic": "TURN",
+   "group": "U_TURN",
+   "number": "01",
+   "title": "Prohibit U-turn at traffic light intersection",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "at a TRAFFIC LIGHT CONTROLLED INTERSECTION",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN at a TRAFFIC LIGHT CONTROLLED INTERSECTION, the DRIVER MUST NOT make a U-TURN.",
+   "penalty": "Fine and potential license suspension.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "U_TURN-STOP_SIGN-01",
+   "topic": "TURN",
+   "group": "U_TURN",
+   "number": "02",
+   "title": "Prohibit U-turn at stop sign intersection",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "at a STOP SIGN CONTROLLED INTERSECTION",
+   "action": "make a U-TURN",
+   "unless": "",
+   "statement": "WHEN at a STOP SIGN CONTROLLED INTERSECTION, the DRIVER MUST NOT make a U-TURN.",
+   "penalty": "Fine and potential license suspension.",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "SIGNALING-BEFORE_TURNS-01",
+   "topic": "TURN",
+   "group": "SIGNALING",
+   "number": "01",
+   "title": "Signal at least 100m before turning",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "preparing to turn right or left",
+   "action": "signal for at least 100 metres before entering the intersection",
+   "unless": "",
+   "statement": "WHEN preparing to turn right or left, the DRIVER MUST signal for at least 100 metres before entering the intersection.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  }
+ ]
+}

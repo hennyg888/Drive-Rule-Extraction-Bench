@@ -1,0 +1,1298 @@
+{
+ "scope": "Overtaking (passing another vehicle, and being passed)",
+ "vocabulary": [
+  {
+   "term": "DRIVER",
+   "definition": "The person operating a vehicle.",
+   "evidence": []
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver intending or attempting to move past another road user traveling or stopped ahead.",
+   "evidence": []
+  },
+  {
+   "term": "CYCLIST",
+   "definition": "The person riding a bicycle.",
+   "evidence": []
+  },
+  {
+   "term": "PASSING LANE",
+   "definition": "On a multilane road, the far-left lane closest to the center divider, used to pass other vehicles.",
+   "evidence": [
+    "10.46"
+   ]
+  },
+  {
+   "term": "CENTER LEFT TURN LANE",
+   "definition": "A lane in the middle of a two-way street marked on each side by a broken inner line and a solid outer line, used to prepare for and make left turns or U-turns.",
+   "evidence": [
+    "10.56"
+   ]
+  },
+  {
+   "term": "BLIND SPOT",
+   "definition": "An area around a vehicle that the driver cannot see looking straight ahead or using the mirrors.",
+   "evidence": [
+    "15.24"
+   ]
+  },
+  {
+   "term": "CROSSWALK",
+   "definition": "The part of the road set aside for pedestrians to cross, whether marked or unmarked.",
+   "evidence": [
+    "12.135"
+   ]
+  },
+  {
+   "term": "SAFETY ZONE",
+   "definition": "A space set aside for pedestrians waiting for buses, streetcars, or trolleys, marked by raised buttons or markers on the road.",
+   "evidence": [
+    "13.18"
+   ]
+  },
+  {
+   "term": "ROUNDABOUT",
+   "definition": "An intersection where traffic travels in one direction around a central island.",
+   "evidence": [
+    "12.102"
+   ]
+  },
+  {
+   "term": "TRAFFIC BREAK",
+   "definition": "A maneuver in which an officer uses emergency lights and slowly weaves across lanes to slow or stop traffic.",
+   "evidence": [
+    "15.147",
+    "15.148",
+    "15.149"
+   ]
+  },
+  {
+   "term": "TAILGATER",
+   "definition": "A driver following another vehicle too closely.",
+   "evidence": [
+    "15.10",
+    "15.11"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-MARK-01",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "01",
+   "title": "Single solid yellow line",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "there is only one lane going in the PASSER's direction AND a solid yellow center line is on the PASSER's side",
+   "action": "pass the vehicle ahead",
+   "unless": "",
+   "statement": "WHEN there is only one lane going in the PASSER's direction AND a solid yellow center line is on the PASSER's side, the PASSER MUST NOT pass the vehicle ahead.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.6"
+   ]
+  },
+  {
+   "id": "PASS-MARK-02",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "02",
+   "title": "Double solid yellow lines",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "double solid yellow lines separate the PASSER from the intended passing path",
+   "action": "cross the lines to pass",
+   "unless": "",
+   "statement": "WHEN double solid yellow lines separate the PASSER from the intended passing path, the PASSER MUST NOT cross the lines to pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The listed exceptions to staying right concern a carpool lane, a signed diversion, and turns; they do not authorize crossing the lines to overtake.",
+   "evidence": [
+    "10.8",
+    "10.10",
+    "10.11",
+    "10.12"
+   ]
+  },
+  {
+   "id": "PASS-MARK-03",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "03",
+   "title": "Double-yellow barrier",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "two sets of solid double yellow lines are spaced at least two feet apart",
+   "action": "drive on or over the barrier to pass",
+   "unless": "at a designated opening",
+   "statement": "WHEN two sets of solid double yellow lines are spaced at least two feet apart, the PASSER MUST NOT drive on or over the barrier to pass, UNLESS at a designated opening.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "An opening removes the barrier restriction; it is not by itself permission to pass.",
+   "evidence": [
+    "10.13"
+   ]
+  },
+  {
+   "id": "PASS-MARK-04",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "04",
+   "title": "Adjacent broken yellow line",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "a broken yellow line is next to the PASSER's lane AND it is safe to pass",
+   "action": "pass across the broken line",
+   "unless": "",
+   "statement": "WHEN a broken yellow line is next to the PASSER's lane AND it is safe to pass, the PASSER MAY pass across the broken line.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safe to pass",
+     "explanation": "depends on traffic, visibility, and available space"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "10.15"
+   ]
+  },
+  {
+   "id": "PASS-MARK-05",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "05",
+   "title": "Double solid white lines",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "double solid white lines separate the lanes",
+   "action": "change lanes over them to pass",
+   "unless": "",
+   "statement": "WHEN double solid white lines separate the lanes, the PASSER MUST NOT change lanes over them to pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Wait for a single broken white line.",
+   "evidence": [
+    "10.19"
+   ]
+  },
+  {
+   "id": "PASS-LANE-01",
+   "topic": "PASS",
+   "group": "LANE",
+   "number": "01",
+   "title": "Choose the left lane",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "PASSER",
+   "when": "choosing a lane for passing on a multilane road",
+   "action": "use the PASSING LANE",
+   "unless": "",
+   "statement": "WHEN choosing a lane for passing on a multilane road, the PASSER SHOULD use the PASSING LANE.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Presented as a lane-choice tip; the open-highway procedure specifically instructs the driver to enter the passing lane.",
+   "evidence": [
+    "10.32",
+    "10.33",
+    "10.46",
+    "10.194",
+    "10.197"
+   ]
+  },
+  {
+   "id": "PASS-LANE-02",
+   "topic": "PASS",
+   "group": "LANE",
+   "number": "02",
+   "title": "No passing in the center turn lane",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "a CENTER LEFT TURN LANE is present",
+   "action": "use it as a passing lane",
+   "unless": "",
+   "statement": "WHEN a CENTER LEFT TURN LANE is present, the PASSER MUST NOT use it as a passing lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.56"
+   ]
+  },
+  {
+   "id": "PASS-LANE-03",
+   "topic": "PASS",
+   "group": "LANE",
+   "number": "03",
+   "title": "No passing in a bicycle lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER in a motor vehicle",
+   "when": "a bicycle lane runs alongside traffic",
+   "action": "use the bicycle lane to overtake",
+   "unless": "",
+   "statement": "WHEN a bicycle lane runs alongside traffic, the PASSER in a motor vehicle MUST NOT use the bicycle lane to overtake.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Permitted parking, entering or leaving the road, and turning within 200 feet of an intersection are the listed exceptions to the driving prohibition; overtaking is not one.",
+   "evidence": [
+    "10.69",
+    "10.72",
+    "10.73",
+    "10.74",
+    "10.75"
+   ]
+  },
+  {
+   "id": "PASS-CHECK-01",
+   "topic": "PASS",
+   "group": "CHECK",
+   "number": "01",
+   "title": "Assess passing space",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "approaching an oncoming vehicle or bicyclist OR approaching a hill, curve, intersection, or road obstruction",
+   "action": "judge whether there is enough space to pass",
+   "unless": "",
+   "statement": "WHEN approaching an oncoming vehicle or bicyclist OR approaching a hill, curve, intersection, or road obstruction, the PASSER MUST judge whether there is enough space to pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "enough space",
+     "explanation": "depends on the maneuver and approaching traffic"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "10.184",
+    "10.185",
+    "10.186"
+   ]
+  },
+  {
+   "id": "PASS-CHECK-02",
+   "topic": "PASS",
+   "group": "CHECK",
+   "number": "02",
+   "title": "Distance to a hill or curve",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "PASSER",
+   "when": "considering a pass before a hill or curve",
+   "action": "pass only if the hill or curve is at least one-third of a mile ahead",
+   "unless": "",
+   "statement": "WHEN considering a pass before a hill or curve, the PASSER SHOULD pass only if the hill or curve is at least one-third of a mile ahead.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.186"
+   ]
+  },
+  {
+   "id": "PASS-CHECK-03",
+   "topic": "PASS",
+   "group": "CHECK",
+   "number": "03",
+   "title": "Look for traffic displaced into the passing path",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "preparing to pass",
+   "action": "look ahead for road conditions that may cause other vehicles to move into the PASSER's lane",
+   "unless": "",
+   "statement": "WHEN preparing to pass, the PASSER MUST look ahead for road conditions that may cause other vehicles to move into the PASSER's lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.187"
+   ]
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "Obstructed view at a hill or curve",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "approaching a hill or curve AND unable to see whether other traffic is approaching",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN approaching a hill or curve AND unable to see whether other traffic is approaching, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Not limited to one- or two-lane roads.",
+   "evidence": [
+    "10.188",
+    "10.189"
+   ]
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "Hundred-foot no-passing area",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "within 100 feet of an intersection, bridge, tunnel, railroad crossing, or other hazardous area",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN within 100 feet of an intersection, bridge, tunnel, railroad crossing, or other hazardous area, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "other hazardous area",
+     "explanation": "additional areas are not specified"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "10.188",
+    "10.190"
+   ]
+  },
+  {
+   "id": "PASS-LOC-03",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "03",
+   "title": "Crossroads and driveways",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "at a crossroads or driveway",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN at a crossroads or driveway, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.188",
+    "10.191"
+   ]
+  },
+  {
+   "id": "PASS-LOC-04",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "04",
+   "title": "Room to return",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "considering a pass",
+   "action": "pass",
+   "unless": "there is enough space to return to the original lane",
+   "statement": "WHEN considering a pass, the PASSER MUST NOT pass, UNLESS there is enough space to return to the original lane.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "enough space",
+     "explanation": "no return gap given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "10.188",
+    "10.192"
+   ]
+  },
+  {
+   "id": "PASS-LOC-05",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "05",
+   "title": "Stay on the traveled road",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "passing another vehicle",
+   "action": "drive off the paved or main-traveled part of the road to pass",
+   "unless": "",
+   "statement": "WHEN passing another vehicle, the PASSER MUST NOT drive off the paved or main-traveled part of the road to pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.204"
+   ]
+  },
+  {
+   "id": "PASS-LOC-06",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "06",
+   "title": "Roundabout",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "traveling in a ROUNDABOUT",
+   "action": "pass",
+   "unless": "",
+   "statement": "WHEN traveling in a ROUNDABOUT, the PASSER MUST NOT pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "12.103",
+    "12.108"
+   ]
+  },
+  {
+   "id": "PASS-LOC-07",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "07",
+   "title": "Vehicle stopped at a crosswalk",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "a vehicle ahead is stopped at a CROSSWALK",
+   "action": "pass the stopped vehicle",
+   "unless": "",
+   "statement": "WHEN a vehicle ahead is stopped at a CROSSWALK, the PASSER MUST NOT pass the stopped vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The stopped vehicle may conceal a pedestrian.",
+   "evidence": [
+    "12.131"
+   ]
+  },
+  {
+   "id": "PASS-LOC-08",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "08",
+   "title": "Heavy fog or smoke",
+   "force": "ADVICE",
+   "modal": "SHOULD NOT",
+   "actor": "PASSER",
+   "when": "driving in heavy fog or smoke",
+   "action": "cross lanes or pass traffic",
+   "unless": "absolutely necessary",
+   "statement": "WHEN driving in heavy fog or smoke, the PASSER SHOULD NOT cross lanes or pass traffic, UNLESS absolutely necessary.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "heavy fog or smoke",
+     "explanation": "no visibility threshold given"
+    },
+    {
+     "term": "absolutely necessary",
+     "explanation": "no qualifying circumstances specified"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "15.136",
+    "15.143"
+   ]
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Open-highway passing sequence",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing on an open highway",
+   "action": "signal the intended pass, look over the shoulder to check each BLIND SPOT, enter the PASSING LANE, speed up to pass the vehicle, then signal and return to the original lane",
+   "unless": "",
+   "statement": "WHEN passing on an open highway, the PASSER MUST signal the intended pass, look over the shoulder to check each BLIND SPOT, enter the PASSING LANE, speed up to pass the vehicle, then signal and return to the original lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.194",
+    "10.195",
+    "10.196",
+    "10.197",
+    "10.198",
+    "10.199"
+   ]
+  },
+  {
+   "id": "PASS-SIDE-01",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "01",
+   "title": "When passing on the right is allowed",
+   "force": "PERMISSION",
+   "modal": "MAY ONLY",
+   "actor": "PASSER",
+   "when": "an open highway has at least two lanes going in the PASSER's direction OR the driver ahead is turning left and the PASSER can safely pass on the right OR the road is a one-way street",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN an open highway has at least two lanes going in the PASSER's direction OR the driver ahead is turning left and the PASSER can safely pass on the right OR the road is a one-way street, the PASSER MAY ONLY pass on the right.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safely pass on the right",
+     "explanation": "no clearance or gap specified"
+    }
+   ],
+   "note": "These are alternative conditions for permission, not a direction to choose the right side.",
+   "evidence": [
+    "10.200",
+    "10.201",
+    "10.202",
+    "10.203"
+   ]
+  },
+  {
+   "id": "PASS-SIDE-02",
+   "topic": "PASS",
+   "group": "SIDE",
+   "number": "02",
+   "title": "Left-turn signal ahead",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "the driver ahead is signaling a left turn",
+   "action": "pass that driver on the left",
+   "unless": "",
+   "statement": "WHEN the driver ahead is signaling a left turn, the PASSER MUST NOT pass that driver on the left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The prohibition is triggered by the signal; the separate right-side permission refers to a driver turning left.",
+   "evidence": [
+    "10.202"
+   ]
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Use a turnout to let cars pass",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "letting cars behind pass on a two-lane road with a turnout area or lane",
+   "action": "merge into the turnout area or lane",
+   "unless": "",
+   "statement": "WHEN letting cars behind pass on a two-lane road with a turnout area or lane, the DRIVER MUST merge into the turnout area or lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.65"
+   ]
+  },
+  {
+   "id": "PASS-BEING-02",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "02",
+   "title": "Mandatory turnout for five or more followers",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "driving slowly on a two-lane road AND passing is unsafe AND five or more vehicles are following",
+   "action": "use a turnout area or lane to let the vehicles pass",
+   "unless": "",
+   "statement": "WHEN driving slowly on a two-lane road AND passing is unsafe AND five or more vehicles are following, the DRIVER MUST use a turnout area or lane to let the vehicles pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "slowly",
+     "explanation": "no speed specified"
+    },
+    {
+     "term": "passing is unsafe",
+     "explanation": "depends on road and traffic conditions"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "10.67"
+   ]
+  },
+  {
+   "id": "PASS-BEING-03",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "03",
+   "title": "Hold lane position and speed",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "another vehicle is passing OR another vehicle signals that it plans to pass",
+   "action": "allow it to pass and maintain lane position and speed",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing OR another vehicle signals that it plans to pass, the DRIVER MUST allow it to pass and maintain lane position and speed.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "10.206"
+   ]
+  },
+  {
+   "id": "PASS-BEING-04",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "04",
+   "title": "Make room for a passing motorcyclist",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a motorcyclist is passing AND it is possible to give the motorcyclist more room within the lane",
+   "action": "move to one side of the lane to give the motorcyclist more room",
+   "unless": "",
+   "statement": "WHEN a motorcyclist is passing AND it is possible to give the motorcyclist more room within the lane, the DRIVER MUST move to one side of the lane to give the motorcyclist more room.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "possible to give the motorcyclist more room",
+     "explanation": "no minimum lateral space specified"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "13.41"
+   ]
+  },
+  {
+   "id": "PASS-BEING-05",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "05",
+   "title": "Bicyclist facilitating a pass",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "CYCLIST",
+   "when": "a vehicle is following AND it is safe to move to a position that allows passing",
+   "action": "move to a position that allows the vehicle to pass",
+   "unless": "",
+   "statement": "WHEN a vehicle is following AND it is safe to move to a position that allows passing, the CYCLIST SHOULD move to a position that allows the vehicle to pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safe to move",
+     "explanation": "depends on traffic and road space"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "13.108"
+   ]
+  },
+  {
+   "id": "PASS-BEING-06",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "06",
+   "title": "Move right for a faster follower",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "another driver is close behind and wishes to drive faster",
+   "action": "move to the right",
+   "unless": "",
+   "statement": "WHEN another driver is close behind and wishes to drive faster, the DRIVER MUST move to the right.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "close behind",
+     "explanation": "no distance given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "13.144"
+   ]
+  },
+  {
+   "id": "PASS-BEING-07",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "07",
+   "title": "Let a tailgater pass",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a TAILGATER is behind",
+   "action": "create more space ahead, maintain course and speed, then merge right into another lane when safe to let the TAILGATER pass",
+   "unless": "",
+   "statement": "WHEN a TAILGATER is behind, the DRIVER MUST create more space ahead, maintain course and speed, then merge right into another lane when safe to let the TAILGATER pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "more space ahead",
+     "explanation": "no extra distance specified"
+    },
+    {
+     "term": "when safe",
+     "explanation": "depends on the available lane and traffic gap"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "15.13",
+    "15.14"
+   ]
+  },
+  {
+   "id": "PASS-TRUCK-01",
+   "topic": "PASS",
+   "group": "TRUCK",
+   "number": "01",
+   "title": "Do not cut in and brake",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "moving in front of a large vehicle",
+   "action": "suddenly slow down or stop in front of it",
+   "unless": "",
+   "statement": "WHEN moving in front of a large vehicle, the PASSER MUST NOT suddenly slow down or stop in front of it.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "large vehicle",
+     "explanation": "no size threshold given"
+    },
+    {
+     "term": "suddenly",
+     "explanation": "no deceleration threshold given"
+    }
+   ],
+   "note": "The space ahead of the large vehicle is needed for braking.",
+   "evidence": [
+    "13.8"
+   ]
+  },
+  {
+   "id": "PASS-TRUCK-02",
+   "topic": "PASS",
+   "group": "TRUCK",
+   "number": "02",
+   "title": "Check a large vehicle's turn signals",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "following a large vehicle and preparing to pass",
+   "action": "look at its turn signals before starting the pass",
+   "unless": "",
+   "statement": "WHEN following a large vehicle and preparing to pass, the PASSER MUST look at its turn signals before starting the pass.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "large vehicle",
+     "explanation": "no size threshold given"
+    }
+   ],
+   "note": "The vehicle may swing wide in the direction opposite its intended turn.",
+   "evidence": [
+    "13.10"
+   ]
+  },
+  {
+   "id": "PASS-TRUCK-03",
+   "topic": "PASS",
+   "group": "TRUCK",
+   "number": "03",
+   "title": "Do not cut across a truck for an exit or turn",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "alongside a large vehicle or truck and approaching an exit or turn",
+   "action": "change lanes directly in front of it to reach the exit or turn",
+   "unless": "",
+   "statement": "WHEN alongside a large vehicle or truck and approaching an exit or turn, the PASSER MUST NOT change lanes directly in front of it to reach the exit or turn.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "large vehicle",
+     "explanation": "no size threshold given"
+    },
+    {
+     "term": "directly in front",
+     "explanation": "no longitudinal gap given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "13.12",
+    "13.13"
+   ]
+  },
+  {
+   "id": "PASS-TRUCK-04",
+   "topic": "PASS",
+   "group": "TRUCK",
+   "number": "04",
+   "title": "Pass a large vehicle on the left without lingering",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing a large vehicle or truck",
+   "action": "pass on the left, stay alongside no longer than needed, and move ahead of it after passing",
+   "unless": "",
+   "statement": "WHEN passing a large vehicle or truck, the PASSER MUST pass on the left, stay alongside no longer than needed, and move ahead of it after passing.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "large vehicle",
+     "explanation": "no size threshold given"
+    },
+    {
+     "term": "no longer than needed",
+     "explanation": "no maximum time given"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "13.12",
+    "13.14"
+   ]
+  },
+  {
+   "id": "PASS-RAIL-01",
+   "topic": "PASS",
+   "group": "RAIL",
+   "number": "01",
+   "title": "Keep out of transit safety zones",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "passing near a SAFETY ZONE",
+   "action": "drive through the SAFETY ZONE",
+   "unless": "",
+   "statement": "WHEN passing near a SAFETY ZONE, the PASSER MUST NOT drive through the SAFETY ZONE.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The prohibition applies under any condition, including when passing a stopped transit vehicle is permitted.",
+   "evidence": [
+    "13.18",
+    "13.19"
+   ]
+  },
+  {
+   "id": "PASS-RAIL-02",
+   "topic": "PASS",
+   "group": "RAIL",
+   "number": "02",
+   "title": "Pass stopped transit vehicles at no more than 10 mph",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "a bus, streetcar, or trolley is stopped at a SAFETY ZONE or traffic light",
+   "action": "pass it at no more than 10 mph",
+   "unless": "",
+   "statement": "WHEN a bus, streetcar, or trolley is stopped at a SAFETY ZONE or traffic light, the PASSER MAY pass it at no more than 10 mph.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "13.19"
+   ]
+  },
+  {
+   "id": "PASS-RAIL-03",
+   "topic": "PASS",
+   "group": "RAIL",
+   "number": "03",
+   "title": "Restrictions on passing rail vehicles on the left",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "overtaking a moving or stationary light rail vehicle or streetcar",
+   "action": "pass it on the left",
+   "unless": "the tracks are so close to the right side that the passenger vehicle cannot pass on the right OR the street is one-way OR a traffic officer directs the PASSER to pass on the left",
+   "statement": "WHEN overtaking a moving or stationary light rail vehicle or streetcar, the PASSER MUST NOT pass it on the left, UNLESS the tracks are so close to the right side that the passenger vehicle cannot pass on the right OR the street is one-way OR a traffic officer directs the PASSER to pass on the left.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "13.22",
+    "13.23",
+    "13.24",
+    "13.25"
+   ]
+  },
+  {
+   "id": "PASS-MOTO-01",
+   "topic": "PASS",
+   "group": "MOTO",
+   "number": "01",
+   "title": "Lane sharing with a motorcycle",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "DRIVER",
+   "when": "a motorcycle is sharing the lane",
+   "action": "share the lane with the motorcycle",
+   "unless": "",
+   "statement": "WHEN a motorcycle is sharing the lane, the DRIVER MAY share the lane with the motorcycle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The handbook calls lane sharing legal lane splitting, but separately instructs drivers not to attempt a same-lane pass of a motorcycle.",
+   "evidence": [
+    "13.38",
+    "13.39"
+   ]
+  },
+  {
+   "id": "PASS-MOTO-02",
+   "topic": "PASS",
+   "group": "MOTO",
+   "number": "02",
+   "title": "Give a motorcycle the full lane",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "sharing the road with a motorcycle",
+   "action": "give the motorcycle the full lane whenever possible",
+   "unless": "",
+   "statement": "WHEN sharing the road with a motorcycle, the DRIVER MUST give the motorcycle the full lane whenever possible.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "whenever possible",
+     "explanation": "no feasibility criteria specified"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "13.38"
+   ]
+  },
+  {
+   "id": "PASS-MOTO-03",
+   "topic": "PASS",
+   "group": "MOTO",
+   "number": "03",
+   "title": "No same-lane pass of a motorcycle",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "a motorcycle is ahead in the same lane",
+   "action": "try to pass the motorcycle in that lane",
+   "unless": "",
+   "statement": "WHEN a motorcycle is ahead in the same lane, the PASSER MUST NOT try to pass the motorcycle in that lane.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "13.39"
+   ]
+  },
+  {
+   "id": "PASS-BIKE-01",
+   "topic": "PASS",
+   "group": "BIKE",
+   "number": "01",
+   "title": "Three feet on a shared roadway",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER driving a car",
+   "when": "passing a CYCLIST on a shared roadway",
+   "action": "maintain at least three feet between the car and the CYCLIST",
+   "unless": "",
+   "statement": "WHEN passing a CYCLIST on a shared roadway, the PASSER driving a car MUST maintain at least three feet between the car and the CYCLIST.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The shared-roadway example expressly says the distance must be maintained; the passing instructions also specify three feet when the driver cannot change lanes.",
+   "evidence": [
+    "10.71",
+    "13.115",
+    "17.13"
+   ]
+  },
+  {
+   "id": "PASS-BIKE-02",
+   "topic": "PASS",
+   "group": "BIKE",
+   "number": "02",
+   "title": "Cyclist passing slower traffic",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "CYCLIST",
+   "when": "traveling slower than the flow of traffic AND passing a vehicle or another bicycle traveling in the same direction",
+   "action": "move away from the right curb or edge of the road to pass",
+   "unless": "",
+   "statement": "WHEN traveling slower than the flow of traffic AND passing a vehicle or another bicycle traveling in the same direction, the CYCLIST MAY move away from the right curb or edge of the road to pass.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "Passing is an express exception to the cyclist's duty to ride as close as possible to the right edge.",
+   "evidence": [
+    "13.101",
+    "13.102"
+   ]
+  },
+  {
+   "id": "PASS-BIKE-03",
+   "topic": "PASS",
+   "group": "BIKE",
+   "number": "03",
+   "title": "Change lanes as needed to pass a cyclist",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "a lane change is needed to safely pass a CYCLIST in the travel lane",
+   "action": "change lanes, leave space between the vehicle and the CYCLIST, pass safely, then return to the original lane",
+   "unless": "",
+   "statement": "WHEN a lane change is needed to safely pass a CYCLIST in the travel lane, the PASSER MUST change lanes, leave space between the vehicle and the CYCLIST, pass safely, then return to the original lane.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "needed to safely pass",
+     "explanation": "lane-change necessity depends on available clearance and traffic"
+    },
+    {
+     "term": "pass safely",
+     "explanation": "depends on surrounding hazards"
+    }
+   ],
+   "note": "The passage says a lane change may be needed; it does not say one is always required.",
+   "evidence": [
+    "13.110"
+   ]
+  },
+  {
+   "id": "PASS-BIKE-04",
+   "topic": "PASS",
+   "group": "BIKE",
+   "number": "04",
+   "title": "Wait if three feet cannot be provided",
+   "force": "INSTRUCTION",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "unable to change lanes to pass a CYCLIST",
+   "action": "pass the CYCLIST",
+   "unless": "at least three feet of clearance can be maintained between the vehicle and the CYCLIST",
+   "statement": "WHEN unable to change lanes to pass a CYCLIST, the PASSER MUST NOT pass the CYCLIST, UNLESS at least three feet of clearance can be maintained between the vehicle and the CYCLIST.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "13.115"
+   ]
+  },
+  {
+   "id": "PASS-BIKE-05",
+   "topic": "PASS",
+   "group": "BIKE",
+   "number": "05",
+   "title": "Leave escape space beside parked vehicles",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing a CYCLIST alongside parked vehicles or open vehicle doors",
+   "action": "give the CYCLIST enough space not to be forced into a parked vehicle or open door",
+   "unless": "",
+   "statement": "WHEN passing a CYCLIST alongside parked vehicles or open vehicle doors, the PASSER MUST give the CYCLIST enough space not to be forced into a parked vehicle or open door.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "enough space",
+     "explanation": "depends on cyclist, vehicle, and door positions"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "13.115",
+    "13.116"
+   ]
+  },
+  {
+   "id": "PASS-BIKE-06",
+   "topic": "PASS",
+   "group": "BIKE",
+   "number": "06",
+   "title": "Merge behind the cyclist for a turn",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "preparing to turn near a CYCLIST and merging toward the curb or into the bike lane",
+   "action": "merge safely behind the CYCLIST rather than cutting ahead",
+   "unless": "",
+   "statement": "WHEN preparing to turn near a CYCLIST and merging toward the curb or into the bike lane, the DRIVER MUST merge safely behind the CYCLIST rather than cutting ahead.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safely",
+     "explanation": "no merging gap specified"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "13.117",
+    "13.118"
+   ]
+  },
+  {
+   "id": "PASS-BIKE-07",
+   "topic": "PASS",
+   "group": "BIKE",
+   "number": "07",
+   "title": "Caution passing cyclists on a two-lane road",
+   "force": "ADVICE",
+   "modal": "SHOULD",
+   "actor": "PASSER",
+   "when": "approaching or passing a CYCLIST on a two-lane road",
+   "action": "be careful",
+   "unless": "",
+   "statement": "WHEN approaching or passing a CYCLIST on a two-lane road, the PASSER SHOULD be careful.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "be careful",
+     "explanation": "no particular maneuver specified"
+    }
+   ],
+   "note": "",
+   "evidence": [
+    "13.121"
+   ]
+  },
+  {
+   "id": "PASS-BIKE-08",
+   "topic": "PASS",
+   "group": "BIKE",
+   "number": "08",
+   "title": "Do not squeeze between a cyclist and an oncoming vehicle",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "on a two-lane road with an oncoming vehicle to the left and a CYCLIST ahead to the right",
+   "action": "slow down, let the oncoming vehicle pass, then move left to pass the CYCLIST with at least three feet of space",
+   "unless": "there is a steady flow of oncoming vehicles",
+   "statement": "WHEN on a two-lane road with an oncoming vehicle to the left and a CYCLIST ahead to the right, the PASSER MUST slow down, let the oncoming vehicle pass, then move left to pass the CYCLIST with at least three feet of space, UNLESS there is a steady flow of oncoming vehicles.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "steady flow",
+     "explanation": "no traffic interval specified"
+    }
+   ],
+   "note": "The steady-flow case changes how the driver uses the left lane, not the cyclist clearance.",
+   "evidence": [
+    "17.13",
+    "13.115"
+   ]
+  },
+  {
+   "id": "PASS-BIKE-09",
+   "topic": "PASS",
+   "group": "BIKE",
+   "number": "09",
+   "title": "Passing a cyclist with steady oncoming traffic",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "passing a CYCLIST on a two-lane road with a steady flow of oncoming vehicles",
+   "action": "use as much of the left lane as can safely be used and leave at least three feet of clearance",
+   "unless": "",
+   "statement": "WHEN passing a CYCLIST on a two-lane road with a steady flow of oncoming vehicles, the PASSER MUST use as much of the left lane as can safely be used and leave at least three feet of clearance.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "steady flow",
+     "explanation": "no traffic interval specified"
+    },
+    {
+     "term": "as much of the left lane as can safely be used",
+     "explanation": "depends on available space and oncoming traffic"
+    }
+   ],
+   "note": "If three feet cannot be given, wait rather than pass.",
+   "evidence": [
+    "17.13",
+    "13.115"
+   ]
+  },
+  {
+   "id": "PASS-SPEC-01",
+   "topic": "PASS",
+   "group": "SPEC",
+   "number": "01",
+   "title": "Stop rather than pass a school bus flashing red",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "approaching a school bus flashing red lights from either direction",
+   "action": "stop and remain stopped until the children are safely across the street and the red lights stop flashing",
+   "unless": "the bus is on the other side of a divided highway or a multilane highway with at least two lanes in each direction",
+   "statement": "WHEN approaching a school bus flashing red lights from either direction, the DRIVER MUST stop and remain stopped until the children are safely across the street and the red lights stop flashing, UNLESS the bus is on the other side of a divided highway or a multilane highway with at least two lanes in each direction.",
+   "penalty": "Possible fine up to $1,000 and one-year suspension of driving privilege.",
+   "vague_terms": [],
+   "note": "",
+   "evidence": [
+    "13.152",
+    "13.158",
+    "13.159"
+   ]
+  },
+  {
+   "id": "PASS-SPEC-02",
+   "topic": "PASS",
+   "group": "SPEC",
+   "number": "02",
+   "title": "Do not overtake the officer during a traffic break",
+   "force": "ADVICE",
+   "modal": "SHOULD NOT",
+   "actor": "DRIVER",
+   "when": "following a patrol vehicle conducting a TRAFFIC BREAK",
+   "action": "drive past the patrol vehicle",
+   "unless": "",
+   "statement": "WHEN following a patrol vehicle conducting a TRAFFIC BREAK, the DRIVER SHOULD NOT drive past the patrol vehicle.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": "The no-passing clause is introduced by “You should.”",
+   "evidence": [
+    "15.147",
+    "15.151",
+    "15.154"
+   ]
+  },
+  {
+   "id": "PASS-SPEC-03",
+   "topic": "PASS",
+   "group": "SPEC",
+   "number": "03",
+   "title": "Pass carefully at emergency flashers",
+   "force": "INSTRUCTION",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "a vehicle's emergency flashers are visible ahead",
+   "action": "slow down and pass carefully",
+   "unless": "",
+   "statement": "WHEN a vehicle's emergency flashers are visible ahead, the DRIVER MUST slow down and pass carefully.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "slow down",
+     "explanation": "no target speed specified"
+    },
+    {
+     "term": "carefully",
+     "explanation": "no particular passing maneuver specified"
+    }
+   ],
+   "note": "The flashers may indicate a collision or other road emergency.",
+   "evidence": [
+    "19.25"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "extraction": "extraction_outputs/qwen/qwen3.8-27b/no-thinking/tx_turning_full-corpus_2026_11_29.json",
+ "extractor": "qwen/qwen3.8-27b/no-thinking",
+ "provider": "qwen",
+ "model": "qwen3.8-27b",
+ "mode": "no-thinking",
+ "handbook": "tx",
+ "topic": "turning",
+ "modality": "full-corpus",
+ "date": "2026_11_29",
+ "prompt": "formal-rules",
+ "schema": "prompts/formal-rules/schema.json",
+ "parsed": true,
+ "rules": 13,
+ "vocabulary_terms": 2,
+ "errors": 3,
+ "rule_errors": 3,
+ "set_errors": 0,
+ "rules_with_errors": 2,
+ "format_validity": 0.8462,
+ "checks": {
+  "1. JSON": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "2. Schema": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "3. Statement": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 6,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN turning right at an intersection, the DRIVER MUST yield the right-of-way to all pedestrians and other traffic lawfully using the intersection.",
+     "actual": "WHEN turning right at an INTERSECTION, the DRIVER MUST yield the right-of-way to all pedestrians and other traffic lawfully using the INTERSECTION.",
+     "difference": "«intersection,» → «INTERSECTION,»; «intersection.» → «INTERSECTION.»",
+     "label": "TURN-RIGHT-03 (rule 7)"
+    },
+    {
+     "rule": 12,
+     "message": "statement differs from the fields filled into the grammar",
+     "expected": "WHEN at an intersection with a No U-Turn sign, the DRIVER MUST NOT make a U-turn.",
+     "actual": "WHEN at an INTERSECTION with a No U-Turn sign, the DRIVER MUST NOT make a U-turn.",
+     "difference": "«intersection» → «INTERSECTION»",
+     "label": "TURN-U-01 (rule 13)"
+    }
+   ],
+   "errors": 2,
+   "rules_affected": 2
+  },
+  "4. Ids": {
+   "applicable": true,
+   "problems": [
+    {
+     "rule": 12,
+     "message": "group code 'U' is not 2-5 capital letters",
+     "label": "TURN-U-01 (rule 13)"
+    }
+   ],
+   "errors": 1,
+   "rules_affected": 1
+  },
+  "5. Force/modal": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "6. Evidence": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  },
+  "7. Vague terms": {
+   "applicable": true,
+   "problems": [],
+   "errors": 0,
+   "rules_affected": 0
+  }
+ },
+ "checked_at": "2026-12-05T21:18:59",
+ "script_sha256": "64f4bb1505e32ebe7e9affb034e37cbbc21e7ad9a72e3e87275bfe7231f4c285"
+}

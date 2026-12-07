@@ -1,0 +1,266 @@
+{
+ "scope": "parking (parking, stopping and standing a vehicle, and where each is not allowed)",
+ "region": "California, United States",
+ "vocabulary": [
+  {
+   "term": "PARK",
+   "definition": "Leaving a vehicle unattended with the motor stopped and the brakes set or transmission in park."
+  },
+  {
+   "term": "STOP",
+   "definition": "Halting a vehicle, even momentarily, except for traffic."
+  },
+  {
+   "term": "STAND",
+   "definition": "Halting a vehicle temporarily while the driver remains in or near the vehicle to load or unload."
+  },
+  {
+   "term": "DRIVER",
+   "definition": "The person operating a motor vehicle on a highway."
+  },
+  {
+   "term": "FIRE HYDRANT",
+   "definition": "A fire department water connection installed on a street."
+  },
+  {
+   "term": "CROSSWALK",
+   "definition": "A marked or unmarked pedestrian crossing at an intersection."
+  },
+  {
+   "term": "RAILROAD CROSSING",
+   "definition": "A location where a highway intersects railroad tracks at grade."
+  },
+  {
+   "term": "CURB MARKING",
+   "definition": "Paint on a curb indicating parking restriction."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PARK-LOC-01",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "01",
+   "title": "No parking near fire hydrant",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "PARK within 15 feet of a FIRE HYDRANT",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN PARK within 15 feet of a FIRE HYDRANT, the DRIVER MUST NOT PARK.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-LOC-02",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "02",
+   "title": "No parking near intersection crosswalk",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "PARK within 20 feet of a CROSSWALK at an intersection",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN PARK within 20 feet of a CROSSWALK at an intersection, the DRIVER MUST NOT PARK.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-LOC-03",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "03",
+   "title": "No parking on crosswalk",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "PARK on a CROSSWALK",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN PARK on a CROSSWALK, the DRIVER MUST NOT PARK.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-LOC-04",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "04",
+   "title": "No parking near intersection",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "PARK within 15 feet of an intersection",
+   "action": "PARK",
+   "unless": "the intersection is controlled by a traffic control device and PARK is on the far side",
+   "statement": "WHEN PARK within 15 feet of an intersection, the DRIVER MUST NOT PARK UNLESS the intersection is controlled by a traffic control device and PARK is on the far side.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-LOC-05",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "05",
+   "title": "No parking within 50 feet of railroad crossing",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "PARK within 50 feet of a RAILROAD CROSSING",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN PARK within 50 feet of a RAILROAD CROSSING, the DRIVER MUST NOT PARK.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-LOC-06",
+   "topic": "PARK",
+   "group": "LOC",
+   "number": "06",
+   "title": "No parking on bridge or overpass",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "PARK on a bridge or overpass or under a bridge or overpass",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN PARK on a bridge or overpass or under a bridge or overpass, the DRIVER MUST NOT PARK.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-MARK-01",
+   "topic": "PARK",
+   "group": "MARK",
+   "number": "01",
+   "title": "Red curb marking prohibits parking",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "PARK adjacent to a CURB MARKING that is red",
+   "action": "PARK",
+   "unless": "",
+   "statement": "WHEN PARK adjacent to a CURB MARKING that is red, the DRIVER MUST NOT PARK.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-HILL-01",
+   "topic": "PARK",
+   "group": "HILL",
+   "number": "01",
+   "title": "Parking on hill facing uphill with curb",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "PARK on a hill on a roadway with a curb",
+   "action": "turn the vehicle toward the curb and leave the front wheels turned into the curb",
+   "unless": "",
+   "statement": "WHEN PARK on a hill on a roadway with a curb, the DRIVER MUST turn the vehicle toward the curb and leave the front wheels turned into the curb.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "STOP-LOC-01",
+   "topic": "PARK",
+   "group": "STOP",
+   "number": "01",
+   "title": "No stopping on crosswalk",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "STOP on a CROSSWALK",
+   "action": "STOP",
+   "unless": "",
+   "statement": "WHEN STOP on a CROSSWALK, the DRIVER MUST NOT STOP.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "STOP-LOC-02",
+   "topic": "PARK",
+   "group": "STOP",
+   "number": "02",
+   "title": "No stopping in intersection",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "STOP within an intersection",
+   "action": "STOP",
+   "unless": "STOP is necessary for safety or compliance with law",
+   "statement": "WHEN STOP within an intersection, the DRIVER MUST NOT STOP UNLESS STOP is necessary for safety or compliance with law.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "necessary for safety",
+     "explanation": "no objective standard given"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "STOP-LOC-03",
+   "topic": "PARK",
+   "group": "STOP",
+   "number": "03",
+   "title": "No stopping on sidewalk",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "STOP on a sidewalk area",
+   "action": "STOP",
+   "unless": "",
+   "statement": "WHEN STOP on a sidewalk area, the DRIVER MUST NOT STOP.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "STAND-LOC-01",
+   "topic": "PARK",
+   "group": "STAND",
+   "number": "01",
+   "title": "No standing near fire hydrant",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "DRIVER",
+   "when": "STAND within 15 feet of a FIRE HYDRANT",
+   "action": "STAND",
+   "unless": "",
+   "statement": "WHEN STAND within 15 feet of a FIRE HYDRANT, the DRIVER MUST NOT STAND.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PARK-ATTEND-01",
+   "topic": "PARK",
+   "group": "GEN",
+   "number": "01",
+   "title": "Driver must set brake when parking",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER",
+   "when": "PARK",
+   "action": "set the brake and leave the vehicle in park or in gear",
+   "unless": "",
+   "statement": "WHEN PARK, the DRIVER MUST set the brake and leave the vehicle in park or in gear.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  }
+ ]
+}

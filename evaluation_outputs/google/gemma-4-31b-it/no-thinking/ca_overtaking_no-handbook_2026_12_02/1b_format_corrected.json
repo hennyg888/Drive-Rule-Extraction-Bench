@@ -1,0 +1,196 @@
+{
+ "scope": "overtaking (passing another vehicle, and being passed)",
+ "region": "California, United States",
+ "vocabulary": [
+  {
+   "term": "PASS",
+   "definition": "The act of proceeding past a vehicle traveling in the same direction."
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver who is overtaking another vehicle."
+  },
+  {
+   "term": "SOLID LINE",
+   "definition": "A continuous, unbroken pavement marking indicating that lane changes or passing are prohibited."
+  },
+  {
+   "term": "BROKEN LINE",
+   "definition": "A dashed pavement marking indicating that lane changes or passing are permitted when safe."
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-GEN-01",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "01",
+   "title": "Passing on the left",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "the PASSER intends to PASS another vehicle",
+   "action": "pass on the left",
+   "unless": "the vehicle being passed is making a right turn or the road has designated lanes for passing on the right",
+   "statement": "WHEN the PASSER intends to PASS another vehicle, the PASSER MAY pass on the left, UNLESS the vehicle being passed is making a right turn or the road has designated lanes for passing on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-02",
+   "topic": "PASS",
+   "group": "GEN",
+   "number": "02",
+   "title": "Passing on the right",
+   "force": "PERMISSION",
+   "modal": "MAY",
+   "actor": "PASSER",
+   "when": "the PASSER is on a road with two or more lanes of traffic in the same direction OR the vehicle being passed is making a right turn",
+   "action": "pass on the right",
+   "unless": "",
+   "statement": "WHEN the PASSER is on a road with two or more lanes of traffic in the same direction OR the vehicle being passed is making a right turn, the PASSER MAY pass on the right.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-01",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "01",
+   "title": "No passing on intersections",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "the PASSER is approaching or crossing an intersection",
+   "action": "pass another vehicle",
+   "unless": "the road is a multi-lane highway",
+   "statement": "WHEN the PASSER is approaching or crossing an intersection, the PASSER MUST NOT pass another vehicle, UNLESS the road is a multi-lane highway.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-02",
+   "topic": "PASS",
+   "group": "LOC",
+   "number": "02",
+   "title": "No passing on hills or curves",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "the PASSER is approaching a curve or the crest of a hill where visibility is obstructed",
+   "action": "pass another vehicle",
+   "unless": "",
+   "statement": "WHEN the PASSER is approaching a curve or the crest of a hill where visibility is obstructed, the PASSER MUST NOT pass another vehicle.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "visibility is obstructed",
+     "explanation": "no specific distance or visibility threshold provided"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-01",
+   "topic": "PASS",
+   "group": "MARK",
+   "number": "01",
+   "title": "Solid line prohibition",
+   "force": "REQUIREMENT",
+   "modal": "MUST NOT",
+   "actor": "PASSER",
+   "when": "there is a SOLID LINE marking the edge of the lane",
+   "action": "pass another vehicle by crossing the line",
+   "unless": "",
+   "statement": "WHEN there is a SOLID LINE marking the edge of the lane, the PASSER MUST NOT pass another vehicle by crossing the line.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-01",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "01",
+   "title": "Safe passing distance",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "the PASSER is performing a PASS",
+   "action": "ensure that the PASS can be completed safely without interfering with other traffic",
+   "unless": "",
+   "statement": "WHEN the PASSER is performing a PASS, the PASSER MUST ensure that the PASS can be completed safely without interfering with other traffic.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "safely",
+     "explanation": "no numerical distance or time provided"
+    },
+    {
+     "term": "without interfering",
+     "explanation": "not defined precisely"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-02",
+   "topic": "PASS",
+   "group": "PROC",
+   "number": "02",
+   "title": "Returning to lane",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "PASSER",
+   "when": "the PASSER has passed the vehicle",
+   "action": "return to the original lane after allowing sufficient safety distance",
+   "unless": "",
+   "statement": "WHEN the PASSER has passed the vehicle, the PASSER MUST return to the original lane after allowing sufficient safety distance.",
+   "penalty": "",
+   "vague_terms": [
+    {
+     "term": "sufficient safety distance",
+     "explanation": "no specific distance provided"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-01",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "01",
+   "title": "Being passed: yielding",
+   "force": "REQUIREMENT",
+   "modal": "MUST",
+   "actor": "DRIVER being passed",
+   "when": "another vehicle is passing the DRIVER",
+   "action": "give way to the PASSER by keeping to the right of the road",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing the DRIVER, the DRIVER being passed MUST give way to the PASSER by keeping to the right of the road.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-02",
+   "topic": "PASS",
+   "group": "BEING",
+   "number": "02",
+   "title": "Being passed: speed",
+   "force": "ADVICE",
+   "modal": "SHOULD NOT",
+   "actor": "DRIVER being passed",
+   "when": "another vehicle is passing the DRIVER",
+   "action": "increase speed",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing the DRIVER, the DRIVER being passed SHOULD NOT increase speed.",
+   "penalty": "",
+   "vague_terms": [],
+   "note": ""
+  }
+ ]
+}
