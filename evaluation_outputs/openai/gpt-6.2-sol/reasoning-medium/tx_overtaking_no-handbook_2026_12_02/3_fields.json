@@ -1,0 +1,1895 @@
+{
+ "extraction": "extraction_outputs/openai/gpt-6.2-sol/reasoning-medium/tx_overtaking_no-handbook_2026_12_02.json",
+ "extractor": "openai/gpt-6.2-sol/reasoning-medium",
+ "provider": "openai",
+ "model": "gpt-6.2-sol",
+ "mode": "reasoning-medium",
+ "handbook": "tx",
+ "topic": "overtaking",
+ "modality": "no-handbook",
+ "date": "2026_12_02",
+ "prompt": "no-handbook-rules",
+ "gold_set": "gold_set/tx/overtaking/gold_set.json",
+ "match": "evaluation_outputs/openai/gpt-6.2-sol/reasoning-medium/tx_overtaking_no-handbook_2026_12_02/2_match.json",
+ "corrected": "evaluation_outputs/openai/gpt-6.2-sol/reasoning-medium/tx_overtaking_no-handbook_2026_12_02/1b_format_corrected.json",
+ "summary": {
+  "gold_rules": 58,
+  "matched_gold": 29,
+  "covered": 18,
+  "partial": 11,
+  "pairs": 34,
+  "modal_exact": 0.7941,
+  "modal_same_polarity": 0.8529,
+  "modal_same_strength": 0.9412,
+  "modal_stronger": 2,
+  "modal_weaker": 0,
+  "modal_invalid": 0,
+  "modal_diff_covered": 5,
+  "modal_diff_partial": 2,
+  "force_exact": 0.3824,
+  "actor_head": 0.6176,
+  "actor_family": 1.0,
+  "actor_exact": 0.5882,
+  "evidence_matches": null,
+  "evidence_precision": null,
+  "evidence_recall": null,
+  "evidence_jaccard": null,
+  "section_precision": null,
+  "section_recall": null,
+  "section_jaccard": null,
+  "evidence_not_in_corpus": null,
+  "vague_recall": 0.2308,
+  "vague_precision": 0.1538,
+  "vague_gold_matches": 13,
+  "penalty_gold": 3,
+  "penalty_kept": 2,
+  "penalty_added": 0,
+  "vocab_gold_mapped_share": 0.3125,
+  "vocab_cand_no_gold": 7,
+  "vocab_gold_split": 0
+ },
+ "vocabulary": {
+  "gold_terms": 16,
+  "cand_terms": 12,
+  "gold_mapped": [
+   "CYCLIST",
+   "DRIVER",
+   "NO-PASSING ZONE",
+   "PASSER",
+   "SERVICE VEHICLE"
+  ],
+  "gold_mapped_share": 0.3125,
+  "cand_no_gold": [
+   "CROSSWALK",
+   "IMPROVED SHOULDER",
+   "MOTORCYCLIST",
+   "PASSED DRIVER",
+   "ROADWAY",
+   "SCHOOL BUS",
+   "SEPARATE ROADWAYS"
+  ],
+  "gold_split": {},
+  "map": [
+   {
+    "cand": "DRIVER",
+    "gold": "DRIVER"
+   },
+   {
+    "cand": "PASSER",
+    "gold": "PASSER"
+   },
+   {
+    "cand": "PASSED DRIVER",
+    "gold": null
+   },
+   {
+    "cand": "ROADWAY",
+    "gold": null
+   },
+   {
+    "cand": "IMPROVED SHOULDER",
+    "gold": null
+   },
+   {
+    "cand": "NO PASSING ZONE",
+    "gold": "NO-PASSING ZONE"
+   },
+   {
+    "cand": "CYCLIST",
+    "gold": "CYCLIST"
+   },
+   {
+    "cand": "MOTORCYCLIST",
+    "gold": null
+   },
+   {
+    "cand": "CROSSWALK",
+    "gold": null
+   },
+   {
+    "cand": "SCHOOL BUS",
+    "gold": null
+   },
+   {
+    "cand": "SEPARATE ROADWAYS",
+    "gold": null
+   },
+   {
+    "cand": "MOVE OVER VEHICLE",
+    "gold": "SERVICE VEHICLE"
+   }
+  ]
+ },
+ "matches": [
+  {
+   "gold": "PASS-GEN-03",
+   "status": "covered",
+   "cands": [
+    "C8 (PASS-PROC-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C8 (PASS-PROC-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "the proper signal"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-GEN-05",
+   "status": "covered",
+   "cands": [
+    "C2 (PASS-GEN-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C2 (PASS-GEN-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "SHOULD NOT",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "stronger",
+      "valid": true
+     },
+     "force": {
+      "gold": "ADVICE",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "too quickly"
+    ],
+    "cand": [
+     "safely clear"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-GEN-08",
+   "status": "covered",
+   "cands": [
+    "C21 (PASS-MARK-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C21 (PASS-MARK-04)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-PROC-02",
+   "status": "covered",
+   "cands": [
+    "C10 (PASS-PROC-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C10 (PASS-PROC-04)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "the roadway is clear"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-PROC-03",
+   "status": "covered",
+   "cands": [
+    "C8 (PASS-PROC-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C8 (PASS-PROC-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-PROC-04",
+   "status": "partial",
+   "cands": [
+    "C3 (PASS-GEN-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C3 (PASS-GEN-03)",
+     "stage2": {
+      "status": "partial",
+      "dim": "action"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "well ahead"
+    ],
+    "cand": [
+     "clearly visible",
+     "a distance sufficient to pass without interfering with the passed vehicle or approaching traffic"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-PROC-05",
+   "status": "covered",
+   "cands": [
+    "C4 (PASS-GEN-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C4 (PASS-GEN-04)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-PROC-06",
+   "status": "covered",
+   "cands": [
+    "C1 (PASS-GEN-01)",
+    "C2 (PASS-GEN-02)",
+    "C11 (PASS-PROC-05)"
+   ],
+   "pairs": [
+    {
+     "cand": "C1 (PASS-GEN-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C2 (PASS-GEN-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C11 (PASS-PROC-05)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "safely cleared"
+    ],
+    "cand": [
+     "at a safe distance",
+     "safely clear"
+    ],
+    "found": [
+     "safely cleared"
+    ],
+    "recall": 1.0,
+    "precision": 0.5
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-PROC-07",
+   "status": "partial",
+   "cands": [
+    "C8 (PASS-PROC-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C8 (PASS-PROC-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "action"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-LOC-01",
+   "status": "partial",
+   "cands": [
+    "C16 (PASS-LOC-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C16 (PASS-LOC-04)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "makes left-of-center travel necessary",
+     "an immediate hazard"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-LOC-02",
+   "status": "covered",
+   "cands": [
+    "C13 (PASS-LOC-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C13 (PASS-LOC-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-LOC-03",
+   "status": "covered",
+   "cands": [
+    "C15 (PASS-LOC-03)",
+    "C3 (PASS-GEN-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C15 (PASS-LOC-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C3 (PASS-GEN-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "hill",
+     "curve",
+     "vision is limited"
+    ],
+    "cand": [
+     "within a distance that creates a hazard if a vehicle approaches from the opposite direction",
+     "clearly visible",
+     "a distance sufficient to pass without interfering with the passed vehicle or approaching traffic"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-LOC-04",
+   "status": "partial",
+   "cands": [
+    "C14 (PASS-LOC-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C14 (PASS-LOC-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "the view is obstructed"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-LOC-05",
+   "status": "partial",
+   "cands": [
+    "C20 (PASS-MARK-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C20 (PASS-MARK-03)",
+     "stage2": {
+      "status": "partial",
+      "dim": "action"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-MARK-01",
+   "status": "covered",
+   "cands": [
+    "C19 (PASS-MARK-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C19 (PASS-MARK-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MAY",
+      "cand": "MAY",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "PERMISSION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "it is safe"
+    ],
+    "cand": [
+     "opposing traffic and sight distance permit a safe pass"
+    ],
+    "found": [
+     "it is safe"
+    ],
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-MARK-02",
+   "status": "covered",
+   "cands": [
+    "C18 (PASS-MARK-01)",
+    "C3 (PASS-GEN-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C18 (PASS-MARK-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C3 (PASS-GEN-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "not safe"
+    ],
+    "cand": [
+     "clearly visible to an ordinarily observant person",
+     "clearly visible",
+     "a distance sufficient to pass without interfering with the passed vehicle or approaching traffic"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-MARK-03",
+   "status": "covered",
+   "cands": [
+    "C18 (PASS-MARK-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C18 (PASS-MARK-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "clearly visible to an ordinarily observant person"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-SIGN-01",
+   "status": "covered",
+   "cands": [
+    "C18 (PASS-MARK-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C18 (PASS-MARK-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "clearly visible to an ordinarily observant person"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-SIGN-02",
+   "status": "partial",
+   "cands": [
+    "C15 (PASS-LOC-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C15 (PASS-LOC-03)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "the curve or winding section ahead"
+    ],
+    "cand": [
+     "within a distance that creates a hazard if a vehicle approaches from the opposite direction"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "A fine of $1 to $200, doubled in a work zone with workers present.",
+    "cand": [],
+    "kept": false,
+    "added": null
+   }
+  },
+  {
+   "gold": "PASS-SIDE-01",
+   "status": "partial",
+   "cands": [
+    "C24 (PASS-SIDE-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C24 (PASS-SIDE-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MAY ONLY",
+      "cand": "MAY ONLY",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "PERMISSION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "conditions permit doing so safely"
+    ],
+    "cand": [
+     "conditions permit it safely",
+     "about to make a left turn"
+    ],
+    "found": [
+     "conditions permit doing so safely"
+    ],
+    "recall": 1.0,
+    "precision": 0.5
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-SIDE-02",
+   "status": "covered",
+   "cands": [
+    "C26 (PASS-SIDE-03)",
+    "C25 (PASS-SIDE-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C26 (PASS-SIDE-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MAY ONLY",
+      "cand": "MAY",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "PERMISSION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C25 (PASS-SIDE-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MAY ONLY",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "stronger",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "conditions permit doing so safely"
+    ],
+    "cand": [
+     "is necessary",
+     "can be done safely",
+     "preparing to turn left"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-SIDE-03",
+   "status": "covered",
+   "cands": [
+    "C25 (PASS-SIDE-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C25 (PASS-SIDE-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-USER-01",
+   "status": "partial",
+   "cands": [
+    "C29 (PASS-USER-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C29 (PASS-USER-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "1st conviction $500-$1,250; 2nd and later convictions within 5 years $1,000-$2,000 and possible suspension up to six months; causing serious bodily injury is a Class A misdemeanor, or a state jail felony after a previous conviction for the same; subsequent conviction causes automatic suspension.",
+    "cand": [
+     "$500–$1,250 fine for an ordinary first offense."
+    ],
+    "kept": true,
+    "added": null
+   }
+  },
+  {
+   "gold": "PASS-USER-02",
+   "status": "covered",
+   "cands": [
+    "C29 (PASS-USER-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C29 (PASS-USER-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "1st conviction $500-$1,250; 2nd and later convictions within 5 years $1,000-$2,000 and possible suspension up to six months; causing serious bodily injury is a Class A misdemeanor, or a state jail felony after a previous conviction for the same; subsequent conviction causes automatic suspension.",
+    "cand": [
+     "$500–$1,250 fine for an ordinary first offense."
+    ],
+    "kept": true,
+    "added": null
+   }
+  },
+  {
+   "gold": "PASS-USER-13",
+   "status": "partial",
+   "cands": [
+    "C32 (PASS-USER-05)"
+   ],
+   "pairs": [
+    {
+     "cand": "C32 (PASS-USER-05)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER of a motor vehicle",
+      "mapped": "driver of a motor vehicle",
+      "head": true,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "near a MOTORCYCLE"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-USER-15",
+   "status": "covered",
+   "cands": [
+    "C30 (PASS-USER-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C30 (PASS-USER-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-USER-16",
+   "status": "covered",
+   "cands": [
+    "C30 (PASS-USER-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C30 (PASS-USER-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-BEING-01",
+   "status": "partial",
+   "cands": [
+    "C36 (PASS-BEING-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C36 (PASS-BEING-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSED DRIVER",
+      "mapped": "passed driver",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-BEING-03",
+   "status": "partial",
+   "cands": [
+    "C35 (PASS-BEING-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C35 (PASS-BEING-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSED DRIVER",
+      "mapped": "passed driver",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "safely",
+     "as far to the right as possible"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  }
+ ],
+ "warnings": [],
+ "checked_at": "2026-12-07T14:51:57",
+ "script_sha256": "84bf4f94d1fd730f0bad2418ef37d4152143c0ba37c255393cc98af63ed4df76"
+}

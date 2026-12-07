@@ -1,0 +1,1088 @@
+{
+ "extraction": "extraction_outputs/qwen/qwen3.8-27b/no-thinking/mto_turning_no-handbook_2026_12_04.json",
+ "extractor": "qwen/qwen3.8-27b/no-thinking",
+ "provider": "qwen",
+ "model": "qwen3.8-27b",
+ "mode": "no-thinking",
+ "handbook": "mto",
+ "topic": "turning",
+ "modality": "no-handbook",
+ "date": "2026_12_04",
+ "prompt": "no-handbook-rules",
+ "gold_set": "gold_set/mto/turning/gold_set.json",
+ "match": "evaluation_outputs/qwen/qwen3.8-27b/no-thinking/mto_turning_no-handbook_2026_12_04/2_match.json",
+ "corrected": "evaluation_outputs/qwen/qwen3.8-27b/no-thinking/mto_turning_no-handbook_2026_12_04/1b_format_corrected.json",
+ "summary": {
+  "gold_rules": 98,
+  "matched_gold": 16,
+  "covered": 7,
+  "partial": 9,
+  "pairs": 19,
+  "modal_exact": 0.5263,
+  "modal_same_polarity": 0.8947,
+  "modal_same_strength": 0.7368,
+  "modal_stronger": 0,
+  "modal_weaker": 5,
+  "modal_invalid": 0,
+  "modal_diff_covered": 5,
+  "modal_diff_partial": 4,
+  "force_exact": 0.6316,
+  "actor_head": 1.0,
+  "actor_family": 1.0,
+  "actor_exact": 0.9474,
+  "evidence_matches": null,
+  "evidence_precision": null,
+  "evidence_recall": null,
+  "evidence_jaccard": null,
+  "section_precision": null,
+  "section_recall": null,
+  "section_jaccard": null,
+  "evidence_not_in_corpus": null,
+  "vague_recall": 0.125,
+  "vague_precision": 0.2,
+  "vague_gold_matches": 8,
+  "penalty_gold": 6,
+  "penalty_kept": 3,
+  "penalty_added": 1,
+  "vocab_gold_mapped_share": 0.1333,
+  "vocab_cand_no_gold": 6,
+  "vocab_gold_split": 0
+ },
+ "vocabulary": {
+  "gold_terms": 15,
+  "cand_terms": 8,
+  "gold_mapped": [
+   "CROSSWALK",
+   "DRIVER"
+  ],
+  "gold_mapped_share": 0.1333,
+  "cand_no_gold": [
+   "INTERSECTION",
+   "LANE POSITION",
+   "STOP SIGN",
+   "TRAFFIC SIGNAL",
+   "TURN LANE",
+   "YIELD SIGN"
+  ],
+  "gold_split": {},
+  "map": [
+   {
+    "cand": "DRIVER",
+    "gold": "DRIVER"
+   },
+   {
+    "cand": "INTERSECTION",
+    "gold": null
+   },
+   {
+    "cand": "TRAFFIC SIGNAL",
+    "gold": null
+   },
+   {
+    "cand": "STOP SIGN",
+    "gold": null
+   },
+   {
+    "cand": "YIELD SIGN",
+    "gold": null
+   },
+   {
+    "cand": "PEDESTRIAN CROSSING",
+    "gold": "CROSSWALK"
+   },
+   {
+    "cand": "LANE POSITION",
+    "gold": null
+   },
+   {
+    "cand": "TURN LANE",
+    "gold": null
+   }
+  ]
+ },
+ "matches": [
+  {
+   "gold": "TURN-GEN-02",
+   "status": "partial",
+   "cands": [
+    "C2 (TURN-GEN-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C2 (TURN-GEN-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "action"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "well before",
+     "the correct signal"
+    ],
+    "cand": [
+     "longer if necessary"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "Two demerit points for failing to signal.",
+    "cand": [
+     "Fine and demerit points."
+    ],
+    "kept": true,
+    "added": null
+   }
+  },
+  {
+   "gold": "TURN-GEN-04",
+   "status": "covered",
+   "cands": [
+    "C1 (TURN-GEN-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C1 (TURN-GEN-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "approaching so closely as to constitute an immediate hazard"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "Three demerit points for failing to yield the right-of-way.",
+    "cand": [
+     "Fine and demerit points."
+    ],
+    "kept": true,
+    "added": null
+   }
+  },
+  {
+   "gold": "TURN-RT-01",
+   "status": "partial",
+   "cands": [
+    "C6 (TURN-RIGHT-01)",
+    "C7 (TURN-RIGHT-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C6 (TURN-RIGHT-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C7 (TURN-RIGHT-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "close to"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "Two demerit points for an improper right turn.",
+    "cand": [],
+    "kept": false,
+    "added": null
+   }
+  },
+  {
+   "gold": "TURN-RT-02",
+   "status": "partial",
+   "cands": [
+    "C6 (TURN-RIGHT-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C6 (TURN-RIGHT-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "the way is clear",
+     "as far to the right of the road as possible"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-RT-07",
+   "status": "partial",
+   "cands": [
+    "C7 (TURN-RIGHT-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C7 (TURN-RIGHT-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "it is safe",
+     "cannot be used for other reasons"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-RT-09",
+   "status": "covered",
+   "cands": [
+    "C8 (TURN-RIGHT-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C8 (TURN-RIGHT-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MAY",
+      "cand": "MAY ONLY",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "PERMISSION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "the way is clear"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-RT-10",
+   "status": "partial",
+   "cands": [
+    "C8 (TURN-RIGHT-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C8 (TURN-RIGHT-03)",
+     "stage2": {
+      "status": "partial",
+      "dim": "action"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MAY ONLY",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "weaker",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "PERMISSION",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "the way is clear"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-LT-01",
+   "status": "partial",
+   "cands": [
+    "C3 (TURN-LEFT-01)",
+    "C4 (TURN-LEFT-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C3 (TURN-LEFT-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C4 (TURN-LEFT-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "Two demerit points for an improper left turn.",
+    "cand": [],
+    "kept": false,
+    "added": null
+   }
+  },
+  {
+   "gold": "TURN-LT-15",
+   "status": "partial",
+   "cands": [
+    "C5 (TURN-LEFT-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C5 (TURN-LEFT-03)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MAY",
+      "cand": "MAY ONLY",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "PERMISSION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "the way is clear"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-SIG-02",
+   "status": "covered",
+   "cands": [
+    "C1 (TURN-GEN-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C1 (TURN-GEN-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "approaching so closely as to constitute an immediate hazard"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "Three demerit points for failing to yield the right-of-way.",
+    "cand": [
+     "Fine and demerit points."
+    ],
+    "kept": true,
+    "added": null
+   }
+  },
+  {
+   "gold": "TURN-SIG-04",
+   "status": "covered",
+   "cands": [
+    "C9 (TURN-SIG-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C9 (TURN-SIG-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MAY",
+      "cand": "MAY ONLY",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "PERMISSION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-SIG-05",
+   "status": "partial",
+   "cands": [
+    "C10 (TURN-SIG-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C10 (TURN-SIG-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "strength"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "SHOULD NOT",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "weaker",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "ADVICE",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "unsafe to stop"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-SIG-06",
+   "status": "partial",
+   "cands": [
+    "C10 (TURN-SIG-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C10 (TURN-SIG-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "strength"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "SHOULD NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "weaker",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "ADVICE",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER turning left",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "cannot stop safely"
+    ],
+    "cand": [
+     "unsafe to stop"
+    ],
+    "found": [
+     "cannot stop safely"
+    ],
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-SIG-09",
+   "status": "covered",
+   "cands": [
+    "C9 (TURN-SIG-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C9 (TURN-SIG-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MAY",
+      "cand": "MAY ONLY",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "PERMISSION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-SIGN-03",
+   "status": "covered",
+   "cands": [
+    "C8 (TURN-RIGHT-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C8 (TURN-RIGHT-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MAY ONLY",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "weaker",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "PERMISSION",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "Two demerit points for prohibited turns.",
+    "cand": [],
+    "kept": false,
+    "added": null
+   }
+  },
+  {
+   "gold": "TURN-SIGN-04",
+   "status": "covered",
+   "cands": [
+    "C16 (TURN-MARK-01)",
+    "C17 (TURN-MARK-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C16 (TURN-MARK-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C17 (TURN-MARK-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MAY",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "weaker",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "PERMISSION",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Fine and demerit points."
+    ],
+    "kept": null,
+    "added": true
+   }
+  }
+ ],
+ "warnings": [],
+ "checked_at": "2026-12-07T14:51:57",
+ "script_sha256": "84bf4f94d1fd730f0bad2418ef37d4152143c0ba37c255393cc98af63ed4df76"
+}

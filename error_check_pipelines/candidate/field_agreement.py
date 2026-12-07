@@ -541,6 +541,11 @@ SUMMARY_COLUMNS = [("modal exact", "modal_exact"), ("modal polarity", "modal_sam
                    ("force", "force_exact"), ("actor family", "actor_family"), ("evidence P", "evidence_precision"),
                    ("evidence R", "evidence_recall"), ("section R", "section_recall"),
                    ("vague R", "vague_recall"), ("vocab mapped", "vocab_gold_mapped_share")]
+# counts, summed over the cell's extractions: (header, how to render the cell's rows)
+SUMMARY_COUNTS = [
+    ("penalty kept", lambda rows: f"{sum(r['penalty_kept'] or 0 for r in rows)}/{sum(r['penalty_gold'] or 0 for r in rows)}"),
+    ("penalty added", lambda rows: str(sum(r["penalty_added"] or 0 for r in rows))),
+    ("invented vocab", lambda rows: str(sum(r["vocab_cand_no_gold"] or 0 for r in rows)))]
 
 
 def summarize(reps, out_dir=None):
@@ -558,12 +563,17 @@ def summarize(reps, out_dir=None):
              f"Stage 3 of the candidate check pipeline, run {datetime.datetime.now():%Y-%m-%d %H:%M}, on "
              f"{len(reps)} extractions with a stage 2 match. Each value is the mean over the cell's extractions "
              "(each extraction's own value is a mean over its matched gold rules). Secondary metrics: read them next "
-             "to coverage. One row per extraction is in `fields_summary.csv`.", "",
-             "| Extractor | Modality | n | " + " | ".join(h for h, _ in SUMMARY_COLUMNS) + " |",
-             "|---|---|---:|" + "---:|" * len(SUMMARY_COLUMNS)]
+             "to coverage. The last three columns are counts summed over the cell's extractions: *penalty kept* = "
+             "matched gold rules with a penalty whose extracted rules kept one / matched gold rules with a penalty; "
+             "*penalty added* = matches where the extracted rules have a penalty and the gold rule has none; "
+             "*invented vocab* = extraction vocabulary terms with no gold equivalent in stage 2's `vocab_map`. "
+             "One row per extraction is in `fields_summary.csv`.", "",
+             "| Extractor | Modality | n | " + " | ".join(h for h, _ in SUMMARY_COLUMNS + SUMMARY_COUNTS) + " |",
+             "|---|---|---:|" + "---:|" * (len(SUMMARY_COLUMNS) + len(SUMMARY_COUNTS))]
     for (e, mod), rows in sorted(cells.items(), key=lambda x: (x[0][0], common.MODALITIES.index(x[0][1]))):
         lines.append(f"| {e} | {mod} | {len(rows)} | " +
-                     " | ".join(_pct(_mean([r[k] for r in rows])) for _, k in SUMMARY_COLUMNS) + " |")
+                     " | ".join([_pct(_mean([r[k] for r in rows])) for _, k in SUMMARY_COLUMNS] +
+                                [render(rows) for _, render in SUMMARY_COUNTS]) + " |")
     with open(os.path.join(out_dir, "fields_summary.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 

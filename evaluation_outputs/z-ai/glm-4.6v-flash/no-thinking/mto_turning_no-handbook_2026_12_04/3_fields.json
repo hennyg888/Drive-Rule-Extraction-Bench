@@ -1,0 +1,421 @@
+{
+ "extraction": "extraction_outputs/z-ai/glm-4.6v-flash/no-thinking/mto_turning_no-handbook_2026_12_04.json",
+ "extractor": "z-ai/glm-4.6v-flash/no-thinking",
+ "provider": "z-ai",
+ "model": "glm-4.6v-flash",
+ "mode": "no-thinking",
+ "handbook": "mto",
+ "topic": "turning",
+ "modality": "no-handbook",
+ "date": "2026_12_04",
+ "prompt": "no-handbook-rules",
+ "gold_set": "gold_set/mto/turning/gold_set.json",
+ "match": "evaluation_outputs/z-ai/glm-4.6v-flash/no-thinking/mto_turning_no-handbook_2026_12_04/2_match.json",
+ "corrected": "evaluation_outputs/z-ai/glm-4.6v-flash/no-thinking/mto_turning_no-handbook_2026_12_04/1b_format_corrected.json",
+ "summary": {
+  "gold_rules": 98,
+  "matched_gold": 5,
+  "covered": 1,
+  "partial": 4,
+  "pairs": 7,
+  "modal_exact": 0.0,
+  "modal_same_polarity": 0.1429,
+  "modal_same_strength": 0.8571,
+  "modal_stronger": 0,
+  "modal_weaker": 1,
+  "modal_invalid": 0,
+  "modal_diff_covered": 2,
+  "modal_diff_partial": 5,
+  "force_exact": 1.0,
+  "actor_head": 1.0,
+  "actor_family": 1.0,
+  "actor_exact": 1.0,
+  "evidence_matches": null,
+  "evidence_precision": null,
+  "evidence_recall": null,
+  "evidence_jaccard": null,
+  "section_precision": null,
+  "section_recall": null,
+  "section_jaccard": null,
+  "evidence_not_in_corpus": null,
+  "vague_recall": 0.0,
+  "vague_precision": null,
+  "vague_gold_matches": 3,
+  "penalty_gold": 4,
+  "penalty_kept": 4,
+  "penalty_added": 0,
+  "vocab_gold_mapped_share": 0.0,
+  "vocab_cand_no_gold": 2,
+  "vocab_gold_split": 0
+ },
+ "vocabulary": {
+  "gold_terms": 15,
+  "cand_terms": 2,
+  "gold_mapped": [],
+  "gold_mapped_share": 0.0,
+  "cand_no_gold": [
+   "INTERSECTION",
+   "PEDESTRIAN CROSSOVER"
+  ],
+  "gold_split": {},
+  "map": [
+   {
+    "cand": "INTERSECTION",
+    "gold": null
+   },
+   {
+    "cand": "PEDESTRIAN CROSSOVER",
+    "gold": null
+   }
+  ]
+ },
+ "matches": [
+  {
+   "gold": "TURN-GEN-04",
+   "status": "partial",
+   "cands": [
+    "C4 (TURN-YIELD-04)",
+    "C5 (TURN-YIELD-05)"
+   ],
+   "pairs": [
+    {
+     "cand": "C4 (TURN-YIELD-04)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C5 (TURN-YIELD-05)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "Three demerit points for failing to yield the right-of-way.",
+    "cand": [
+     "A fine and one demerit point.",
+     "A fine and one demerit point."
+    ],
+    "kept": true,
+    "added": null
+   }
+  },
+  {
+   "gold": "TURN-RT-02",
+   "status": "partial",
+   "cands": [
+    "C1 (TURN-LANE-POS-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C1 (TURN-LANE-POS-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "strength"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "SHOULD",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "weaker",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "the way is clear",
+     "as far to the right of the road as possible"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-RT-06",
+   "status": "partial",
+   "cands": [
+    "C4 (TURN-YIELD-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C4 (TURN-YIELD-04)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "approaching"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "Three demerit points for failing to yield the right-of-way.",
+    "cand": [
+     "A fine and one demerit point."
+    ],
+    "kept": true,
+    "added": null
+   }
+  },
+  {
+   "gold": "TURN-LT-03",
+   "status": "partial",
+   "cands": [
+    "C5 (TURN-YIELD-05)"
+   ],
+   "pairs": [
+    {
+     "cand": "C5 (TURN-YIELD-05)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "approaching"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "Three demerit points for failing to yield the right-of-way.",
+    "cand": [
+     "A fine and one demerit point."
+    ],
+    "kept": true,
+    "added": null
+   }
+  },
+  {
+   "gold": "TURN-SIG-02",
+   "status": "covered",
+   "cands": [
+    "C4 (TURN-YIELD-04)",
+    "C5 (TURN-YIELD-05)"
+   ],
+   "pairs": [
+    {
+     "cand": "C4 (TURN-YIELD-04)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C5 (TURN-YIELD-05)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "Three demerit points for failing to yield the right-of-way.",
+    "cand": [
+     "A fine and one demerit point.",
+     "A fine and one demerit point."
+    ],
+    "kept": true,
+    "added": null
+   }
+  }
+ ],
+ "warnings": [],
+ "checked_at": "2026-12-07T14:51:58",
+ "script_sha256": "84bf4f94d1fd730f0bad2418ef37d4152143c0ba37c255393cc98af63ed4df76"
+}

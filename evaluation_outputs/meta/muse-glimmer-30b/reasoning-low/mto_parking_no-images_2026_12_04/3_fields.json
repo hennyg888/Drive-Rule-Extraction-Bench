@@ -1,0 +1,1940 @@
+{
+ "extraction": "extraction_outputs/meta/muse-glimmer-30b/reasoning-low/mto_parking_no-images_2026_12_04.json",
+ "extractor": "meta/muse-glimmer-30b/reasoning-low",
+ "provider": "meta",
+ "model": "muse-glimmer-30b",
+ "mode": "reasoning-low",
+ "handbook": "mto",
+ "topic": "parking",
+ "modality": "no-images",
+ "date": "2026_12_04",
+ "prompt": "no-image-rules",
+ "gold_set": "gold_set/mto/parking/gold_set.json",
+ "match": "evaluation_outputs/meta/muse-glimmer-30b/reasoning-low/mto_parking_no-images_2026_12_04/2_match.json",
+ "corrected": "evaluation_outputs/meta/muse-glimmer-30b/reasoning-low/mto_parking_no-images_2026_12_04/1b_format_corrected.json",
+ "summary": {
+  "gold_rules": 90,
+  "matched_gold": 26,
+  "covered": 23,
+  "partial": 3,
+  "pairs": 27,
+  "modal_exact": 0.9259,
+  "modal_same_polarity": 0.963,
+  "modal_same_strength": 0.963,
+  "modal_stronger": 0,
+  "modal_weaker": 1,
+  "modal_invalid": 0,
+  "modal_diff_covered": 2,
+  "modal_diff_partial": 0,
+  "force_exact": 0.4815,
+  "actor_head": 1.0,
+  "actor_family": 1.0,
+  "actor_exact": 1.0,
+  "evidence_matches": 26,
+  "evidence_precision": 0.9615,
+  "evidence_recall": 0.5323,
+  "evidence_jaccard": 0.5259,
+  "section_precision": 1.0,
+  "section_recall": 0.7747,
+  "section_jaccard": 0.7747,
+  "evidence_not_in_corpus": 0,
+  "vague_recall": 0.0,
+  "vague_precision": null,
+  "vague_gold_matches": 5,
+  "penalty_gold": 0,
+  "penalty_kept": 0,
+  "penalty_added": 0,
+  "vocab_gold_mapped_share": 0.1818,
+  "vocab_cand_no_gold": 0,
+  "vocab_gold_split": 0
+ },
+ "vocabulary": {
+  "gold_terms": 11,
+  "cand_terms": 2,
+  "gold_mapped": [
+   "ACCESSIBLE PARKING PERMIT",
+   "PARALLEL PARKING"
+  ],
+  "gold_mapped_share": 0.1818,
+  "cand_no_gold": [],
+  "gold_split": {},
+  "map": [
+   {
+    "cand": "ACCESSIBLE PARKING PERMIT",
+    "gold": "ACCESSIBLE PARKING PERMIT"
+   },
+   {
+    "cand": "PARALLEL PARKING",
+    "gold": "PARALLEL PARKING"
+   }
+  ]
+ },
+ "matches": [
+  {
+   "gold": "PARK-GEN-02",
+   "status": "partial",
+   "cands": [
+    "C8 (PARK-GEN-08)"
+   ],
+   "pairs": [
+    {
+     "cand": "C8 (PARK-GEN-08)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.12",
+     "11.30",
+     "11.36",
+     "11.41",
+     "11.44",
+     "11.48",
+     "11.49",
+     "14.13",
+     "14.27",
+     "15.7",
+     "15.9"
+    ],
+    "cand": [
+     "11.12"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.09090909090909091,
+    "jaccard": 0.09090909090909091,
+    "section_precision": 1.0,
+    "section_recall": 0.14285714285714285,
+    "section_jaccard": 0.14285714285714285
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LOC-01",
+   "status": "partial",
+   "cands": [
+    "C1 (PARK-GEN-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C1 (PARK-GEN-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.2",
+     "11.28",
+     "11.3",
+     "29.246"
+    ],
+    "cand": [
+     "11.3"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.25,
+    "jaccard": 0.25,
+    "section_precision": 1.0,
+    "section_recall": 0.3333333333333333,
+    "section_jaccard": 0.3333333333333333
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LOC-03",
+   "status": "covered",
+   "cands": [
+    "C2 (PARK-GEN-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C2 (PARK-GEN-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.2",
+     "11.4"
+    ],
+    "cand": [
+     "11.4"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.5,
+    "jaccard": 0.5,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [
+     "clear view",
+     "on a curve",
+     "on a hill"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LOC-04",
+   "status": "covered",
+   "cands": [
+    "C3 (PARK-GEN-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C3 (PARK-GEN-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.2",
+     "11.5"
+    ],
+    "cand": [
+     "11.5"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.5,
+    "jaccard": 0.5,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LOC-05",
+   "status": "covered",
+   "cands": [
+    "C4 (PARK-GEN-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C4 (PARK-GEN-04)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.2",
+     "11.6"
+    ],
+    "cand": [
+     "11.6"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.5,
+    "jaccard": 0.5,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LOC-06",
+   "status": "covered",
+   "cands": [
+    "C4 (PARK-GEN-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C4 (PARK-GEN-04)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.2",
+     "11.6"
+    ],
+    "cand": [
+     "11.6"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.5,
+    "jaccard": 0.5,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LOC-07",
+   "status": "covered",
+   "cands": [
+    "C4 (PARK-GEN-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C4 (PARK-GEN-04)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.2",
+     "11.6"
+    ],
+    "cand": [
+     "11.6"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.5,
+    "jaccard": 0.5,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LOC-08",
+   "status": "covered",
+   "cands": [
+    "C5 (PARK-GEN-05)"
+   ],
+   "pairs": [
+    {
+     "cand": "C5 (PARK-GEN-05)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.2",
+     "11.7"
+    ],
+    "cand": [
+     "11.7"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.5,
+    "jaccard": 0.5,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LOC-09",
+   "status": "covered",
+   "cands": [
+    "C5 (PARK-GEN-05)"
+   ],
+   "pairs": [
+    {
+     "cand": "C5 (PARK-GEN-05)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.2",
+     "11.7"
+    ],
+    "cand": [
+     "11.7"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.5,
+    "jaccard": 0.5,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LOC-10",
+   "status": "covered",
+   "cands": [
+    "C6 (PARK-GEN-06)"
+   ],
+   "pairs": [
+    {
+     "cand": "C6 (PARK-GEN-06)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.2",
+     "11.8"
+    ],
+    "cand": [
+     "11.8"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.5,
+    "jaccard": 0.5,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LOC-11",
+   "status": "covered",
+   "cands": [
+    "C7 (PARK-GEN-07)"
+   ],
+   "pairs": [
+    {
+     "cand": "C7 (PARK-GEN-07)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.2",
+     "11.9"
+    ],
+    "cand": [
+     "11.9"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.5,
+    "jaccard": 0.5,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [
+     "get in the way of"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-ACC-01",
+   "status": "covered",
+   "cands": [
+    "C10 (PARK-DIS-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C10 (PARK-DIS-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.16",
+     "11.26"
+    ],
+    "cand": [
+     "11.26"
+    ],
+    "gold_figures_removed": [
+     "18.23",
+     "18.23-c"
+    ],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.5,
+    "jaccard": 0.5,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-PAR-01",
+   "status": "covered",
+   "cands": [
+    "C11 (PARK-PAR-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C11 (PARK-PAR-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.28"
+    ],
+    "cand": [
+     "11.28"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 1.0,
+    "jaccard": 1.0,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-PAR-02",
+   "status": "covered",
+   "cands": [
+    "C11 (PARK-PAR-01)",
+    "C12 (PARK-PAR-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C11 (PARK-PAR-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C12 (PARK-PAR-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MAY",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "weaker",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "PERMISSION",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.28"
+    ],
+    "cand": [
+     "11.28"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 1.0,
+    "jaccard": 1.0,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-PAR-03",
+   "status": "covered",
+   "cands": [
+    "C12 (PARK-PAR-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C12 (PARK-PAR-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MAY",
+      "cand": "MAY",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "PERMISSION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.28"
+    ],
+    "cand": [
+     "11.28"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 1.0,
+    "jaccard": 1.0,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-SEC-01",
+   "status": "partial",
+   "cands": [
+    "C16 (PARK-HILL-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C16 (PARK-HILL-04)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.30",
+     "11.35",
+     "11.41",
+     "11.49"
+    ],
+    "cand": [
+     "11.41"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.25,
+    "jaccard": 0.25,
+    "section_precision": 1.0,
+    "section_recall": 0.3333333333333333,
+    "section_jaccard": 0.3333333333333333
+   },
+   "vague_terms": {
+    "gold": [
+     "properly"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-HILL-01",
+   "status": "covered",
+   "cands": [
+    "C13 (PARK-HILL-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C13 (PARK-HILL-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.38"
+    ],
+    "cand": [
+     "11.38"
+    ],
+    "gold_figures_removed": [
+     "11.42"
+    ],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 1.0,
+    "jaccard": 1.0,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-HILL-02",
+   "status": "covered",
+   "cands": [
+    "C14 (PARK-HILL-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C14 (PARK-HILL-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.39"
+    ],
+    "cand": [
+     "11.39"
+    ],
+    "gold_figures_removed": [
+     "11.42"
+    ],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 1.0,
+    "jaccard": 1.0,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-HILL-03",
+   "status": "covered",
+   "cands": [
+    "C15 (PARK-HILL-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C15 (PARK-HILL-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.40"
+    ],
+    "cand": [
+     "11.40"
+    ],
+    "gold_figures_removed": [
+     "11.42"
+    ],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 1.0,
+    "jaccard": 1.0,
+    "section_precision": 1.0,
+    "section_recall": 1.0,
+    "section_jaccard": 1.0
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-RS-02",
+   "status": "covered",
+   "cands": [
+    "C17 (PARK-ROADSIDE-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C17 (PARK-ROADSIDE-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.44",
+     "11.46",
+     "29.173"
+    ],
+    "cand": [
+     "11.46"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "jaccard": 0.3333333333333333,
+    "section_precision": 1.0,
+    "section_recall": 0.5,
+    "section_jaccard": 0.5
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-RS-03",
+   "status": "covered",
+   "cands": [
+    "C18 (PARK-ROADSIDE-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C18 (PARK-ROADSIDE-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.44",
+     "11.47",
+     "29.177"
+    ],
+    "cand": [
+     "11.47"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "jaccard": 0.3333333333333333,
+    "section_precision": 1.0,
+    "section_recall": 0.5,
+    "section_jaccard": 0.5
+   },
+   "vague_terms": {
+    "gold": [
+     "not more than about 30 centimetres"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-RS-05",
+   "status": "covered",
+   "cands": [
+    "C18 (PARK-ROADSIDE-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C18 (PARK-ROADSIDE-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.44",
+     "11.47",
+     "29.177"
+    ],
+    "cand": [
+     "11.47"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "jaccard": 0.3333333333333333,
+    "section_precision": 1.0,
+    "section_recall": 0.5,
+    "section_jaccard": 0.5
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-RS-06",
+   "status": "covered",
+   "cands": [
+    "C19 (PARK-ROADSIDE-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C19 (PARK-ROADSIDE-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.44",
+     "11.48",
+     "29.181"
+    ],
+    "cand": [
+     "11.48"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "jaccard": 0.3333333333333333,
+    "section_precision": 1.0,
+    "section_recall": 0.5,
+    "section_jaccard": 0.5
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-OUT-01",
+   "status": "covered",
+   "cands": [
+    "C9 (PARK-GEN-09)"
+   ],
+   "pairs": [
+    {
+     "cand": "C9 (PARK-GEN-09)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.13",
+     "29.254",
+     "29.256",
+     "5.9"
+    ],
+    "cand": [
+     "11.13"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 1.0,
+    "recall": 0.25,
+    "jaccard": 0.25,
+    "section_precision": 1.0,
+    "section_recall": 0.3333333333333333,
+    "section_jaccard": 0.3333333333333333
+   },
+   "vague_terms": {
+    "gold": [
+     "when it is safe"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-OUT-03",
+   "status": "covered",
+   "cands": [
+    "C20 (PARK-ROADSIDE-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C20 (PARK-ROADSIDE-04)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.51",
+     "11.53",
+     "29.189"
+    ],
+    "cand": [
+     "11.53",
+     "11.54"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 0.5,
+    "recall": 0.3333333333333333,
+    "jaccard": 0.25,
+    "section_precision": 1.0,
+    "section_recall": 0.5,
+    "section_jaccard": 0.5
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-OUT-04",
+   "status": "covered",
+   "cands": [
+    "C20 (PARK-ROADSIDE-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C20 (PARK-ROADSIDE-04)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": {
+    "gold": [
+     "11.51",
+     "11.54",
+     "29.191"
+    ],
+    "cand": [
+     "11.53",
+     "11.54"
+    ],
+    "gold_figures_removed": [],
+    "not_in_corpus": [],
+    "precision": 0.5,
+    "recall": 0.3333333333333333,
+    "jaccard": 0.25,
+    "section_precision": 1.0,
+    "section_recall": 0.5,
+    "section_jaccard": 0.5
+   },
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  }
+ ],
+ "warnings": [],
+ "checked_at": "2026-12-07T14:51:55",
+ "script_sha256": "84bf4f94d1fd730f0bad2418ef37d4152143c0ba37c255393cc98af63ed4df76"
+}

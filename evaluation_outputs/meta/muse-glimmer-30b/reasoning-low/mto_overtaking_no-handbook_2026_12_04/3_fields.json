@@ -1,0 +1,716 @@
+{
+ "extraction": "extraction_outputs/meta/muse-glimmer-30b/reasoning-low/mto_overtaking_no-handbook_2026_12_04.json",
+ "extractor": "meta/muse-glimmer-30b/reasoning-low",
+ "provider": "meta",
+ "model": "muse-glimmer-30b",
+ "mode": "reasoning-low",
+ "handbook": "mto",
+ "topic": "overtaking",
+ "modality": "no-handbook",
+ "date": "2026_12_04",
+ "prompt": "no-handbook-rules",
+ "gold_set": "gold_set/mto/overtaking/gold_set.json",
+ "match": "evaluation_outputs/meta/muse-glimmer-30b/reasoning-low/mto_overtaking_no-handbook_2026_12_04/2_match.json",
+ "corrected": "evaluation_outputs/meta/muse-glimmer-30b/reasoning-low/mto_overtaking_no-handbook_2026_12_04/1b_format_corrected.json",
+ "summary": {
+  "gold_rules": 77,
+  "matched_gold": 11,
+  "covered": 5,
+  "partial": 6,
+  "pairs": 11,
+  "modal_exact": 0.8182,
+  "modal_same_polarity": 0.9091,
+  "modal_same_strength": 0.9091,
+  "modal_stronger": 1,
+  "modal_weaker": 0,
+  "modal_invalid": 0,
+  "modal_diff_covered": 0,
+  "modal_diff_partial": 2,
+  "force_exact": 0.5455,
+  "actor_head": 0.3636,
+  "actor_family": 1.0,
+  "actor_exact": 0.1818,
+  "evidence_matches": null,
+  "evidence_precision": null,
+  "evidence_recall": null,
+  "evidence_jaccard": null,
+  "section_precision": null,
+  "section_recall": null,
+  "section_jaccard": null,
+  "evidence_not_in_corpus": null,
+  "vague_recall": 0.4167,
+  "vague_precision": 0.75,
+  "vague_gold_matches": 6,
+  "penalty_gold": 1,
+  "penalty_kept": 1,
+  "penalty_added": 0,
+  "vocab_gold_mapped_share": 0.1818,
+  "vocab_cand_no_gold": 2,
+  "vocab_gold_split": 0
+ },
+ "vocabulary": {
+  "gold_terms": 22,
+  "cand_terms": 6,
+  "gold_mapped": [
+   "CYCLIST",
+   "PASS",
+   "PASSER",
+   "PEDESTRIAN CROSSOVER"
+  ],
+  "gold_mapped_share": 0.1818,
+  "cand_no_gold": [
+   "RAILWAY CROSSING",
+   "SCHOOL CROSSING"
+  ],
+  "gold_split": {},
+  "map": [
+   {
+    "cand": "PASS",
+    "gold": "PASS"
+   },
+   {
+    "cand": "PASSER",
+    "gold": "PASSER"
+   },
+   {
+    "cand": "PEDESTRIAN CROSSOVER",
+    "gold": "PEDESTRIAN CROSSOVER"
+   },
+   {
+    "cand": "SCHOOL CROSSING",
+    "gold": null
+   },
+   {
+    "cand": "RAILWAY CROSSING",
+    "gold": null
+   },
+   {
+    "cand": "CYCLIST",
+    "gold": "CYCLIST"
+   }
+  ]
+ },
+ "matches": [
+  {
+   "gold": "PASS-GEN-01",
+   "status": "partial",
+   "cands": [
+    "C2 (PASS-GEN-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C2 (PASS-GEN-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "sure",
+     "without danger"
+    ],
+    "cand": [
+     "safely"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-GEN-03",
+   "status": "partial",
+   "cands": [
+    "C2 (PASS-GEN-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C2 (PASS-GEN-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "PASSER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "enough space and time",
+     "safely"
+    ],
+    "cand": [
+     "safely"
+    ],
+    "found": [
+     "safely"
+    ],
+    "recall": 0.5,
+    "precision": 1.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-LOC-01",
+   "status": "covered",
+   "cands": [
+    "C3 (PASS-LOC-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C3 (PASS-LOC-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-LOC-02",
+   "status": "partial",
+   "cands": [
+    "C7 (PASS-LOC-05)"
+   ],
+   "pairs": [
+    {
+     "cand": "C7 (PASS-LOC-05)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-LOC-03",
+   "status": "partial",
+   "cands": [
+    "C8 (PASS-LOC-06)"
+   ],
+   "pairs": [
+    {
+     "cand": "C8 (PASS-LOC-06)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "not enough clear distance ahead",
+     "to pass in safety",
+     "approaching the crest of a hill"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-LOC-08",
+   "status": "partial",
+   "cands": [
+    "C4 (PASS-LOC-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C4 (PASS-LOC-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "near an intersection"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-MARK-01",
+   "status": "partial",
+   "cands": [
+    "C9 (PASS-MARK-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C9 (PASS-MARK-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "strength"
+     },
+     "modal": {
+      "gold": "SHOULD NOT",
+      "cand": "MUST NOT",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "stronger",
+      "valid": true
+     },
+     "force": {
+      "gold": "ADVICE",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-MARK-02",
+   "status": "covered",
+   "cands": [
+    "C10 (PASS-MARK-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C10 (PASS-MARK-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MAY",
+      "cand": "MAY",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "PERMISSION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "PASSER",
+      "mapped": "passer",
+      "head": false,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "the way is clear",
+     "enough BROKEN LINE remains ahead to complete the PASS safely"
+    ],
+    "cand": [
+     "the way is clear",
+     "enough broken line remains ahead"
+    ],
+    "found": [
+     "the way is clear",
+     "enough BROKEN LINE remains ahead to complete the PASS safely"
+    ],
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-USER-01",
+   "status": "covered",
+   "cands": [
+    "C11 (PASS-USER-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C11 (PASS-USER-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER of a motor vehicle",
+      "mapped": "driver of a motor vehicle",
+      "head": true,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "where practical"
+    ],
+    "cand": [
+     "where practical"
+    ],
+    "found": [
+     "where practical"
+    ],
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   "penalty": {
+    "gold": "A fine and two demerit points.",
+    "cand": [
+     "A fine and two demerit points."
+    ],
+    "kept": true,
+    "added": null
+   }
+  },
+  {
+   "gold": "PASS-BEING-02",
+   "status": "covered",
+   "cands": [
+    "C13 (PASS-BEING-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C13 (PASS-BEING-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER being passed",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": false,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PASS-BEING-03",
+   "status": "covered",
+   "cands": [
+    "C13 (PASS-BEING-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C13 (PASS-BEING-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  }
+ ],
+ "warnings": [],
+ "checked_at": "2026-12-07T14:51:55",
+ "script_sha256": "84bf4f94d1fd730f0bad2418ef37d4152143c0ba37c255393cc98af63ed4df76"
+}

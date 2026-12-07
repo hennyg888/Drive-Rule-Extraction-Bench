@@ -1,0 +1,2024 @@
+{
+ "extraction": "extraction_outputs/anthropic/claude-opus-5.5/tx_parking_no-handbook_2026_11_27.json",
+ "extractor": "anthropic/claude-opus-5.5",
+ "provider": "anthropic",
+ "model": "claude-opus-5.5",
+ "mode": "",
+ "handbook": "tx",
+ "topic": "parking",
+ "modality": "no-handbook",
+ "date": "2026_11_27",
+ "prompt": "no-handbook-rules",
+ "gold_set": "gold_set/tx/parking/gold_set.json",
+ "match": "evaluation_outputs/anthropic/claude-opus-5.5/tx_parking_no-handbook_2026_11_27/2_match.json",
+ "corrected": "evaluation_outputs/anthropic/claude-opus-5.5/tx_parking_no-handbook_2026_11_27/1b_format_corrected.json",
+ "summary": {
+  "gold_rules": 59,
+  "matched_gold": 32,
+  "covered": 7,
+  "partial": 25,
+  "pairs": 34,
+  "modal_exact": 0.9118,
+  "modal_same_polarity": 0.9412,
+  "modal_same_strength": 0.9706,
+  "modal_stronger": 0,
+  "modal_weaker": 1,
+  "modal_invalid": 0,
+  "modal_diff_covered": 1,
+  "modal_diff_partial": 2,
+  "force_exact": 0.3824,
+  "actor_head": 1.0,
+  "actor_family": 1.0,
+  "actor_exact": 1.0,
+  "evidence_matches": null,
+  "evidence_precision": null,
+  "evidence_recall": null,
+  "evidence_jaccard": null,
+  "section_precision": null,
+  "section_recall": null,
+  "section_jaccard": null,
+  "evidence_not_in_corpus": null,
+  "vague_recall": 0.0556,
+  "vague_precision": 0.0625,
+  "vague_gold_matches": 9,
+  "penalty_gold": 0,
+  "penalty_kept": 0,
+  "penalty_added": 27,
+  "vocab_gold_mapped_share": 0.7778,
+  "vocab_cand_no_gold": 10,
+  "vocab_gold_split": 0
+ },
+ "vocabulary": {
+  "gold_terms": 9,
+  "cand_terms": 17,
+  "gold_mapped": [
+   "CROSSWALK",
+   "DISABLED PARKING SPACE",
+   "DRIVER",
+   "HIGHWAY",
+   "PARK",
+   "STAND",
+   "STOP"
+  ],
+  "gold_mapped_share": 0.7778,
+  "cand_no_gold": [
+   "ACCESS AISLE",
+   "AUTHORIZED EMERGENCY VEHICLE",
+   "BUSINESS OR RESIDENCE DISTRICT",
+   "DISABLED PARKING IDENTIFICATION",
+   "INTERSECTION",
+   "OFFICIAL TRAFFIC-CONTROL DEVICE",
+   "ROADWAY",
+   "SAFETY ZONE",
+   "SIDEWALK",
+   "UNATTENDED"
+  ],
+  "gold_split": {},
+  "map": [
+   {
+    "cand": "DRIVER",
+    "gold": "DRIVER"
+   },
+   {
+    "cand": "STOP",
+    "gold": "STOP"
+   },
+   {
+    "cand": "STAND",
+    "gold": "STAND"
+   },
+   {
+    "cand": "PARK",
+    "gold": "PARK"
+   },
+   {
+    "cand": "ROADWAY",
+    "gold": null
+   },
+   {
+    "cand": "HIGHWAY",
+    "gold": "HIGHWAY"
+   },
+   {
+    "cand": "SIDEWALK",
+    "gold": null
+   },
+   {
+    "cand": "INTERSECTION",
+    "gold": null
+   },
+   {
+    "cand": "CROSSWALK",
+    "gold": "CROSSWALK"
+   },
+   {
+    "cand": "SAFETY ZONE",
+    "gold": null
+   },
+   {
+    "cand": "OFFICIAL TRAFFIC-CONTROL DEVICE",
+    "gold": null
+   },
+   {
+    "cand": "BUSINESS OR RESIDENCE DISTRICT",
+    "gold": null
+   },
+   {
+    "cand": "UNATTENDED",
+    "gold": null
+   },
+   {
+    "cand": "DISABLED PARKING SPACE",
+    "gold": "DISABLED PARKING SPACE"
+   },
+   {
+    "cand": "ACCESS AISLE",
+    "gold": null
+   },
+   {
+    "cand": "DISABLED PARKING IDENTIFICATION",
+    "gold": null
+   },
+   {
+    "cand": "AUTHORIZED EMERGENCY VEHICLE",
+    "gold": null
+   }
+  ]
+ },
+ "matches": [
+  {
+   "gold": "PARK-GEN-02",
+   "status": "partial",
+   "cands": [
+    "C32 (PARK-LEAVE-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C32 (PARK-LEAVE-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "effectively"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-GEN-03",
+   "status": "covered",
+   "cands": [
+    "C32 (PARK-LEAVE-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C32 (PARK-LEAVE-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST",
+      "exact": false,
+      "same_polarity": false,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "similar device"
+    ],
+    "cand": [
+     "effectively"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPSS-01",
+   "status": "partial",
+   "cands": [
+    "C1 (PARK-STOP-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C1 (PARK-STOP-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "or the like"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPSS-02",
+   "status": "partial",
+   "cands": [
+    "C2 (PARK-STOP-02)",
+    "C4 (PARK-STOP-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C2 (PARK-STOP-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C4 (PARK-STOP-04)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "or the like"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200.",
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPSS-03",
+   "status": "partial",
+   "cands": [
+    "C3 (PARK-STOP-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C3 (PARK-STOP-03)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "or the like"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPSS-04",
+   "status": "partial",
+   "cands": [
+    "C5 (PARK-STOP-05)"
+   ],
+   "pairs": [
+    {
+     "cand": "C5 (PARK-STOP-05)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "safety zone",
+     "or the like"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPSS-05",
+   "status": "partial",
+   "cands": [
+    "C6 (PARK-STOP-06)"
+   ],
+   "pairs": [
+    {
+     "cand": "C6 (PARK-STOP-06)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "would obstruct traffic",
+     "or the like"
+    ],
+    "cand": [
+     "would obstruct traffic"
+    ],
+    "found": [
+     "would obstruct traffic"
+    ],
+    "recall": 0.5,
+    "precision": 1.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPSS-06",
+   "status": "partial",
+   "cands": [
+    "C7 (PARK-STOP-07)"
+   ],
+   "pairs": [
+    {
+     "cand": "C7 (PARK-STOP-07)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "or the like"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPSS-07",
+   "status": "partial",
+   "cands": [
+    "C8 (PARK-STOP-08)"
+   ],
+   "pairs": [
+    {
+     "cand": "C8 (PARK-STOP-08)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPSS-08",
+   "status": "partial",
+   "cands": [
+    "C9 (PARK-STOP-09)"
+   ],
+   "pairs": [
+    {
+     "cand": "C9 (PARK-STOP-09)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "or the like"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPS-01",
+   "status": "partial",
+   "cands": [
+    "C10 (PARK-STAND-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C10 (PARK-STAND-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "momentarily"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPS-02",
+   "status": "partial",
+   "cands": [
+    "C11 (PARK-STAND-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C11 (PARK-STAND-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "momentarily"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPS-03",
+   "status": "partial",
+   "cands": [
+    "C12 (PARK-STAND-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C12 (PARK-STAND-03)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "momentarily"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPS-04",
+   "status": "partial",
+   "cands": [
+    "C13 (PARK-STAND-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C13 (PARK-STAND-04)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "momentarily"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPS-05",
+   "status": "partial",
+   "cands": [
+    "C14 (PARK-STAND-05)",
+    "C15 (PARK-STAND-06)"
+   ],
+   "pairs": [
+    {
+     "cand": "C14 (PARK-STAND-05)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C15 (PARK-STAND-06)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "momentarily",
+     "momentarily",
+     "properly marked"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200.",
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NPS-06",
+   "status": "partial",
+   "cands": [
+    "C16 (PARK-STAND-07)"
+   ],
+   "pairs": [
+    {
+     "cand": "C16 (PARK-STAND-07)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "momentarily"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NP-01",
+   "status": "partial",
+   "cands": [
+    "C17 (PARK-NOPK-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C17 (PARK-NOPK-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "temporarily"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-NP-02",
+   "status": "partial",
+   "cands": [
+    "C18 (PARK-NOPK-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C18 (PARK-NOPK-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "temporarily"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-HWY-01",
+   "status": "partial",
+   "cands": [
+    "C21 (PARK-HWY-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C21 (PARK-HWY-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "practicable",
+     "main traveled part"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-HWY-02",
+   "status": "partial",
+   "cands": [
+    "C22 (PARK-HWY-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C22 (PARK-HWY-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "plenty of room"
+    ],
+    "cand": [
+     "a clear width"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-HWY-03",
+   "status": "partial",
+   "cands": [
+    "C22 (PARK-HWY-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C22 (PARK-HWY-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "a clear width"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-DIS-01",
+   "status": "partial",
+   "cands": [
+    "C38 (PARK-DIS-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C38 (PARK-DIS-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "action"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Fine of $500 to $750 for a first offense, higher for repeat offenses; community service may be required."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-DIS-04",
+   "status": "partial",
+   "cands": [
+    "C39 (PARK-DIS-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C39 (PARK-DIS-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Fine of $500 to $750 for a first offense, higher for repeat offenses."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-DIS-05",
+   "status": "partial",
+   "cands": [
+    "C39 (PARK-DIS-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C39 (PARK-DIS-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Fine of $500 to $750 for a first offense, higher for repeat offenses."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-PAR-05",
+   "status": "partial",
+   "cands": [
+    "C24 (PARK-POS-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C24 (PARK-POS-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-HILL-01",
+   "status": "covered",
+   "cands": [
+    "C28 (PARK-HILL-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C28 (PARK-HILL-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "grade"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-HILL-02",
+   "status": "covered",
+   "cands": [
+    "C30 (PARK-HILL-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C30 (PARK-HILL-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-HILL-03",
+   "status": "covered",
+   "cands": [
+    "C29 (PARK-HILL-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C29 (PARK-HILL-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-HILL-04",
+   "status": "covered",
+   "cands": [
+    "C31 (PARK-HILL-04)"
+   ],
+   "pairs": [
+    {
+     "cand": "C31 (PARK-HILL-04)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LEAVE-01",
+   "status": "covered",
+   "cands": [
+    "C37 (PARK-EXIT-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C37 (PARK-EXIT-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "PARK-LEAVE-03",
+   "status": "covered",
+   "cands": [
+    "C36 (PARK-EXIT-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C36 (PARK-EXIT-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Misdemeanor, fine of $1 to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "PARK-BRK-01",
+   "status": "partial",
+   "cands": [
+    "C23 (PARK-HWY-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C23 (PARK-HWY-03)",
+     "stage2": {
+      "status": "partial",
+      "dim": "strength"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "SHOULD",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "weaker",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "ADVICE",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "as far off the ROADWAY as possible"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  }
+ ],
+ "warnings": [],
+ "checked_at": "2026-12-07T14:51:54",
+ "script_sha256": "84bf4f94d1fd730f0bad2418ef37d4152143c0ba37c255393cc98af63ed4df76"
+}

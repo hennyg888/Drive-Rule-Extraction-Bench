@@ -1,0 +1,384 @@
+{
+ "extraction": "extraction_outputs/z-ai/glm-4.6v-flash/no-thinking/ca_turning_no-handbook_2026_12_02.json",
+ "extractor": "z-ai/glm-4.6v-flash/no-thinking",
+ "provider": "z-ai",
+ "model": "glm-4.6v-flash",
+ "mode": "no-thinking",
+ "handbook": "ca",
+ "topic": "turning",
+ "modality": "no-handbook",
+ "date": "2026_12_02",
+ "prompt": "no-handbook-rules",
+ "gold_set": "gold_set/ca/turning/gold_set.json",
+ "match": "evaluation_outputs/z-ai/glm-4.6v-flash/no-thinking/ca_turning_no-handbook_2026_12_02/2_match.json",
+ "corrected": "evaluation_outputs/z-ai/glm-4.6v-flash/no-thinking/ca_turning_no-handbook_2026_12_02/1b_format_corrected.json",
+ "summary": {
+  "gold_rules": 85,
+  "matched_gold": 5,
+  "covered": 1,
+  "partial": 4,
+  "pairs": 6,
+  "modal_exact": 0.6667,
+  "modal_same_polarity": 1.0,
+  "modal_same_strength": 0.8333,
+  "modal_stronger": 0,
+  "modal_weaker": 1,
+  "modal_invalid": 0,
+  "modal_diff_covered": 0,
+  "modal_diff_partial": 2,
+  "force_exact": 0.8333,
+  "actor_head": 1.0,
+  "actor_family": 1.0,
+  "actor_exact": 1.0,
+  "evidence_matches": null,
+  "evidence_precision": null,
+  "evidence_recall": null,
+  "evidence_jaccard": null,
+  "section_precision": null,
+  "section_recall": null,
+  "section_jaccard": null,
+  "evidence_not_in_corpus": null,
+  "vague_recall": 0.0,
+  "vague_precision": 0.0,
+  "vague_gold_matches": 2,
+  "penalty_gold": 0,
+  "penalty_kept": 0,
+  "penalty_added": 2,
+  "vocab_gold_mapped_share": 0.1053,
+  "vocab_cand_no_gold": 0,
+  "vocab_gold_split": 0
+ },
+ "vocabulary": {
+  "gold_terms": 19,
+  "cand_terms": 2,
+  "gold_mapped": [
+   "CROSSWALK",
+   "INTERSECTION"
+  ],
+  "gold_mapped_share": 0.1053,
+  "cand_no_gold": [],
+  "gold_split": {},
+  "map": [
+   {
+    "cand": "INTERSECTION",
+    "gold": "INTERSECTION"
+   },
+   {
+    "cand": "PEDESTRIAN CROSSING",
+    "gold": "CROSSWALK"
+   }
+  ]
+ },
+ "matches": [
+  {
+   "gold": "TURN-SIG-01",
+   "status": "partial",
+   "cands": [
+    "C7 (TURN-INT-07)"
+   ],
+   "pairs": [
+    {
+     "cand": "C7 (TURN-INT-07)",
+     "stage2": {
+      "status": "partial",
+      "dim": "strength"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "SHOULD",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "weaker",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-SIGNL-01",
+   "status": "partial",
+   "cands": [
+    "C3 (TURN-INT-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C3 (TURN-INT-03)",
+     "stage2": {
+      "status": "partial",
+      "dim": "exception"
+     },
+     "modal": {
+      "gold": "MAY",
+      "cand": "MAY ONLY",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "PERMISSION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "it is safe"
+    ],
+    "cand": [
+     "ensuring the intersection is clear of pedestrians and other vehicles"
+    ],
+    "found": [],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-UT-06",
+   "status": "covered",
+   "cands": [
+    "C5 (TURN-INT-05)"
+   ],
+   "pairs": [
+    {
+     "cand": "C5 (TURN-INT-05)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-YLD-01",
+   "status": "partial",
+   "cands": [
+    "C1 (TURN-INT-01)",
+    "C2 (TURN-INT-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C1 (TURN-INT-01)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    },
+    {
+     "cand": "C2 (TURN-INT-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "A fine and one point on the driver's license.",
+     "A fine and one point on the driver's license."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "TURN-YLD-02",
+   "status": "partial",
+   "cands": [
+    "C2 (TURN-INT-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C2 (TURN-INT-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "REQUIREMENT",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "close enough to be dangerous"
+    ],
+    "cand": [],
+    "found": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "A fine and one point on the driver's license."
+    ],
+    "kept": null,
+    "added": true
+   }
+  }
+ ],
+ "warnings": [],
+ "checked_at": "2026-12-07T14:51:57",
+ "script_sha256": "84bf4f94d1fd730f0bad2418ef37d4152143c0ba37c255393cc98af63ed4df76"
+}

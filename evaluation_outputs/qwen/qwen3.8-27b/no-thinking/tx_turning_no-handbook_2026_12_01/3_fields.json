@@ -1,0 +1,498 @@
+{
+ "extraction": "extraction_outputs/qwen/qwen3.8-27b/no-thinking/tx_turning_no-handbook_2026_12_01.json",
+ "extractor": "qwen/qwen3.8-27b/no-thinking",
+ "provider": "qwen",
+ "model": "qwen3.8-27b",
+ "mode": "no-thinking",
+ "handbook": "tx",
+ "topic": "turning",
+ "modality": "no-handbook",
+ "date": "2026_12_01",
+ "prompt": "no-handbook-rules",
+ "gold_set": "gold_set/tx/turning/gold_set.json",
+ "match": "evaluation_outputs/qwen/qwen3.8-27b/no-thinking/tx_turning_no-handbook_2026_12_01/2_match.json",
+ "corrected": "evaluation_outputs/qwen/qwen3.8-27b/no-thinking/tx_turning_no-handbook_2026_12_01/1b_format_corrected.json",
+ "summary": {
+  "gold_rules": 60,
+  "matched_gold": 7,
+  "covered": 6,
+  "partial": 1,
+  "pairs": 7,
+  "modal_exact": 0.8571,
+  "modal_same_polarity": 1.0,
+  "modal_same_strength": 0.8571,
+  "modal_stronger": 0,
+  "modal_weaker": 1,
+  "modal_invalid": 0,
+  "modal_diff_covered": 0,
+  "modal_diff_partial": 1,
+  "force_exact": 0.8571,
+  "actor_head": 1.0,
+  "actor_family": 1.0,
+  "actor_exact": 1.0,
+  "evidence_matches": null,
+  "evidence_precision": null,
+  "evidence_recall": null,
+  "evidence_jaccard": null,
+  "section_precision": null,
+  "section_recall": null,
+  "section_jaccard": null,
+  "evidence_not_in_corpus": null,
+  "vague_recall": 0.5,
+  "vague_precision": 0.3333,
+  "vague_gold_matches": 1,
+  "penalty_gold": 3,
+  "penalty_kept": 3,
+  "penalty_added": 1,
+  "vocab_gold_mapped_share": 0.1,
+  "vocab_cand_no_gold": 7,
+  "vocab_gold_split": 0
+ },
+ "vocabulary": {
+  "gold_terms": 10,
+  "cand_terms": 8,
+  "gold_mapped": [
+   "DRIVER"
+  ],
+  "gold_mapped_share": 0.1,
+  "cand_no_gold": [
+   "INTERSECTION",
+   "LANE",
+   "MEDIAN",
+   "PEDESTRIAN CROSSING",
+   "STOP SIGN",
+   "TRAFFIC CONTROL SIGNAL",
+   "YIELD SIGN"
+  ],
+  "gold_split": {},
+  "map": [
+   {
+    "cand": "DRIVER",
+    "gold": "DRIVER"
+   },
+   {
+    "cand": "INTERSECTION",
+    "gold": null
+   },
+   {
+    "cand": "TRAFFIC CONTROL SIGNAL",
+    "gold": null
+   },
+   {
+    "cand": "STOP SIGN",
+    "gold": null
+   },
+   {
+    "cand": "YIELD SIGN",
+    "gold": null
+   },
+   {
+    "cand": "LANE",
+    "gold": null
+   },
+   {
+    "cand": "PEDESTRIAN CROSSING",
+    "gold": null
+   },
+   {
+    "cand": "MEDIAN",
+    "gold": null
+   }
+  ]
+ },
+ "matches": [
+  {
+   "gold": "TURN-SIG-01",
+   "status": "covered",
+   "cands": [
+    "C2 (TURN-GEN-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C2 (TURN-GEN-02)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MAY",
+      "cand": "MAY",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "PERMISSION",
+      "cand": "PERMISSION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "the way is clear of conflicting traffic and pedestrians"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-SIG-03",
+   "status": "partial",
+   "cands": [
+    "C2 (TURN-GEN-02)"
+   ],
+   "pairs": [
+    {
+     "cand": "C2 (TURN-GEN-02)",
+     "stage2": {
+      "status": "partial",
+      "dim": "condition"
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MAY",
+      "exact": false,
+      "same_polarity": true,
+      "strength": "weaker",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "PERMISSION",
+      "exact": false
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [
+     "the way is clear of conflicting traffic and pedestrians"
+    ],
+    "found": [],
+    "recall": null,
+    "precision": 0.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-SIG-05",
+   "status": "covered",
+   "cands": [
+    "C11 (TURN-YIEL-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C11 (TURN-YIEL-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "A fine of $500 to $2,000 if failure to yield to another vehicle causes bodily injury; $1,000 to $4,000 if it causes serious bodily injury.",
+    "cand": [
+     "Fine up to $200."
+    ],
+    "kept": true,
+    "added": null
+   }
+  },
+  {
+   "gold": "TURN-SIG-06",
+   "status": "covered",
+   "cands": [
+    "C11 (TURN-YIEL-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C11 (TURN-YIEL-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "A fine of $500 to $2,000 if failure to yield to another vehicle causes bodily injury; $1,000 to $4,000 if it causes serious bodily injury.",
+    "cand": [
+     "Fine up to $200."
+    ],
+    "kept": true,
+    "added": null
+   }
+  },
+  {
+   "gold": "TURN-SIGN-03",
+   "status": "covered",
+   "cands": [
+    "C9 (TURN-LOC-03)"
+   ],
+   "pairs": [
+    {
+     "cand": "C9 (TURN-LOC-03)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST NOT",
+      "cand": "MUST NOT",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [
+     "Fine up to $200."
+    ],
+    "kept": null,
+    "added": true
+   }
+  },
+  {
+   "gold": "TURN-RT-03",
+   "status": "covered",
+   "cands": [
+    "C4 (TURN-PROC-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C4 (TURN-PROC-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "INSTRUCTION",
+      "cand": "INSTRUCTION",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [
+     "as close as possible",
+     "swinging wide"
+    ],
+    "cand": [
+     "as close as practicable"
+    ],
+    "found": [
+     "as close as possible"
+    ],
+    "recall": 0.5,
+    "precision": 1.0
+   },
+   "penalty": {
+    "gold": "",
+    "cand": [],
+    "kept": null,
+    "added": false
+   }
+  },
+  {
+   "gold": "TURN-LT-04",
+   "status": "covered",
+   "cands": [
+    "C11 (TURN-YIEL-01)"
+   ],
+   "pairs": [
+    {
+     "cand": "C11 (TURN-YIEL-01)",
+     "stage2": {
+      "status": "covered",
+      "dim": null
+     },
+     "modal": {
+      "gold": "MUST",
+      "cand": "MUST",
+      "exact": true,
+      "same_polarity": true,
+      "strength": "same",
+      "valid": true
+     },
+     "force": {
+      "gold": "REQUIREMENT",
+      "cand": "REQUIREMENT",
+      "exact": true
+     },
+     "actor": {
+      "gold": "DRIVER",
+      "cand": "DRIVER",
+      "mapped": "driver",
+      "head": true,
+      "exact": true,
+      "family": true,
+      "gold_family": "DRIVER",
+      "cand_family": "DRIVER"
+     }
+    }
+   ],
+   "evidence": null,
+   "vague_terms": {
+    "gold": [],
+    "cand": [],
+    "found": [],
+    "recall": null,
+    "precision": null
+   },
+   "penalty": {
+    "gold": "A fine of $500 to $2,000 if failure to yield to another vehicle causes bodily injury; $1,000 to $4,000 if it causes serious bodily injury.",
+    "cand": [
+     "Fine up to $200."
+    ],
+    "kept": true,
+    "added": null
+   }
+  }
+ ],
+ "warnings": [],
+ "checked_at": "2026-12-07T14:51:57",
+ "script_sha256": "84bf4f94d1fd730f0bad2418ef37d4152143c0ba37c255393cc98af63ed4df76"
+}

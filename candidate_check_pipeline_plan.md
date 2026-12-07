@@ -2,13 +2,6 @@
 
 How every candidate extraction in `extraction_outputs\` is scored against the gold sets in `gold_set\`. This replaces Part B of `goldset_check_pipeline_plan.md`: Part A (gold set construction) stays as it is; this file is the evaluation protocol.
 
-TODO:
-simulate gold set rule matching with a few models in claude code and then run rest of pipeline to make sure that metrics are calibrated correctly before running large batch jobs
-matching prompt revise
-judgement rules generation from matching prompt, shorten judgement rules significantly or possibly remove entirely
-test openrouter API, single, small batch
-one group (handbook x modality) match batch test check
-
 ## Goal
 
 Score each extraction with a few simple metrics that show the two independent variables:
