@@ -1,0 +1,154 @@
+{
+ "generator": "openrouter/gpt-6.2-sol",
+ "model": "openai/gpt-6.2-sol",
+ "usage": {
+  "completion_tokens": 980,
+  "prompt_tokens": 1289,
+  "total_tokens": 2269,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": 0,
+   "reasoning_tokens": 287,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null,
+   "image_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1286,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null,
+   "video_tokens": 0
+  },
+  "cost": 0.013021,
+  "is_byok": false,
+  "cost_details": {
+   "upstream_inference_cost": 0.013021,
+   "upstream_inference_prompt_cost": 0.003221,
+   "upstream_inference_completions_cost": 0.0098
+  }
+ },
+ "tasks": {
+  "add_condition": [
+   "PARK-EMER-06",
+   "PARK-HILL-01",
+   "PARK-CURB-04"
+  ],
+  "paraphrase": [
+   "PARK-PAR-02",
+   "PARK-CURB-06",
+   "PARK-PAR-06"
+  ],
+  "split": [
+   "PARK-PROH-10",
+   "PARK-PROH-03",
+   "PARK-GEN-02"
+  ],
+  "merge": [],
+  "rename": [
+   "INTERSECTION",
+   "PARALLEL PARK",
+   "CROSSWALK"
+  ]
+ },
+ "answer": {
+  "add_condition": [
+   {
+    "id": "PARK-EMER-06",
+    "condition": "fog reduces visibility"
+   },
+   {
+    "id": "PARK-HILL-01",
+    "condition": "the road surface is wet"
+   },
+   {
+    "id": "PARK-CURB-04",
+    "condition": "it is raining"
+   }
+  ],
+  "paraphrase": [
+   {
+    "id": "PARK-PAR-02",
+    "when": "getting ready to PARALLEL PARK AND a parking space has been located",
+    "action": "draw up beside the vehicle ahead of the space with roughly two feet of clearance between the vehicles, come to a stop when the rear bumper lines up with the front of the space, and leave the signal on",
+    "unless": ""
+   },
+   {
+    "id": "PARK-CURB-06",
+    "when": "at a curb painted blue OR at a space identified by the disabled person parking sign",
+    "action": "use that location for parking",
+    "unless": "the vehicle has either a special placard or a special license plate and the DRIVER either has a disability or is driving a person with a disability"
+   },
+   {
+    "id": "PARK-PAR-06",
+    "when": "the DRIVER has completed the procedure to PARALLEL PARK",
+    "action": "shut the vehicle off and engage the parking brake",
+    "unless": ""
+   }
+  ],
+  "split": [
+   {
+    "id": "PARK-PROH-10",
+    "rules": [
+     {
+      "when": "within 20 feet of a marked or unmarked CROSSWALK where no curb extension is present",
+      "action": "park or leave the vehicle",
+      "unless": ""
+     },
+     {
+      "when": "within 15 feet of a CROSSWALK where a curb extension is present",
+      "action": "park or leave the vehicle",
+      "unless": ""
+     }
+    ]
+   },
+   {
+    "id": "PARK-PROH-03",
+    "rules": [
+     {
+      "when": "on a sidewalk OR partially blocking a sidewalk",
+      "action": "park or leave the vehicle",
+      "unless": ""
+     },
+     {
+      "when": "in front of a driveway",
+      "action": "park or leave the vehicle",
+      "unless": ""
+     }
+    ]
+   },
+   {
+    "id": "PARK-GEN-02",
+    "rules": [
+     {
+      "when": "in an area signed for public transit buses only",
+      "action": "stop, park, or leave the vehicle there",
+      "unless": ""
+     },
+     {
+      "when": "in a lane signed for public transit buses only",
+      "action": "stop, park, or leave the vehicle there",
+      "unless": ""
+     }
+    ]
+   }
+  ],
+  "merge": [],
+  "rename": [
+   {
+    "term": "INTERSECTION",
+    "new": "ROAD JUNCTION"
+   },
+   {
+    "term": "PARALLEL PARK",
+    "new": "PARK IN LINE WITH THE ROAD"
+   },
+   {
+    "term": "CROSSWALK",
+    "new": "PEDESTRIAN CROSSING"
+   }
+  ]
+ },
+ "text": "{\n  \"add_condition\": [\n    {\"id\": \"PARK-EMER-06\", \"condition\": \"fog reduces visibility\"},\n    {\"id\": \"PARK-HILL-01\", \"condition\": \"the road surface is wet\"},\n    {\"id\": \"PARK-CURB-04\", \"condition\": \"it is raining\"}\n  ],\n  \"paraphrase\": [\n    {\n      \"id\": \"PARK-PAR-02\",\n      \"when\": \"getting ready to PARALLEL PARK AND a parking space has been located\",\n      \"action\": \"draw up beside the vehicle ahead of the space with roughly two feet of clearance between the vehicles, come to a stop when the rear bumper lines up with the front of the space, and leave the signal on\",\n      \"unless\": \"\"\n    },\n    {\n      \"id\": \"PARK-CURB-06\",\n      \"when\": \"at a curb painted blue OR at a space identified by the disabled person parking sign\",\n      \"action\": \"use that location for parking\",\n      \"unless\": \"the vehicle has either a special placard or a special license plate and the DRIVER either has a disability or is driving a person with a disability\"\n    },\n    {\n      \"id\": \"PARK-PAR-06\",\n      \"when\": \"the DRIVER has completed the procedure to PARALLEL PARK\",\n      \"action\": \"shut the vehicle off and engage the parking brake\",\n      \"unless\": \"\"\n    }\n  ],\n  \"split\": [\n    {\n      \"id\": \"PARK-PROH-10\",\n      \"rules\": [\n        {\n          \"when\": \"within 20 feet of a marked or unmarked CROSSWALK where no curb extension is present\",\n          \"action\": \"park or leave the vehicle\",\n          \"unless\": \"\"\n        },\n        {\n          \"when\": \"within 15 feet of a CROSSWALK where a curb extension is present\",\n          \"action\": \"park or leave the vehicle\",\n          \"unless\": \"\"\n        }\n      ]\n    },\n    {\n      \"id\": \"PARK-PROH-03\",\n      \"rules\": [\n        {\n          \"when\": \"on a sidewalk OR partially blocking a sidewalk\",\n          \"action\": \"park or leave the vehicle\",\n          \"unless\": \"\"\n        },\n        {\n          \"when\": \"in front of a driveway\",\n          \"action\": \"park or leave the vehicle\",\n          \"unless\": \"\"\n        }\n      ]\n    },\n    {\n      \"id\": \"PARK-GEN-02\",\n      \"rules\": [\n        {\n          \"when\": \"in an area signed for public transit buses only\",\n          \"action\": \"stop, park, or leave the vehicle there\",\n          \"unless\": \"\"\n        },\n        {\n          \"when\": \"in a lane signed for public transit buses only\",\n          \"action\": \"stop, park, or leave the vehicle there\",\n          \"unless\": \"\"\n        }\n      ]\n    }\n  ],\n  \"merge\": [],\n  \"rename\": [\n    {\"term\": \"INTERSECTION\", \"new\": \"ROAD JUNCTION\"},\n    {\"term\": \"PARALLEL PARK\", \"new\": \"PARK IN LINE WITH THE ROAD\"},\n    {\"term\": \"CROSSWALK\", \"new\": \"PEDESTRIAN CROSSING\"}\n  ]\n}"
+}

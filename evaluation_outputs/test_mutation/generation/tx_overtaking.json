@@ -1,0 +1,195 @@
+{
+ "generator": "openrouter/gpt-6.2-sol",
+ "model": "openai/gpt-6.2-sol",
+ "usage": {
+  "completion_tokens": 1283,
+  "prompt_tokens": 1839,
+  "total_tokens": 3122,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": 0,
+   "reasoning_tokens": 293,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null,
+   "image_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1836,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null,
+   "video_tokens": 0
+  },
+  "cost": 0.017426,
+  "is_byok": false,
+  "cost_details": {
+   "upstream_inference_cost": 0.017426,
+   "upstream_inference_prompt_cost": 0.004596,
+   "upstream_inference_completions_cost": 0.01283
+  }
+ },
+ "tasks": {
+  "add_condition": [
+   "PASS-MARK-01",
+   "PASS-LOC-05",
+   "PASS-SIDE-03"
+  ],
+  "paraphrase": [
+   "PASS-BEING-01",
+   "PASS-USER-08",
+   "PASS-BEING-09"
+  ],
+  "split": [
+   "PASS-USER-15",
+   "PASS-USER-03",
+   "PASS-USER-04"
+  ],
+  "merge": [
+   [
+    "PASS-BEING-02",
+    "PASS-BEING-04"
+   ],
+   [
+    "PASS-USER-05",
+    "PASS-USER-06"
+   ],
+   [
+    "PASS-PROC-01",
+    "PASS-PROC-02"
+   ]
+  ],
+  "rename": [
+   "SERVICE VEHICLE",
+   "HIGHWAY",
+   "FREEWAY"
+  ]
+ },
+ "answer": {
+  "add_condition": [
+   {
+    "id": "PASS-MARK-01",
+    "condition": "it is daylight"
+   },
+   {
+    "id": "PASS-LOC-05",
+    "condition": "it is raining"
+   },
+   {
+    "id": "PASS-SIDE-03",
+    "condition": "the road has a paved shoulder"
+   }
+  ],
+  "paraphrase": [
+   {
+    "id": "PASS-BEING-01",
+    "when": "the DRIVER's vehicle is being overtaken by another vehicle",
+    "action": "speed up",
+    "unless": ""
+   },
+   {
+    "id": "PASS-USER-08",
+    "when": "after overtaking a TRUCK",
+    "action": "keep traveling at the same speed",
+    "unless": ""
+   },
+   {
+    "id": "PASS-BEING-09",
+    "when": "traveling in a lane of a FREEWAY other than the right lane used by slower traffic",
+    "action": "be ready to change lanes so faster traffic can overtake",
+    "unless": ""
+   }
+  ],
+  "split": [
+   {
+    "id": "PASS-USER-15",
+    "rules": [
+     {
+      "when": "the road has two or more lanes in the DRIVER's direction AND the DRIVER is approaching a SERVICE VEHICLE stopped on the road with its lights on or flashing AND the posted speed limit is at least 25 mph",
+      "action": "move out of the lane closest to the SERVICE VEHICLE, or reduce speed to 20 mph below the posted speed limit",
+      "unless": "a law enforcement officer directs otherwise"
+     },
+     {
+      "when": "the road has two or more lanes in the DRIVER's direction AND the DRIVER is approaching a SERVICE VEHICLE stopped on the road with its lights on or flashing AND the posted speed limit is less than 25 mph",
+      "action": "move out of the lane closest to the SERVICE VEHICLE, or reduce speed to less than 5 mph",
+      "unless": "a law enforcement officer directs otherwise"
+     }
+    ]
+   },
+   {
+    "id": "PASS-USER-03",
+    "rules": [
+     {
+      "when": "approaching a mail, delivery, or trash-collection vehicle stopped in the roadway",
+      "action": "proceed with caution",
+      "unless": ""
+     },
+     {
+      "when": "approaching a mail, delivery, or trash-collection vehicle stopped in the roadway",
+      "action": "if possible, change lanes before safely passing the vehicle",
+      "unless": ""
+     }
+    ]
+   },
+   {
+    "id": "PASS-USER-04",
+    "rules": [
+     {
+      "when": "about to pass a TRUCK",
+      "action": "move into the passing lane before checking front and rear, mirrors and BLIND SPOTS",
+      "unless": ""
+     },
+     {
+      "when": "about to pass a TRUCK",
+      "action": "move into the passing lane before confirming the lane is clear and the road is a legal passing zone",
+      "unless": ""
+     }
+    ]
+   }
+  ],
+  "merge": [
+   {
+    "ids": [
+     "PASS-BEING-02",
+     "PASS-BEING-04"
+    ],
+    "when": "another vehicle is passing the DRIVER's vehicle",
+    "action": "stay in the DRIVER's lane and make it as safe and easy as possible for the PASSER to pass",
+    "unless": ""
+   },
+   {
+    "ids": [
+     "PASS-USER-05",
+     "PASS-USER-06"
+    ],
+    "when": "passing a TRUCK",
+    "action": "let the DRIVER of the TRUCK know of the PASS by flashing the headlights, complete the PASS as quickly as possible, and not stay alongside the TRUCK",
+    "unless": ""
+   },
+   {
+    "ids": [
+     "PASS-PROC-01",
+     "PASS-PROC-02"
+    ],
+    "when": "preparing to pass on a two-lane road",
+    "action": "keep enough distance from the car in front to see ahead clearly, and check the rearview mirror and side mirrors and look over the shoulder into the BLIND SPOT to make sure the roadway is clear and no other vehicles are passing the PASSER's vehicle",
+    "unless": ""
+   }
+  ],
+  "rename": [
+   {
+    "term": "SERVICE VEHICLE",
+    "new": "EMERGENCY OR ROAD SERVICE VEHICLE"
+   },
+   {
+    "term": "HIGHWAY",
+    "new": "PUBLIC VEHICULAR WAY"
+   },
+   {
+    "term": "FREEWAY",
+    "new": "EXPRESSWAY-CLASS ROAD"
+   }
+  ]
+ },
+ "text": "{\n  \"add_condition\": [\n    {\"id\": \"PASS-MARK-01\", \"condition\": \"it is daylight\"},\n    {\"id\": \"PASS-LOC-05\", \"condition\": \"it is raining\"},\n    {\"id\": \"PASS-SIDE-03\", \"condition\": \"the road has a paved shoulder\"}\n  ],\n  \"paraphrase\": [\n    {\n      \"id\": \"PASS-BEING-01\",\n      \"when\": \"the DRIVER's vehicle is being overtaken by another vehicle\",\n      \"action\": \"speed up\",\n      \"unless\": \"\"\n    },\n    {\n      \"id\": \"PASS-USER-08\",\n      \"when\": \"after overtaking a TRUCK\",\n      \"action\": \"keep traveling at the same speed\",\n      \"unless\": \"\"\n    },\n    {\n      \"id\": \"PASS-BEING-09\",\n      \"when\": \"traveling in a lane of a FREEWAY other than the right lane used by slower traffic\",\n      \"action\": \"be ready to change lanes so faster traffic can overtake\",\n      \"unless\": \"\"\n    }\n  ],\n  \"split\": [\n    {\n      \"id\": \"PASS-USER-15\",\n      \"rules\": [\n        {\n          \"when\": \"the road has two or more lanes in the DRIVER's direction AND the DRIVER is approaching a SERVICE VEHICLE stopped on the road with its lights on or flashing AND the posted speed limit is at least 25 mph\",\n          \"action\": \"move out of the lane closest to the SERVICE VEHICLE, or reduce speed to 20 mph below the posted speed limit\",\n          \"unless\": \"a law enforcement officer directs otherwise\"\n        },\n        {\n          \"when\": \"the road has two or more lanes in the DRIVER's direction AND the DRIVER is approaching a SERVICE VEHICLE stopped on the road with its lights on or flashing AND the posted speed limit is less than 25 mph\",\n          \"action\": \"move out of the lane closest to the SERVICE VEHICLE, or reduce speed to less than 5 mph\",\n          \"unless\": \"a law enforcement officer directs otherwise\"\n        }\n      ]\n    },\n    {\n      \"id\": \"PASS-USER-03\",\n      \"rules\": [\n        {\n          \"when\": \"approaching a mail, delivery, or trash-collection vehicle stopped in the roadway\",\n          \"action\": \"proceed with caution\",\n          \"unless\": \"\"\n        },\n        {\n          \"when\": \"approaching a mail, delivery, or trash-collection vehicle stopped in the roadway\",\n          \"action\": \"if possible, change lanes before safely passing the vehicle\",\n          \"unless\": \"\"\n        }\n      ]\n    },\n    {\n      \"id\": \"PASS-USER-04\",\n      \"rules\": [\n        {\n          \"when\": \"about to pass a TRUCK\",\n          \"action\": \"move into the passing lane before checking front and rear, mirrors and BLIND SPOTS\",\n          \"unless\": \"\"\n        },\n        {\n          \"when\": \"about to pass a TRUCK\",\n          \"action\": \"move into the passing lane before confirming the lane is clear and the road is a legal passing zone\",\n          \"unless\": \"\"\n        }\n      ]\n    }\n  ],\n  \"merge\": [\n    {\n      \"ids\": [\"PASS-BEING-02\", \"PASS-BEING-04\"],\n      \"when\": \"another vehicle is passing the DRIVER's vehicle\",\n      \"action\": \"stay in the DRIVER's lane and make it as safe and easy as possible for the PASSER to pass\",\n      \"unless\": \"\"\n    },\n    {\n      \"ids\": [\"PASS-USER-05\", \"PASS-USER-06\"],\n      \"when\": \"passing a TRUCK\",\n      \"action\": \"let the DRIVER of the TRUCK know of the PASS by flashing the headlights, complete the PASS as quickly as possible, and not stay alongside the TRUCK\",\n      \"unless\": \"\"\n    },\n    {\n      \"ids\": [\"PASS-PROC-01\", \"PASS-PROC-02\"],\n      \"when\": \"preparing to pass on a two-lane road\",\n      \"action\": \"keep enough distance from the car in front to see ahead clearly, and check the rearview mirror and side mirrors and look over the shoulder into the BLIND SPOT to make sure the roadway is clear and no other vehicles are passing the PASSER's vehicle\",\n      \"unless\": \"\"\n    }\n  ],\n  \"rename\": [\n    {\"term\": \"SERVICE VEHICLE\", \"new\": \"EMERGENCY OR ROAD SERVICE VEHICLE\"},\n    {\"term\": \"HIGHWAY\", \"new\": \"PUBLIC VEHICULAR WAY\"},\n    {\"term\": \"FREEWAY\", \"new\": \"EXPRESSWAY-CLASS ROAD\"}\n  ]\n}"
+}

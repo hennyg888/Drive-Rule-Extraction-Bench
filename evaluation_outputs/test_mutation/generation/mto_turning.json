@@ -1,0 +1,195 @@
+{
+ "generator": "openrouter/gpt-6.2-sol",
+ "model": "openai/gpt-6.2-sol",
+ "usage": {
+  "completion_tokens": 1369,
+  "prompt_tokens": 1952,
+  "total_tokens": 3321,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": 0,
+   "reasoning_tokens": 381,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null,
+   "image_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1949,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null,
+   "video_tokens": 0
+  },
+  "cost": 0.0185685,
+  "is_byok": false,
+  "cost_details": {
+   "upstream_inference_cost": 0.0185685,
+   "upstream_inference_prompt_cost": 0.0048785,
+   "upstream_inference_completions_cost": 0.01369
+  }
+ },
+ "tasks": {
+  "add_condition": [
+   "TURN-LT-16",
+   "TURN-LTL-03",
+   "TURN-LT-09"
+  ],
+  "paraphrase": [
+   "TURN-LT-08",
+   "TURN-UT-02",
+   "TURN-GEN-11"
+  ],
+  "split": [
+   "TURN-LT-14",
+   "TURN-RBT-04",
+   "TURN-UT-06"
+  ],
+  "merge": [
+   [
+    "TURN-GEN-05",
+    "TURN-GEN-06"
+   ],
+   [
+    "TURN-UT-05",
+    "TURN-UT-08"
+   ],
+   [
+    "TURN-UT-10",
+    "TURN-UT-11"
+   ]
+  ],
+  "rename": [
+   "CROSSWALK",
+   "BIKE LANE",
+   "U-TURN"
+  ]
+ },
+ "answer": {
+  "add_condition": [
+   {
+    "id": "TURN-LT-16",
+    "condition": "the pavement is wet"
+   },
+   {
+    "id": "TURN-LTL-03",
+    "condition": "the intended turn is into a driveway"
+   },
+   {
+    "id": "TURN-LT-09",
+    "condition": "it is dusk"
+   }
+  ],
+  "paraphrase": [
+   {
+    "id": "TURN-LT-08",
+    "when": "the DRIVER remains behind a motorcycle, bicycle, limited-speed motorcycle or moped (the smaller vehicle) after making a left turn behind it",
+    "action": "overtake the smaller vehicle",
+    "unless": "the smaller vehicle has shifted to the right"
+   },
+   {
+    "id": "TURN-UT-02",
+    "when": "preparing to make a U-TURN",
+    "action": "verify that no sign forbids the manoeuvre",
+    "unless": ""
+   },
+   {
+    "id": "TURN-GEN-11",
+    "when": "in the course of a turn AND the DRIVER must stop to complete it because the path is not clear or because of a stop sign or red light",
+    "action": "bring the vehicle to a full stop and keep it from rolling in either direction",
+    "unless": ""
+   }
+  ],
+  "split": [
+   {
+    "id": "TURN-LT-14",
+    "rules": [
+     {
+      "when": "having turned left onto a multi-lane road",
+      "action": "return to normal traffic speed",
+      "unless": ""
+     },
+     {
+      "when": "having turned left onto a multi-lane road",
+      "action": "move into the curb lane when it is safe to do so",
+      "unless": ""
+     }
+    ]
+   },
+   {
+    "id": "TURN-RBT-04",
+    "rules": [
+     {
+      "when": "exiting a multi-lane roundabout",
+      "action": "stay to the left if the DRIVER entered from the left lane, or stay to the right if the DRIVER entered from the right lane",
+      "unless": ""
+     },
+     {
+      "when": "exiting a multi-lane roundabout from the left lane",
+      "action": "watch for vehicles on the right that continue to circulate",
+      "unless": ""
+     }
+    ]
+   },
+   {
+    "id": "TURN-UT-06",
+    "rules": [
+     {
+      "when": "starting a U-TURN",
+      "action": "signal for a right turn and check the mirror and over the shoulder",
+      "unless": ""
+     },
+     {
+      "when": "starting a U-TURN",
+      "action": "pull over to the right side of the road and stop after signaling for a right turn and checking the mirror and over the shoulder",
+      "unless": ""
+     }
+    ]
+   }
+  ],
+  "merge": [
+   {
+    "ids": [
+     "TURN-GEN-05",
+     "TURN-GEN-06"
+    ],
+    "when": "about to turn",
+    "action": "slow down before entering the turn and finish braking before turning the steering wheel",
+    "unless": ""
+   },
+   {
+    "ids": [
+     "TURN-UT-05",
+     "TURN-UT-08"
+    ],
+    "when": "on a curve in the road OR on or near a railway crossing OR on or near a hilltop OR near a bridge or tunnel that blocks the DRIVER's view",
+    "action": "make either a U-TURN or a THREE-POINT TURN",
+    "unless": ""
+   },
+   {
+    "ids": [
+     "TURN-UT-10",
+     "TURN-UT-11"
+    ],
+    "when": "making a THREE-POINT TURN",
+    "action": "use the whole road and reverse only once, without reversing over the edge or shoulder of the road or into the curb, and follow this sequence: signal left and, when the way is clear in both directions, move forward slowly and smoothly while turning the wheel sharply left to reach the far side of the road, then stop; shift into reverse, signal right, check that the way is still clear and back up slowly while turning the wheel sharply right to reach the other side, then stop; then shift to forward gear, check traffic and drive forward when the way is clear",
+    "unless": ""
+   }
+  ],
+  "rename": [
+   {
+    "term": "CROSSWALK",
+    "new": "PEDESTRIAN CROSSING"
+   },
+   {
+    "term": "BIKE LANE",
+    "new": "BICYCLE-ONLY LANE"
+   },
+   {
+    "term": "U-TURN",
+    "new": "DIRECTION-REVERSING TURN"
+   }
+  ]
+ },
+ "text": "{\n  \"add_condition\": [\n    {\"id\": \"TURN-LT-16\", \"condition\": \"the pavement is wet\"},\n    {\"id\": \"TURN-LTL-03\", \"condition\": \"the intended turn is into a driveway\"},\n    {\"id\": \"TURN-LT-09\", \"condition\": \"it is dusk\"}\n  ],\n  \"paraphrase\": [\n    {\n      \"id\": \"TURN-LT-08\",\n      \"when\": \"the DRIVER remains behind a motorcycle, bicycle, limited-speed motorcycle or moped (the smaller vehicle) after making a left turn behind it\",\n      \"action\": \"overtake the smaller vehicle\",\n      \"unless\": \"the smaller vehicle has shifted to the right\"\n    },\n    {\n      \"id\": \"TURN-UT-02\",\n      \"when\": \"preparing to make a U-TURN\",\n      \"action\": \"verify that no sign forbids the manoeuvre\",\n      \"unless\": \"\"\n    },\n    {\n      \"id\": \"TURN-GEN-11\",\n      \"when\": \"in the course of a turn AND the DRIVER must stop to complete it because the path is not clear or because of a stop sign or red light\",\n      \"action\": \"bring the vehicle to a full stop and keep it from rolling in either direction\",\n      \"unless\": \"\"\n    }\n  ],\n  \"split\": [\n    {\n      \"id\": \"TURN-LT-14\",\n      \"rules\": [\n        {\"when\": \"having turned left onto a multi-lane road\", \"action\": \"return to normal traffic speed\", \"unless\": \"\"},\n        {\"when\": \"having turned left onto a multi-lane road\", \"action\": \"move into the curb lane when it is safe to do so\", \"unless\": \"\"}\n      ]\n    },\n    {\n      \"id\": \"TURN-RBT-04\",\n      \"rules\": [\n        {\n          \"when\": \"exiting a multi-lane roundabout\",\n          \"action\": \"stay to the left if the DRIVER entered from the left lane, or stay to the right if the DRIVER entered from the right lane\",\n          \"unless\": \"\"\n        },\n        {\n          \"when\": \"exiting a multi-lane roundabout from the left lane\",\n          \"action\": \"watch for vehicles on the right that continue to circulate\",\n          \"unless\": \"\"\n        }\n      ]\n    },\n    {\n      \"id\": \"TURN-UT-06\",\n      \"rules\": [\n        {\n          \"when\": \"starting a U-TURN\",\n          \"action\": \"signal for a right turn and check the mirror and over the shoulder\",\n          \"unless\": \"\"\n        },\n        {\n          \"when\": \"starting a U-TURN\",\n          \"action\": \"pull over to the right side of the road and stop after signaling for a right turn and checking the mirror and over the shoulder\",\n          \"unless\": \"\"\n        }\n      ]\n    }\n  ],\n  \"merge\": [\n    {\n      \"ids\": [\"TURN-GEN-05\", \"TURN-GEN-06\"],\n      \"when\": \"about to turn\",\n      \"action\": \"slow down before entering the turn and finish braking before turning the steering wheel\",\n      \"unless\": \"\"\n    },\n    {\n      \"ids\": [\"TURN-UT-05\", \"TURN-UT-08\"],\n      \"when\": \"on a curve in the road OR on or near a railway crossing OR on or near a hilltop OR near a bridge or tunnel that blocks the DRIVER's view\",\n      \"action\": \"make either a U-TURN or a THREE-POINT TURN\",\n      \"unless\": \"\"\n    },\n    {\n      \"ids\": [\"TURN-UT-10\", \"TURN-UT-11\"],\n      \"when\": \"making a THREE-POINT TURN\",\n      \"action\": \"use the whole road and reverse only once, without reversing over the edge or shoulder of the road or into the curb, and follow this sequence: signal left and, when the way is clear in both directions, move forward slowly and smoothly while turning the wheel sharply left to reach the far side of the road, then stop; shift into reverse, signal right, check that the way is still clear and back up slowly while turning the wheel sharply right to reach the other side, then stop; then shift to forward gear, check traffic and drive forward when the way is clear\",\n      \"unless\": \"\"\n    }\n  ],\n  \"rename\": [\n    {\"term\": \"CROSSWALK\", \"new\": \"PEDESTRIAN CROSSING\"},\n    {\"term\": \"BIKE LANE\", \"new\": \"BICYCLE-ONLY LANE\"},\n    {\"term\": \"U-TURN\", \"new\": \"DIRECTION-REVERSING TURN\"}\n  ]\n}"
+}

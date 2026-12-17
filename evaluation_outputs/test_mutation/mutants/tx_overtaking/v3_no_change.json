@@ -1,0 +1,694 @@
+{
+ "vocabulary": [
+  {
+   "term": "PASS",
+   "definition": "Moving past the vehicle ahead; overtaking.",
+   "evidence": [
+    "16.106"
+   ]
+  },
+  {
+   "term": "PASSER",
+   "definition": "The driver making a PASS.",
+   "evidence": []
+  },
+  {
+   "term": "DRIVER",
+   "definition": "A person driving a motor vehicle on the road.",
+   "evidence": []
+  },
+  {
+   "term": "NO-PASSING ZONE",
+   "definition": "A stretch of road where passing is prohibited, marked by a solid yellow line on the driver's side of the center line or by a 'No Passing Zone' pennant or 'Do Not Pass' sign.",
+   "evidence": [
+    "6.200",
+    "6.120",
+    "6.50",
+    "7.17",
+    "7.19"
+   ]
+  },
+  {
+   "term": "BROKEN LINE",
+   "definition": "A broken or dashed painted line on the road.",
+   "evidence": []
+  },
+  {
+   "term": "SOLID YELLOW LINE",
+   "definition": "A continuous yellow painted line on the road.",
+   "evidence": []
+  },
+  {
+   "term": "DOUBLE YELLOW LINE",
+   "definition": "Two parallel continuous yellow painted lines on the road.",
+   "evidence": []
+  },
+  {
+   "term": "BLIND SPOT",
+   "definition": "An area around a vehicle that its driver cannot see in the rearview mirrors.",
+   "evidence": [
+    "16.15",
+    "7.54"
+   ]
+  },
+  {
+   "term": "CENTER LEFT-TURN LANE",
+   "definition": "A center lane shared by traffic in both directions that is used only by vehicles turning left.",
+   "evidence": [
+    "16.146",
+    "6.149",
+    "6.194"
+   ]
+  },
+  {
+   "term": "CONTROLLED-ACCESS HIGHWAY",
+   "definition": "A highway where vehicles can enter and exit only at interchanges.",
+   "evidence": [
+    "16.35"
+   ]
+  },
+  {
+   "term": "PUBLIC VEHICULAR WAY",
+   "definition": "The width between the boundary lines of a publicly maintained way any part of which is open to the public for vehicular travel.",
+   "evidence": [
+    "16.78",
+    "10.13"
+   ]
+  },
+  {
+   "term": "CYCLIST",
+   "definition": "A person riding a bicycle.",
+   "evidence": []
+  },
+  {
+   "term": "MOTORCYCLE",
+   "definition": "A motor vehicle, other than a tractor, equipped with a rider's saddle and designed to have not more than three wheels on the ground when propelled.",
+   "evidence": [
+    "16.98"
+   ]
+  },
+  {
+   "term": "TRUCK",
+   "definition": "A large truck or truck-tractor combination (tractor-trailer).",
+   "evidence": [
+    "10.109"
+   ]
+  },
+  {
+   "term": "EXPRESSWAY-CLASS ROAD",
+   "definition": "A freeway, toll-road, throughway, turnpike or expressway.",
+   "evidence": [
+    "10.13"
+   ]
+  },
+  {
+   "term": "EMERGENCY OR ROAD SERVICE VEHICLE",
+   "definition": "An emergency medical vehicle, law enforcement vehicle, fire truck, tow truck, utility service vehicle, Texas Department of Transportation (TxDOT) vehicle, or other highway construction or maintenance vehicle.",
+   "evidence": [
+    "9.29"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "PASS-USER-10",
+   "when": "there is a possibility a TRUCK ahead might make a right turn",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "pass the TRUCK on the right",
+   "unless": "",
+   "statement": "WHEN there is a possibility a TRUCK ahead might make a right turn, the DRIVER MUST NOT pass the TRUCK on the right.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-03#split1",
+   "when": "approaching a mail, delivery, or trash-collection vehicle stopped in the roadway",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "proceed with caution",
+   "unless": "",
+   "statement": "WHEN approaching a mail, delivery, or trash-collection vehicle stopped in the roadway, the DRIVER MUST proceed with caution.",
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-09",
+   "when": "traveling in a lane of a EXPRESSWAY-CLASS ROAD other than the right lane used by slower traffic",
+   "actor": "DRIVER",
+   "modal": "SHOULD",
+   "action": "be ready to change lanes so faster traffic can overtake",
+   "unless": "",
+   "statement": "WHEN traveling in a lane of a EXPRESSWAY-CLASS ROAD other than the right lane used by slower traffic, the DRIVER SHOULD be ready to change lanes so faster traffic can overtake.",
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-02+PASS-BEING-04",
+   "when": "another vehicle is passing the DRIVER's vehicle",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "stay in the DRIVER's lane and make it as safe and easy as possible for the PASSER to pass",
+   "unless": "",
+   "statement": "WHEN another vehicle is passing the DRIVER's vehicle, the DRIVER MUST stay in the DRIVER's lane and make it as safe and easy as possible for the PASSER to pass.",
+   "note": ""
+  },
+  {
+   "id": "PASS-SIGN-01",
+   "when": "in a NO-PASSING ZONE marked for the DRIVER's direction by a 'No Passing Zone' pennant sign or a 'Do Not Pass' sign",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "pass other vehicles",
+   "unless": "",
+   "statement": "WHEN in a NO-PASSING ZONE marked for the DRIVER's direction by a 'No Passing Zone' pennant sign or a 'Do Not Pass' sign, the DRIVER MUST NOT pass other vehicles.",
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-06",
+   "when": "a TRUCK is passing the DRIVER's vehicle",
+   "actor": "DRIVER",
+   "modal": "SHOULD",
+   "action": "slightly reduce speed",
+   "unless": "",
+   "statement": "WHEN a TRUCK is passing the DRIVER's vehicle, the DRIVER SHOULD slightly reduce speed.",
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-07",
+   "when": "the PASSER has overtaken the vehicle being passed on a two-lane road",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "turn on the right turn signal, return to the right lane, and turn the signal off after the lane change is completed",
+   "unless": "the PASSER passed on a paved shoulder a vehicle that was slowing or stopped on the main traveled portion of the PUBLIC VEHICULAR WAY, disabled, or preparing to make a left turn",
+   "statement": "WHEN the PASSER has overtaken the vehicle being passed on a two-lane road, the PASSER MUST turn on the right turn signal, return to the right lane, and turn the signal off after the lane change is completed, UNLESS the PASSER passed on a paved shoulder a vehicle that was slowing or stopped on the main traveled portion of the PUBLIC VEHICULAR WAY, disabled, or preparing to make a left turn.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-02",
+   "when": "the DRIVER has stopped for a school bus displaying alternately flashing red lights",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "pass the school bus",
+   "unless": "the school bus has resumed motion OR the DRIVER of the school bus signals the DRIVER to proceed OR the red lights are no longer flashing",
+   "statement": "WHEN the DRIVER has stopped for a school bus displaying alternately flashing red lights, the DRIVER MUST NOT pass the school bus, UNLESS the school bus has resumed motion OR the DRIVER of the school bus signals the DRIVER to proceed OR the red lights are no longer flashing.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-08",
+   "when": "after overtaking a TRUCK",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "keep traveling at the same speed",
+   "unless": "",
+   "statement": "WHEN after overtaking a TRUCK, the PASSER MUST keep traveling at the same speed.",
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-01",
+   "when": "it is not safe to pass",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "be patient and wait until the time is right before passing",
+   "unless": "",
+   "statement": "WHEN it is not safe to pass, the DRIVER MUST be patient and wait until the time is right before passing.",
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-08",
+   "when": "on a roadway with more than one lane in the same direction AND a 'Left Lane for Passing Only' sign is posted",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "travel in the farthest left lane",
+   "unless": "passing",
+   "statement": "WHEN on a roadway with more than one lane in the same direction AND a 'Left Lane for Passing Only' sign is posted, the DRIVER MUST NOT travel in the farthest left lane, UNLESS passing.",
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-09",
+   "when": "passing other vehicles on a multi-lane EXPRESSWAY-CLASS ROAD",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "use the middle or left lane",
+   "unless": "",
+   "statement": "WHEN passing other vehicles on a multi-lane EXPRESSWAY-CLASS ROAD, the PASSER MUST use the middle or left lane.",
+   "note": ""
+  },
+  {
+   "id": "PASS-SIDE-02",
+   "when": "conditions permit doing so safely AND the vehicle being passed is slowing or stopped on the main traveled portion of the PUBLIC VEHICULAR WAY, disabled, or preparing to make a left turn",
+   "actor": "PASSER",
+   "modal": "MAY ONLY",
+   "action": "pass on a paved shoulder",
+   "unless": "",
+   "statement": "WHEN conditions permit doing so safely AND the vehicle being passed is slowing or stopped on the main traveled portion of the PUBLIC VEHICULAR WAY, disabled, or preparing to make a left turn, the PASSER MAY ONLY pass on a paved shoulder.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-03#split2",
+   "when": "approaching a mail, delivery, or trash-collection vehicle stopped in the roadway",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "if possible, change lanes before safely passing the vehicle",
+   "unless": "",
+   "statement": "WHEN approaching a mail, delivery, or trash-collection vehicle stopped in the roadway, the DRIVER MUST if possible, change lanes before safely passing the vehicle.",
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-05",
+   "when": "passing on a two-lane road",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "be sure there is enough time and space to overtake the car ahead and return to the right lane before an approaching car comes within 200 feet of the PASSER",
+   "unless": "",
+   "statement": "WHEN passing on a two-lane road, the PASSER MUST be sure there is enough time and space to overtake the car ahead and return to the right lane before an approaching car comes within 200 feet of the PASSER.",
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-10",
+   "when": "having passed another vehicle AND returning to that vehicle's lane",
+   "actor": "DRIVER of a TRUCK",
+   "modal": "SHOULD",
+   "action": "signal",
+   "unless": "",
+   "statement": "WHEN having passed another vehicle AND returning to that vehicle's lane, the DRIVER of a TRUCK SHOULD signal.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-09",
+   "when": "trying to reach an exit or turn, or a single-lane construction zone, ahead of a TRUCK or bus",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "either slow down and exit, or stay behind the TRUCK or bus, and not cut into the open space in front of it",
+   "unless": "",
+   "statement": "WHEN trying to reach an exit or turn, or a single-lane construction zone, ahead of a TRUCK or bus, the DRIVER MUST either slow down and exit, or stay behind the TRUCK or bus, and not cut into the open space in front of it.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-07",
+   "when": "passing a TRUCK",
+   "actor": "PASSER",
+   "modal": "MUST NOT",
+   "action": "move back into the lane in front of the TRUCK",
+   "unless": "the entire front of the TRUCK can be seen in the rearview mirror",
+   "statement": "WHEN passing a TRUCK, the PASSER MUST NOT move back into the lane in front of the TRUCK, UNLESS the entire front of the TRUCK can be seen in the rearview mirror.",
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-06",
+   "when": "passing on a two-lane road",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "pass on the left and not return to the right lane until the overtaken vehicle is safely cleared and visible in the rearview mirror",
+   "unless": "passing on a paved shoulder when the vehicle being passed is slowing or stopped on the main traveled portion of the PUBLIC VEHICULAR WAY, disabled, or preparing to make a left turn",
+   "statement": "WHEN passing on a two-lane road, the PASSER MUST pass on the left and not return to the right lane until the overtaken vehicle is safely cleared and visible in the rearview mirror, UNLESS passing on a paved shoulder when the vehicle being passed is slowing or stopped on the main traveled portion of the PUBLIC VEHICULAR WAY, disabled, or preparing to make a left turn.",
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-06",
+   "when": "passing another vehicle",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "either complete the PASS or slow down out of the other DRIVER's BLIND SPOT, and not drive or linger in it",
+   "unless": "",
+   "statement": "WHEN passing another vehicle, the PASSER MUST either complete the PASS or slow down out of the other DRIVER's BLIND SPOT, and not drive or linger in it.",
+   "note": ""
+  },
+  {
+   "id": "PASS-SIDE-01",
+   "when": "conditions permit doing so safely AND the road is one-way or is both clear of parked vehicles and other lane obstructions and wide enough for two or more lanes in each direction",
+   "actor": "PASSER",
+   "modal": "MAY ONLY",
+   "action": "pass on the right in a traffic lane",
+   "unless": "",
+   "statement": "WHEN conditions permit doing so safely AND the road is one-way or is both clear of parked vehicles and other lane obstructions and wide enough for two or more lanes in each direction, the PASSER MAY ONLY pass on the right in a traffic lane.",
+   "note": ""
+  },
+  {
+   "id": "PASS-SIGN-03",
+   "when": "a sign shows two arrows pointing down to the left and right at a traffic island or obstruction",
+   "actor": "DRIVER",
+   "modal": "MAY",
+   "action": "pass on either side of the traffic island or obstruction",
+   "unless": "",
+   "statement": "WHEN a sign shows two arrows pointing down to the left and right at a traffic island or obstruction, the DRIVER MAY pass on either side of the traffic island or obstruction.",
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-03",
+   "when": "preparing to pass on a two-lane road",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "turn on the left turn signal to alert DRIVERS behind",
+   "unless": "",
+   "statement": "WHEN preparing to pass on a two-lane road, the PASSER MUST turn on the left turn signal to alert DRIVERS behind.",
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-05",
+   "when": "a TRUCK is passing the DRIVER's vehicle",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "keep to the side of the DRIVER's lane farther from the passing TRUCK",
+   "unless": "",
+   "statement": "WHEN a TRUCK is passing the DRIVER's vehicle, the DRIVER MUST keep to the side of the DRIVER's lane farther from the passing TRUCK.",
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-03",
+   "when": "",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "drive on the left side of the road when on a hill, curve, or any other place where vision is limited",
+   "unless": "",
+   "statement": "The DRIVER MUST NOT drive on the left side of the road when on a hill, curve, or any other place where vision is limited.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-17",
+   "when": "a TRUCK is preparing to back up",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "cross behind the TRUCK",
+   "unless": "",
+   "statement": "WHEN a TRUCK is preparing to back up, the DRIVER MUST NOT cross behind the TRUCK.",
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-02",
+   "when": "on a two-lane road with two-way traffic AND either the center line on the DRIVER's side is a SOLID YELLOW LINE or crossing it is not safe",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "cross the center line to pass",
+   "unless": "",
+   "statement": "WHEN on a two-lane road with two-way traffic AND either the center line on the DRIVER's side is a SOLID YELLOW LINE or crossing it is not safe, the DRIVER MUST NOT cross the center line to pass.",
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-04",
+   "when": "passing AND it is necessary to avoid surprising or to alert the DRIVER ahead",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "tap the horn",
+   "unless": "",
+   "statement": "WHEN passing AND it is necessary to avoid surprising or to alert the DRIVER ahead, the PASSER MUST tap the horn.",
+   "note": ""
+  },
+  {
+   "id": "PASS-SIGN-04",
+   "when": "a barricade or vertical panel has diagonal stripes sloping downward to one side",
+   "actor": "DRIVER",
+   "modal": "SHOULD",
+   "action": "bear to the side to which the stripes slope downward",
+   "unless": "",
+   "statement": "WHEN a barricade or vertical panel has diagonal stripes sloping downward to one side, the DRIVER SHOULD bear to the side to which the stripes slope downward.",
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-04",
+   "when": "within 100 feet of a bridge, viaduct, or tunnel",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "drive on the left side of the road",
+   "unless": "",
+   "statement": "WHEN within 100 feet of a bridge, viaduct, or tunnel, the DRIVER MUST NOT drive on the left side of the road.",
+   "note": ""
+  },
+  {
+   "id": "PASS-SIDE-03",
+   "when": "passing on the right",
+   "actor": "PASSER",
+   "modal": "MUST NOT",
+   "action": "drive off the paved portion of the PUBLIC VEHICULAR WAY",
+   "unless": "",
+   "statement": "WHEN passing on the right, the PASSER MUST NOT drive off the paved portion of the PUBLIC VEHICULAR WAY.",
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-01",
+   "when": "the line the PASSER would cross to pass another vehicle is a BROKEN LINE AND it is safe",
+   "actor": "PASSER",
+   "modal": "MAY",
+   "action": "cross it",
+   "unless": "a SOLID YELLOW LINE is on the PASSER's side of the center line",
+   "statement": "WHEN the line the PASSER would cross to pass another vehicle is a BROKEN LINE AND it is safe, the PASSER MAY cross it, UNLESS a SOLID YELLOW LINE is on the PASSER's side of the center line.",
+   "note": ""
+  },
+  {
+   "id": "PASS-MARK-03",
+   "when": "on a multi-lane PUBLIC VEHICULAR WAY with a DOUBLE YELLOW LINE",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "cross the DOUBLE YELLOW LINE to pass",
+   "unless": "",
+   "statement": "WHEN on a multi-lane PUBLIC VEHICULAR WAY with a DOUBLE YELLOW LINE, the DRIVER MUST NOT cross the DOUBLE YELLOW LINE to pass.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-11",
+   "when": "a TRUCK is preparing to back or is backing from the road into a loading area",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "wait for the TRUCK to complete its maneuver before trying to pass",
+   "unless": "",
+   "statement": "WHEN a TRUCK is preparing to back or is backing from the road into a loading area, the DRIVER MUST wait for the TRUCK to complete its maneuver before trying to pass.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-04#split1",
+   "when": "about to pass a TRUCK",
+   "actor": "PASSER",
+   "modal": "MUST NOT",
+   "action": "move into the passing lane before checking front and rear, mirrors and BLIND SPOTS",
+   "unless": "",
+   "statement": "WHEN about to pass a TRUCK, the PASSER MUST NOT move into the passing lane before checking front and rear, mirrors and BLIND SPOTS.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-15#split1",
+   "when": "the road has two or more lanes in the DRIVER's direction AND the DRIVER is approaching a EMERGENCY OR ROAD SERVICE VEHICLE stopped on the road with its lights on or flashing AND the posted speed limit is at least 25 mph",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "move out of the lane closest to the EMERGENCY OR ROAD SERVICE VEHICLE, or reduce speed to 20 mph below the posted speed limit",
+   "unless": "a law enforcement officer directs otherwise",
+   "statement": "WHEN the road has two or more lanes in the DRIVER's direction AND the DRIVER is approaching a EMERGENCY OR ROAD SERVICE VEHICLE stopped on the road with its lights on or flashing AND the posted speed limit is at least 25 mph, the DRIVER MUST move out of the lane closest to the EMERGENCY OR ROAD SERVICE VEHICLE, or reduce speed to 20 mph below the posted speed limit, UNLESS a law enforcement officer directs otherwise.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-05+PASS-USER-06",
+   "when": "passing a TRUCK",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "let the DRIVER of the TRUCK know of the PASS by flashing the headlights, complete the PASS as quickly as possible, and not stay alongside the TRUCK",
+   "unless": "",
+   "statement": "WHEN passing a TRUCK, the PASSER MUST let the DRIVER of the TRUCK know of the PASS by flashing the headlights, complete the PASS as quickly as possible, and not stay alongside the TRUCK.",
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-07",
+   "when": "being passed by another vehicle",
+   "actor": "DRIVER of a TRUCK",
+   "modal": "SHOULD",
+   "action": "stay to the side of the lane farther from the passing vehicle",
+   "unless": "",
+   "statement": "WHEN being passed by another vehicle, the DRIVER of a TRUCK SHOULD stay to the side of the lane farther from the passing vehicle.",
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-05",
+   "when": "",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "use the CENTER LEFT-TURN LANE for passing or as a through-traffic lane when on a road with a CENTER LEFT-TURN LANE",
+   "unless": "",
+   "statement": "The DRIVER MUST NOT use the CENTER LEFT-TURN LANE for passing or as a through-traffic lane when on a road with a CENTER LEFT-TURN LANE.",
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-05",
+   "when": "returning to the original lane after a PASS",
+   "actor": "PASSER",
+   "modal": "SHOULD NOT",
+   "action": "cut in too quickly",
+   "unless": "",
+   "statement": "WHEN returning to the original lane after a PASS, the PASSER SHOULD NOT cut in too quickly.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-12",
+   "when": "passing the vehicle of a DRIVER who seems to be distracted",
+   "actor": "PASSER",
+   "modal": "SHOULD",
+   "action": "be very careful",
+   "unless": "",
+   "statement": "WHEN passing the vehicle of a DRIVER who seems to be distracted, the PASSER SHOULD be very careful.",
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-04",
+   "when": "preparing to pass on a two-lane road",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "check well ahead for signs and pavement markings of a NO-PASSING ZONE and check for oncoming traffic in the left lane",
+   "unless": "",
+   "statement": "WHEN preparing to pass on a two-lane road, the PASSER MUST check well ahead for signs and pavement markings of a NO-PASSING ZONE and check for oncoming traffic in the left lane.",
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-01",
+   "when": "the DRIVER's vehicle is being overtaken by another vehicle",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "speed up",
+   "unless": "",
+   "statement": "WHEN the DRIVER's vehicle is being overtaken by another vehicle, the DRIVER MUST NOT speed up.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-13",
+   "when": "near a MOTORCYCLE in a traffic lane",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "allow the MOTORCYCLE a full lane width, and not attempt to share the lane with it",
+   "unless": "",
+   "statement": "WHEN near a MOTORCYCLE in a traffic lane, the DRIVER MUST allow the MOTORCYCLE a full lane width, and not attempt to share the lane with it.",
+   "note": ""
+  },
+  {
+   "id": "PASS-SIGN-02",
+   "when": "passing a warning sign for a reverse curve, sharp turn, gradual curve, reverse sharp turn, sharp curve chevron, or winding road",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "pass other vehicles in the curve or winding section ahead",
+   "unless": "",
+   "statement": "WHEN passing a warning sign for a reverse curve, sharp turn, gradual curve, reverse sharp turn, sharp curve chevron, or winding road, the DRIVER MUST NOT pass other vehicles in the curve or winding section ahead.",
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-08",
+   "when": "another DRIVER is trying to pass or enter the DRIVER's lane",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "intentionally slow down, slam on the brakes, or speed up to keep that DRIVER from passing or entering",
+   "unless": "",
+   "statement": "WHEN another DRIVER is trying to pass or enter the DRIVER's lane, the DRIVER MUST NOT intentionally slow down, slam on the brakes, or speed up to keep that DRIVER from passing or entering.",
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-01",
+   "when": "there are two or more traffic lanes in each direction",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "drive on the left side of the road",
+   "unless": "",
+   "statement": "WHEN there are two or more traffic lanes in each direction, the DRIVER MUST NOT drive on the left side of the road.",
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-03",
+   "when": "changing lanes to pass",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "give the proper signal before changing lanes",
+   "unless": "",
+   "statement": "WHEN changing lanes to pass, the PASSER MUST give the proper signal before changing lanes.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-16",
+   "when": "the road has one lane in the DRIVER's direction AND the DRIVER is approaching a EMERGENCY OR ROAD SERVICE VEHICLE stopped on the road with its lights on or flashing",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "reduce speed to 20 mph below the posted speed limit or, where the posted speed limit is less than 25 mph, to less than 5 mph",
+   "unless": "a law enforcement officer directs otherwise",
+   "statement": "WHEN the road has one lane in the DRIVER's direction AND the DRIVER is approaching a EMERGENCY OR ROAD SERVICE VEHICLE stopped on the road with its lights on or flashing, the DRIVER MUST reduce speed to 20 mph below the posted speed limit or, where the posted speed limit is less than 25 mph, to less than 5 mph, UNLESS a law enforcement officer directs otherwise.",
+   "note": ""
+  },
+  {
+   "id": "PASS-PROC-01+PASS-PROC-02",
+   "when": "preparing to pass on a two-lane road",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "keep enough distance from the car in front to see ahead clearly, and check the rearview mirror and side mirrors and look over the shoulder into the BLIND SPOT to make sure the roadway is clear and no other vehicles are passing the PASSER's vehicle",
+   "unless": "",
+   "statement": "WHEN preparing to pass on a two-lane road, the PASSER MUST keep enough distance from the car in front to see ahead clearly, and check the rearview mirror and side mirrors and look over the shoulder into the BLIND SPOT to make sure the roadway is clear and no other vehicles are passing the PASSER's vehicle.",
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-07",
+   "when": "driving on a road",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "keep to the right side of the road",
+   "unless": "passing another vehicle on a two- or three-lane street OR driving on a one-way street OR the right side of the road is blocked",
+   "statement": "WHEN driving on a road, the DRIVER MUST keep to the right side of the road, UNLESS passing another vehicle on a two- or three-lane street OR driving on a one-way street OR the right side of the road is blocked.",
+   "note": ""
+  },
+  {
+   "id": "PASS-LOC-02",
+   "when": "",
+   "actor": "DRIVER",
+   "modal": "MUST NOT",
+   "action": "drive on the left side of the road when within 100 feet of or crossing an intersection or railroad crossing",
+   "unless": "",
+   "statement": "The DRIVER MUST NOT drive on the left side of the road when within 100 feet of or crossing an intersection or railroad crossing.",
+   "note": ""
+  },
+  {
+   "id": "PASS-BEING-03",
+   "when": "being passed on the left AND the lanes are not marked",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "safely move as far to the right as possible",
+   "unless": "",
+   "statement": "WHEN being passed on the left AND the lanes are not marked, the DRIVER MUST safely move as far to the right as possible.",
+   "note": ""
+  },
+  {
+   "id": "PASS-GEN-02",
+   "when": "about to pass",
+   "actor": "PASSER",
+   "modal": "MUST",
+   "action": "make certain the way is clear",
+   "unless": "",
+   "statement": "WHEN about to pass, the PASSER MUST make certain the way is clear.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-04#split2",
+   "when": "about to pass a TRUCK",
+   "actor": "PASSER",
+   "modal": "MUST NOT",
+   "action": "move into the passing lane before confirming the lane is clear and the road is a legal passing zone",
+   "unless": "",
+   "statement": "WHEN about to pass a TRUCK, the PASSER MUST NOT move into the passing lane before confirming the lane is clear and the road is a legal passing zone.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-14",
+   "when": "overtaking and passing another vehicle proceeding in the same direction",
+   "actor": "CYCLIST",
+   "modal": "MAY",
+   "action": "ride away from the right curb or edge of the road and take the full lane",
+   "unless": "",
+   "statement": "WHEN overtaking and passing another vehicle proceeding in the same direction, the CYCLIST MAY ride away from the right curb or edge of the road and take the full lane.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-15#split2",
+   "when": "the road has two or more lanes in the DRIVER's direction AND the DRIVER is approaching a EMERGENCY OR ROAD SERVICE VEHICLE stopped on the road with its lights on or flashing AND the posted speed limit is less than 25 mph",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "move out of the lane closest to the EMERGENCY OR ROAD SERVICE VEHICLE, or reduce speed to less than 5 mph",
+   "unless": "a law enforcement officer directs otherwise",
+   "statement": "WHEN the road has two or more lanes in the DRIVER's direction AND the DRIVER is approaching a EMERGENCY OR ROAD SERVICE VEHICLE stopped on the road with its lights on or flashing AND the posted speed limit is less than 25 mph, the DRIVER MUST move out of the lane closest to the EMERGENCY OR ROAD SERVICE VEHICLE, or reduce speed to less than 5 mph, UNLESS a law enforcement officer directs otherwise.",
+   "note": ""
+  },
+  {
+   "id": "PASS-USER-01",
+   "when": "approaching a school bus from either direction AND the bus is displaying alternately flashing red lights",
+   "actor": "DRIVER",
+   "modal": "MUST",
+   "action": "stop",
+   "unless": "the school bus is on a different road OR the DRIVER is on a CONTROLLED-ACCESS HIGHWAY where the bus is stopped in a loading zone and pedestrians are not permitted to cross",
+   "statement": "WHEN approaching a school bus from either direction AND the bus is displaying alternately flashing red lights, the DRIVER MUST stop, UNLESS the school bus is on a different road OR the DRIVER is on a CONTROLLED-ACCESS HIGHWAY where the bus is stopped in a loading zone and pedestrians are not permitted to cross.",
+   "note": ""
+  }
+ ]
+}
